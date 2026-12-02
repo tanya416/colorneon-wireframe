@@ -1,0 +1,39 @@
+@font-face{font-family:'Instrument Sans';font-weight:700;font-style:normal;src:url('https://fonts.gstatic.com/s/instrumentsans/v4/pximypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPibnr-yp2JGEJOH9npSQi_gf1.ttf')}
+.cn-cylinder{--s:1;position:relative;background:radial-gradient(ellipse at 50% 48%,#e9d9f966,transparent 57%),#faf9fc;overflow:hidden;padding:2rem 0;font-family:'Instrument Sans','DM Sans',Arial,sans-serif;color:#211e26}
+.cn-cylinder .cyl-heading{text-align:center;font-family:'Instrument Sans','DM Sans',Arial,sans-serif;font-size:clamp(1.5rem,2.5vw,2.5rem)!important;font-weight:700;letter-spacing:-.06rem;margin:0!important;line-height:1.2}
+.cyl-heading em{font-family:'Instrument Serif',serif;font-weight:400;color:#8a2be2;font-size:1.15em}
+.cn-cylinder .cyl-hint{font-size:.75rem;color:#99909f;text-align:center;margin:.5rem 0 0}
+.cyl-stage{position:relative;height:calc(385px * var(--s));perspective:calc(1250px * var(--s));perspective-origin:50% 50%;transform-style:preserve-3d;touch-action:pan-y;cursor:grab;outline-offset:-.25rem}
+.cyl-stage:active{cursor:grabbing}
+.cyl-card{position:absolute;left:50%;top:50%;width:calc(210px * var(--s));height:calc(265px * var(--s));padding:0;border:0;border-radius:calc(17px * var(--s));background:transparent;cursor:pointer;transform-style:preserve-3d;user-select:none;will-change:transform,opacity;box-shadow:0 1rem 1.7rem #37234414}
+.cyl-card img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;pointer-events:none}
+.cyl-card:after{content:'';position:absolute;inset:0;border:3px solid #8a2be2;border-radius:inherit;opacity:var(--focus);box-shadow:0 .6rem 1.8rem #8a2be266;pointer-events:none}
+.cyl-stage:before,.cyl-stage:after{content:'';position:absolute;top:0;bottom:0;width:8%;z-index:100;pointer-events:none}.cyl-stage:before{left:0;background:linear-gradient(90deg,#faf9fc,transparent)}.cyl-stage:after{right:0;background:linear-gradient(-90deg,#faf9fc,transparent)}
+.cyl-bottom{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 5% 1rem;min-height:10rem;position:relative}
+.cyl-detail{transition:opacity .13s,transform .13s;max-width:75%;position:relative;z-index:1}.cyl-detail.cyl-changing{opacity:0;transform:translateY(.4rem)}
+.cyl-detail small{display:flex;align-items:center;gap:.4rem;font-size:.75rem;color:#8b8391}.cyl-detail i{display:inline-block;background:var(--neon,#ffdd26);width:.5rem;height:.5rem;border-radius:50%;box-shadow:0 0 .4rem var(--neon,#ffdd26)}
+.cn-cylinder .cyl-name{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(2.8rem,5.2vw,5.5rem);font-weight:400;line-height:1;margin:.65rem 0 .75rem;letter-spacing:-.1rem}
+.cyl-description{font-size:.875rem;color:#8b8391;margin:0}.cyl-controls{display:flex;gap:.75rem;position:relative;z-index:2}.cyl-controls button{display:grid;place-items:center;border:1px solid #e8e1ec;border-radius:50%;background:white;width:3rem;height:3rem;color:#51475b;font-size:1.25rem;cursor:pointer}.cyl-controls .cyl-next{color:white;background:linear-gradient(135deg,#bc4bef,#8105dc);border:0;box-shadow:0 .35rem .75rem #8105dc35}
+.cyl-doodles{position:absolute;inset:0 20% 0 34%;pointer-events:none;color:#d8bbef}.cyl-doodles svg{position:absolute;width:1.65rem;height:1.65rem;fill:none;stroke:currentColor;stroke-width:1.5;animation:cyl-float 4s ease-in-out infinite alternate}.cyl-doodles svg:nth-child(2n){animation-delay:-2s}.cyl-doodles svg:nth-child(3n){animation-delay:-1s}
+@keyframes cyl-float{to{transform:translateY(-.5rem) rotate(6deg)}}
+@media(max-width:45rem){.cn-cylinder{padding-top:1.5rem}.cyl-stage{height:calc(385px * var(--s) + 5rem)}.cyl-bottom{padding:0 1rem;min-height:10rem}.cyl-controls{gap:.4rem}.cyl-controls button{width:2.5rem;height:2.5rem}.cyl-description{font-size:.75rem}.cyl-doodles{display:none}}
+@media(prefers-reduced-motion:reduce){.cn-cylinder *{animation:none!important;transition:none!important}}
+
+@font-face{font-family:'Instrument Serif';font-weight:400;font-style:normal;font-display:swap;src:url('https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-2zI.ttf')}
+#block-6.cn-cylinder{width:100%!important;max-width:none!important;left:0!important;transform:none!important;margin-left:0!important;padding:2rem 0!important}.cyl-card svg{width:100%;height:100%;border-radius:inherit;background:#eee6f5}
+.cn-cylinder .cyl-hint,.cn-cylinder .cyl-detail{display:none!important}
+#block-6.cn-cylinder{width:100vw!important;max-width:none!important;position:relative;left:50%!important;transform:translateX(-50%)!important;margin-left:0!important}
+.cn-cylinder .cyl-bottom{min-height:5.5rem;justify-content:flex-end;padding-bottom:1rem}
+.cn-cylinder .cyl-doodles{left:20%;right:20%}
+.cn-cylinder .cyl-heading{margin-bottom:.75rem!important}
+.canvas.mobile #block-6.cn-cylinder,.canvas.tablet #block-6.cn-cylinder{width:100%!important;left:0!important;transform:none!important}
+@media(max-width:45rem){.cn-cylinder .cyl-stage{height:27rem;perspective:70rem;margin-top:1rem}.cn-cylinder .cyl-card{width:min(72vw,18rem);height:23rem;top:54%;border-radius:1.25rem;box-shadow:0 .5rem 1.5rem #251b3020}.cn-cylinder .cyl-card:after{display:none}.cn-cylinder .cyl-stage:before,.cn-cylinder .cyl-stage:after{display:none}.cn-cylinder .cyl-bottom{min-height:4rem}}
+.canvas.mobile .cn-cylinder .cyl-stage{height:27rem;perspective:70rem;margin-top:1rem}.canvas.mobile .cn-cylinder .cyl-card{width:72%;max-width:18rem;height:23rem;top:54%;border-radius:1.25rem;box-shadow:0 .5rem 1.5rem #251b3020}.canvas.mobile .cn-cylinder .cyl-card:after,.canvas.mobile .cn-cylinder .cyl-stage:before,.canvas.mobile .cn-cylinder .cyl-stage:after{display:none}.canvas.mobile .cn-cylinder .cyl-bottom{min-height:4rem}
+
+/* Let the outer customer photos run through the viewport edges. */
+#block-6.cn-cylinder{border:0!important;border-radius:0!important;padding-left:0!important;padding-right:0!important}.cn-cylinder .cyl-stage:before,.cn-cylinder .cyl-stage:after{display:none!important}@media(min-width:46rem){.cn-cylinder .cyl-stage{width:104%;margin-left:-2%}}
+
+@media(min-width:46rem){#block-6.cn-cylinder{width:calc(100vw + 4rem)!important;max-width:none!important;left:50%!important;transform:translateX(-50%)!important;margin-right:0!important}.cn-cylinder .cyl-stage{width:108%!important;margin-left:-4%!important}}
+
+/* Prevent full-bleed decoration from widening the document. */
+html,body{overflow-x:clip}

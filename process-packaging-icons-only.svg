@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500mm" height="500mm" viewBox="0 0 500 500" color="#b982db">
+<title>COLOR NEON - Neon icons - one ink only, no substrate fill</title>
+<defs><g id="heart" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M0 -12 C-11 -28 -30 -18 -23 -3 C-19 6 -7 14 0 21 C7 14 19 6 23 -3 C30 -18 11 -28 0 -12 Z" /></g><g id="moon" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M11 -22 C-8 -28 -25 -11 -23 5 C-21 24 2 31 17 16 C2 20 -11 6 -10 -6 C-9 -13 -1 -20 11 -22 Z" /></g><g id="bolt" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M9 -24 L-10 2 L8 -2 L-8 24" /></g><g id="smile" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle r="21" /><circle cx="-7.5" cy="-5" r="1.9" fill="currentColor" stroke="none" /><circle cx="7.5" cy="-5" r="1.9" fill="currentColor" stroke="none" /><path stroke-linecap="round" stroke-linejoin="round" d="M-9 6 C-5 13 5 13 9 6" /></g><g id="crown" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M-23 -11 L-19 16 L19 16 L23 -11 L11 -2 L0 -18 L-11 -2 Z" /></g><g id="glass" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M-22 -20 L22 -20 L0 3 Z M0 3 L0 22 M-12 22 L12 22" /></g><g id="star" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke-linecap="round" stroke-linejoin="round" d="M0.000000 -24.000000 L6.700752 -9.222794 L22.825356 -7.416408 L10.842044 3.522794 L14.106846 19.416408 L0.000000 11.400000 L-14.106846 19.416408 L-10.842044 3.522794 L-22.825356 -7.416408 L-6.700752 -9.222794 Z" /></g><g id="twinkle"><path fill="currentColor" stroke="none" d="M0 -20 C2 -20 2 -14 4 -8 C6 -3 10 -2 16 -2 C20 -2 20 2 16 2 C10 2 6 3 4 8 C2 14 2 20 0 20 C-2 20 -2 14 -4 8 C-6 3 -10 2 -16 2 C-20 2 -20 -2 -16 -2 C-10 -2 -6 -3 -4 -8 C-2 -14 -2 -20 0 -20 Z" /></g><g id="dot"><circle r="1.8" fill="currentColor" stroke="none" /></g><clipPath id="edge"><rect width="500" height="500" /></clipPath></defs>
+<g clip-path="url(#edge)">
+<g transform="translate(201.38517651,469.55165096) rotate(-8) scale(1)"><use xlink:href="#bolt" /></g>
+<g transform="translate(451.36177653,284.13854981) rotate(6) scale(1)"><use xlink:href="#bolt" /></g>
+<g transform="translate(260.86400069,312.57743258) rotate(0) scale(1)"><use xlink:href="#bolt" /></g>
+<g transform="translate(182.69752021,200.97642593) rotate(9) scale(1)"><use xlink:href="#crown" /></g>
+<g transform="translate(426.88457788,57.10281260) rotate(-5) scale(1)"><use xlink:href="#smile" /></g>
+<g transform="translate(0.32191175,459.66358334) rotate(0) scale(1)"><use xlink:href="#heart" /></g>
+<g transform="translate(500.32191175,459.66358334) rotate(0) scale(1)"><use xlink:href="#heart" /></g>
+<g transform="translate(-24.75602079,180.51114898) rotate(5) scale(1)"><use xlink:href="#star" /></g>
+<g transform="translate(475.24397921,180.51114898) rotate(5) scale(1)"><use xlink:href="#star" /></g>
+<g transform="translate(227.26285296,81.86618247) rotate(-7) scale(1)"><use xlink:href="#heart" /></g>
+<g transform="translate(102.63546961,454.95598022) rotate(-8) scale(1)"><use xlink:href="#crown" /></g>
+<g transform="translate(77.12426594,210.45039710) rotate(6) scale(1)"><use xlink:href="#smile" /></g>
+<g transform="translate(331.24719096,47.70940774) rotate(0) scale(1)"><use xlink:href="#glass" /></g>
+<g transform="translate(356.23793651,300.26774271) rotate(9) scale(1)"><use xlink:href="#crown" /></g>
+<g transform="translate(-14.52769914,373.36869896) rotate(-5) scale(1)"><use xlink:href="#star" /></g>
+<g transform="translate(485.47230086,373.36869896) rotate(-5) scale(1)"><use xlink:href="#star" /></g>
+<g transform="translate(210.76208865,389.58873430) rotate(0) scale(1)"><use xlink:href="#smile" /></g>
+<g transform="translate(267.76916009,6.63260422) rotate(5) scale(1)"><use xlink:href="#moon" /></g>
+<g transform="translate(267.76916009,506.63260422) rotate(5) scale(1)"><use xlink:href="#moon" /></g>
+<g transform="translate(-19.73028331,105.55927754) rotate(-7) scale(1)"><use xlink:href="#glass" /></g>
+<g transform="translate(480.26971669,105.55927754) rotate(-7) scale(1)"><use xlink:href="#glass" /></g>
+<g transform="translate(15.37620814,250.07691334) rotate(-8) scale(1)"><use xlink:href="#moon" /></g>
+<g transform="translate(515.37620814,250.07691334) rotate(-8) scale(1)"><use xlink:href="#moon" /></g>
+<g transform="translate(250.95861201,238.25038732) rotate(6) scale(1)"><use xlink:href="#glass" /></g>
+<g transform="translate(-0.89730176,27.28133816) rotate(0) scale(1)"><use xlink:href="#moon" /></g>
+<g transform="translate(499.10269824,27.28133816) rotate(0) scale(1)"><use xlink:href="#moon" /></g>
+<g transform="translate(-0.89730176,527.28133816) rotate(0) scale(1)"><use xlink:href="#moon" /></g>
+<g transform="translate(499.10269824,527.28133816) rotate(0) scale(1)"><use xlink:href="#moon" /></g>
+<g transform="translate(189.30571522,275.67599667) rotate(9) scale(1)"><use xlink:href="#heart" /></g>
+<g transform="translate(175.00507560,34.86902575) rotate(-5) scale(1)"><use xlink:href="#star" /></g>
+<g transform="translate(83.00000000,83.00000000) scale(0.101795466071) translate(-481.3573913574,-317.4129638672)" />
+<g transform="translate(333.00000000,173.00000000) scale(0.101795466071) translate(-481.3573913574,-317.4129638672)" />
+<g transform="translate(103.00000000,333.00000000) scale(0.101795466071) translate(-481.3573913574,-317.4129638672)" />
+<g transform="translate(363.00000000,423.00000000) scale(0.101795466071) translate(-481.3573913574,-317.4129638672)" />
+</g></svg>

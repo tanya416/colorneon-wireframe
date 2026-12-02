@@ -1,0 +1,42 @@
+#instagram .ig-profile{display:flex;justify-content:center!important;align-items:center;gap:1.75rem;margin:0 auto 1.5rem!important;padding:.5rem 0!important}
+#instagram .ig-avatar-main{width:3rem;height:3rem}#instagram .ig-profile-name a{font-size:.875rem}#instagram .ig-profile-name span{font-size:.6875rem}#instagram .ig-stat{display:flex;flex-direction:column;align-items:flex-start;gap:.125rem;min-width:3.5rem}#instagram .ig-stat strong{font-size:.875rem}#instagram .ig-stat span{font-size:.6875rem;color:#736b7c}
+#instagram .ig-post-track{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:.125rem!important;overflow:hidden;border-radius:.875rem}
+#instagram .ig-post{position:relative;border:0!important;border-radius:0!important;min-width:0;overflow:hidden;background:#111}
+#instagram .ig-post-header{display:none!important}#instagram .ig-post-media{display:block;aspect-ratio:4/5!important;position:relative}#instagram .ig-post-media>small{position:absolute;right:.75rem;top:.75rem;color:#fff;font-size:.5625rem;z-index:2;text-shadow:0 1px 3px #000}
+#instagram .ig-hover-caption{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1rem;padding:1.5rem!important;background:#000b!important;color:#fff;opacity:0;transform:translateY(.5rem);transition:opacity .25s,transform .25s;pointer-events:none}
+#instagram .ig-hover-caption .real-ig-caption{display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden;text-align:center;color:#fff!important;font-size:.8125rem;margin:0;line-height:1.6}
+#instagram .ig-hover-caption .ig-post-actions,#instagram .ig-hover-caption .ig-source-link{color:#fff!important;pointer-events:auto}
+#instagram .ig-post:hover .ig-hover-caption,#instagram .ig-post:focus-within .ig-hover-caption,#instagram .ig-post:focus .ig-hover-caption{opacity:1;transform:none}
+#instagram .ig-carousel>button{display:none!important}
+@media(max-width:45rem){#instagram .ig-post-track{grid-template-columns:repeat(3,minmax(0,1fr))!important}#instagram .ig-post-media{aspect-ratio:1!important}#instagram .ig-hover-caption{padding:.5rem!important;gap:.375rem}#instagram .ig-hover-caption .real-ig-caption{font-size:.5625rem;-webkit-line-clamp:3}#instagram .ig-post-actions svg{width:.875rem;height:.875rem}#instagram .ig-source-link{font-size:.5rem}}
+.canvas.mobile #instagram .ig-post-track{grid-template-columns:repeat(3,minmax(0,1fr))!important}.canvas.mobile #instagram .ig-post-media{aspect-ratio:1!important}.canvas.mobile #instagram .ig-hover-caption{padding:.5rem!important;gap:.375rem}.canvas.mobile #instagram .ig-hover-caption .real-ig-caption{font-size:.5625rem;-webkit-line-clamp:3}
+@media(prefers-reduced-motion:reduce){#instagram .ig-hover-caption{transition:none}}
+#instagram .ig-post-media{aspect-ratio:1/1!important}
+#instagram .ig-post-track{max-height:calc((100vw - 8rem)/2);overflow-y:auto!important;scrollbar-width:none;overscroll-behavior-y:contain}
+#instagram .ig-post-track::-webkit-scrollbar{display:none}
+#instagram .ig-post-media .ig-format-icon{position:absolute;right:.75rem;top:.75rem;width:1.25rem;height:1.25rem;padding:0;background:none!important;color:white!important;display:block;z-index:3;filter:drop-shadow(0 .0625rem .1875rem #0005)}
+#instagram .ig-format-icon svg{width:100%;height:100%;display:block}
+@media(max-width:45rem){#instagram .ig-post-track{max-height:calc((100vw - 3rem)/2)}#instagram .ig-post-media .ig-format-icon{width:1rem;height:1rem;right:.375rem;top:.375rem}}
+.canvas.mobile #instagram .ig-post-track{max-height:11.5rem}.canvas.mobile #instagram .ig-post-media .ig-format-icon{width:1rem;height:1rem;right:.375rem;top:.375rem}
+#instagram .ig-post-track{grid-template-columns:repeat(4,minmax(0,1fr))!important;max-height:none!important;overflow:visible!important}
+#instagram .ig-post-media{aspect-ratio:1/1!important;height:auto!important;min-height:0!important}
+@media(max-width:45rem){#instagram .ig-post-track{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-height:none!important;overflow:visible!important}}
+.canvas.mobile #instagram .ig-post-track{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-height:none!important;overflow:visible!important}
+#instagram{padding-top:1rem!important;padding-bottom:1rem!important}
+#instagram .ig-profile{margin-bottom:1rem!important}
+#instagram .ig-post-track{max-height:25rem!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior-y:contain;scrollbar-width:thin;scrollbar-color:#c5b7d2 transparent}
+#instagram .ig-post-track::-webkit-scrollbar{display:block;width:.25rem}#instagram .ig-post-track::-webkit-scrollbar-thumb{background:#c5b7d2;border-radius:1rem}
+@media(max-width:45rem){#instagram .ig-post-track{max-height:16rem!important}.ig-mobile-profile{padding-bottom:.75rem}}
+.canvas.mobile #instagram .ig-post-track{max-height:16rem!important}
+#instagram .ig-post-track{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-auto-rows:auto;align-content:start;max-width:72rem;margin-left:auto;margin-right:auto;max-height:28rem!important;overflow-y:scroll!important;scrollbar-gutter:stable}
+#instagram .ig-post{height:auto!important;align-self:start}
+#instagram .ig-post-media{width:100%;aspect-ratio:1!important}
+@media(max-width:45rem){#instagram .ig-post-track{max-height:16rem!important}}
+.canvas.mobile #instagram .ig-post-track{max-height:16rem!important}
+#instagram{position:relative;isolation:isolate}.ig-packaging-icons{position:absolute;inset:0;pointer-events:none;z-index:-1}.ig-packaging-icons img{position:absolute;height:auto;opacity:.35;filter:opacity(.8)}
+@media(max-width:80rem){.ig-packaging-icons img{opacity:.18}.ig-packaging-icons img[style*="left"]{left:.25rem!important}.ig-packaging-icons img[style*="right"]{right:.25rem!important}}
+@media(max-width:45rem){.ig-packaging-icons{display:none}}
+.canvas.mobile .ig-packaging-icons{display:none}
+
+/* Visible packaging accents in the side gutters. */
+#instagram .ig-packaging-icons{z-index:0}#instagram .ig-packaging-icons img{opacity:.7;filter:none}#instagram .ig-profile,#instagram .ig-carousel{position:relative;z-index:1}
