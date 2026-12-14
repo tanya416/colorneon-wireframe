@@ -1,0 +1,687 @@
+/* Shared by the page shell, product tools and independently rendered sections.
+   The layer gives design decisions priority over the wireframe's local styles. */
+@layer color-neon {
+  body, :host, .cn-page {font:var(--cn-body); color:var(--cn-black)}
+  :where(body,button,input,select,textarea,h1,h2,h3,h4,p,label,summary,nav,a,blockquote) {font-family:var(--cn-font)!important}
+  :is(h1,h2,h3,h4):not(:is(.cn-mega *, .cn-drawer *, .cn-footer *)) {letter-spacing:var(--cn-track-title)!important;text-shadow:none!important}
+  h1:not(:is(.cn-mega *, .cn-drawer *, .cn-footer *)) {font:var(--cn-h1)!important}
+  h2:not(:is(.cn-mega *, .cn-drawer *, .cn-footer *)) {font:var(--cn-h2)!important}
+  h3:not(:is(.cn-mega *, .cn-drawer *, .cn-footer *)) {font:var(--cn-h3)!important}
+  :where(article,[class$="-card"]) :is(h3,h4) {font:var(--cn-card-title)!important}
+  h1 em,h2 em,.category-heading-accent,:is(h1,h2) span[style*="italic"] {color:var(--accent-heading,var(--cn-purple))!important;font-family:var(--cn-font)!important;font-style:italic!important;font-weight:400!important;font-size:inherit!important;background:none!important;-webkit-text-fill-color:currentColor!important}
+  p:not(:is(.cn-mega *, .cn-drawer *, .cn-footer *)) {font:var(--cn-body)!important}
+  :is([class$="-lead"],.pro-hero-copy>p,.cn-hero-copy>p) {font:var(--cn-lead)!important;max-width:var(--cn-reading)}
+  p a:not([class]) {color:var(--accent-link,var(--cn-purple));text-decoration:underline;text-underline-offset:.15em}
+  :where(.pro-creations,.cn-footer,footer,.cn-hero,.cn-dark,.cn-highlights,[data-theme="dark"]) {--accent-heading:var(--cn-lime);--accent-link:var(--cn-white);--action-fill:var(--cn-purple-light);--focus:var(--cn-focus-ring-dark)}
+  :where(.pro-creations) {background-color:var(--cn-black)!important;color:var(--cn-white)}
+  :focus-visible {outline:var(--focus,var(--cn-focus-ring))!important;outline-offset:var(--cn-focus-gap)!important}
+  :where(.cn-solid,.cn-outline,.cn-header-quote,.rgb-button,.cnp-button,.cn-product-cta,.pro-primary,.pro-outline,.lu-route-cta,.cn-room-cta,.lu-polaroid-cta,.rv-primary-action,.product-bento-cta,.contact-submit button,.cta,.cn-btn,.collection-intro .actions>a,.cn-configurator a[href="#formulaire-logo"],.cn-logo-form button[type="submit"]) {
+    box-sizing:border-box!important;display:inline-flex;align-items:center;justify-content:center;
+    min-height:var(--cn-btn-h-md)!important;height:auto!important;min-width:96px;max-width:100%;
+    padding:12px var(--cn-btn-pad-md)!important;gap:8px!important;border:1px solid transparent!important;
+    border-radius:var(--cn-btn-radius)!important;background:var(--action-fill,var(--cn-purple))!important;
+    color:var(--cn-white)!important;font:var(--cn-button)!important;text-transform:none!important;
+    letter-spacing:normal!important;text-align:center;text-decoration:none!important;box-shadow:none!important;text-shadow:none!important;
+    transition:box-shadow var(--cn-time-hover) ease-out,scale var(--cn-time-press) ease-out;
+  }
+  :is(.cn-outline,.cn-header-quote,.pro-outline,.rgb-button.outline,.cn-btn--secondary) {background:var(--cn-white)!important;color:var(--cn-black)!important;border:var(--cn-border-field)!important}
+  :is(.contact-submit button,.cn-btn--lime,.cn-logo-form button[type="submit"]) {background:var(--cn-lime)!important;color:var(--cn-black)!important}
+  :is(.cn-hero-copy,.pro-hero-copy) :is(.cn-solid,.cn-outline,.pro-primary,.pro-outline) {min-height:var(--cn-btn-h-lg)!important;padding-inline:var(--cn-btn-pad-lg)!important}
+  :is(.cn-solid,.pro-primary,.contact-submit button,.cn-btn--primary) :is(.arrow,[class$="-arrow"],.lucide-arrow-right) {display:none!important}
+  :is(.cn-solid,.cn-outline,.pro-primary,.pro-outline,.rgb-button,.cn-btn,.contact-submit button):active {scale:.97;box-shadow:none!important}
+  @media(hover:hover) {
+    :is(.cn-solid,.cn-outline,.pro-primary,.pro-outline,.rgb-button,.cn-btn,.contact-submit button):hover {box-shadow:var(--cn-shadow-low)!important}
+    :is(.cn-outline,.pro-outline,.cn-btn--secondary):hover {background:var(--cn-tint)!important}
+  }
+  :is(.cfg-tab,.cfg-seg,.cfg-opt,[role="tab"]) {font-family:var(--cn-font)!important;border-radius:var(--cn-radius-pill)!important}
+  :is([role="tab"][aria-selected="true"],.cfg-tab.active,.cfg-seg.active,.cfg-opt.active) {background:var(--cn-lime)!important;color:var(--cn-black)!important;box-shadow:none!important}
+  button:disabled {color:var(--cn-field)!important;background-color:var(--cn-disabled)!important;box-shadow:none!important;cursor:default}
+  :where(input:not([type]),input:is([type="text"],[type="email"],[type="tel"],[type="search"],[type="number"],[type="url"]),select,textarea) {
+    box-sizing:border-box!important;max-width:100%;min-height:var(--cn-field-h)!important;
+    font:var(--cn-field-text)!important;color:var(--cn-black)!important;background-color:var(--cn-white)!important;
+    border:var(--cn-border-field)!important;border-radius:var(--cn-radius-12)!important;padding:10px 12px;
+  }
+  textarea {min-height:120px!important}
+  ::placeholder {color:var(--cn-grey)!important;opacity:1}
+  :is(input,textarea,select):focus {border-color:var(--cn-purple)!important}
+  [aria-invalid="true"] {border:2px solid var(--cn-red)!important}
+  :where(input[type="checkbox"],input[type="radio"]) {accent-color:var(--cn-purple);width:20px;height:20px}
+  label {font-family:var(--cn-font)!important}
+  svg.lucide :is(path,circle,line,rect,polygon,polyline,ellipse) {stroke-width:var(--cn-icon-line)!important;vector-effect:non-scaling-stroke}
+  :is(.cn-menu-toggle,.cn-cart,.cn-search,.cn-account,.cn-close,.cl-cart,.cl-heart,.ig-next,.ig-prev) {min-width:var(--cn-tap);min-height:var(--cn-tap)}
+  :where(.cn-hero-actions,.pro-hero-actions,.pro-actions,[class$="-cta-row"]) {gap:var(--cn-space-12)!important}
+  :where(.pro-section-heading,[class$="-section-heading"]) {text-align:left!important}
+  @media(max-width:767px) {
+    :is(.cn-hero-actions,.pro-hero-actions,.pro-actions,[class$="-cta-row"]) {display:flex!important;flex-direction:column!important;align-items:stretch!important}
+    :is(.cn-hero-actions,.pro-hero-actions,.pro-actions,[class$="-cta-row"]) > :is(a,button) {width:100%!important;min-height:var(--cn-btn-h-lg)!important}
+    :is([role="tab"],.cfg-tab,.cfg-seg,.cfg-opt) {min-height:var(--cn-tap)}
+  }
+  @media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  }
+}
+
+@layer color-neon {
+  :root, :host, #cn-redesign, .cn-page {--cn-font-family:var(--cn-font)!important;font-family:var(--cn-font)!important}
+  :where(.cn-hero-copy,.pro-hero-copy,.lu-intro,.contact-heading,.collection-intro,.pro-section-heading,.product-bento-intro,.category-title-row) :is(h1,h2,p) {text-align:start!important}
+  :where(.pro-gallery-heading,.pro-how>.pro-section-heading,.category-intro,.contact-heading) {max-width:var(--cn-content);margin-inline:auto}
+  :where(.cnp-section,.pro-section,.cl-listing,.contact-page,.rgb-section):not(.pro-hero):not(.pro-creations) {box-sizing:border-box;max-width:var(--cn-content);margin-inline:auto}
+  .cn-mast {background:var(--cn-glass-bg)!important;backdrop-filter:blur(var(--cn-glass-blur))!important}
+  :is(h1,h2) :is(em,[style*="italic"],.category-heading-accent)::after {background-image:none!important;content:none!important}
+  .cn-hero-copy h1 span {background:none!important;-webkit-text-fill-color:currentColor!important}
+  .cn-hero-copy h1 em {color:var(--cn-lime)!important}
+  :is(.cn-solid,.pro-primary,.cn-product-cta,.contact-submit button,.product-bento-cta,.collection-intro .actions>a:first-child) > span[aria-hidden="true"]:last-child {display:none!important}
+  .collection-intro .actions>a+a {background:var(--cn-white)!important;color:var(--cn-black)!important;border:var(--cn-border-field)!important}
+  :where(.pro-actions,.actions,.contact-fields) {gap:var(--cn-space-12)}
+  :where(.contact-fields,.contact-enquiry) label {font:var(--cn-label)!important}
+  :where(.cl-card,.rgb-card,.pro-polaroid,.collection-card,.contact-form-card) {border-radius:var(--cn-radius-20)!important;box-shadow:none!important}
+  :where(.pro-creations,.cn-highlights,.cn-footer) :is(h1,h2) em {color:var(--cn-lime)!important}
+  :where(.pro-gallery-heading,.pro-section-heading,.contact-heading) p {color:var(--cn-grey)}
+  :where(.pro-creations,.cn-highlights,.cn-footer) p {color:var(--cn-dark-grey)}
+  @media(max-width:767px) {
+    .collection-intro .actions {display:flex;flex-direction:column;gap:12px}
+    .collection-intro .actions>a {width:100%!important}
+  }
+}
+
+@layer color-neon {button[data-font] {font-family:revert-layer!important} .pro-hero-icons img,.process-icon-layer img {opacity:.35!important;animation:none!important}}
+
+@layer color-neon {
+.tx-intro {text-align:left!important;max-width:var(--cn-content);margin-inline:auto}
+.tx-editor {max-width:var(--cn-content)!important;margin-inline:auto!important}
+.tx-toolbar button,.tx-view-tabs button {min-height:44px!important;font:var(--cn-button-small)!important}
+.pro-hero {background:var(--cn-white)!important}
+.cn-mast {box-shadow:var(--cn-shadow-high)!important}
+}
+
+@layer color-neon {
+ .cn-choice-group {display:flex;flex-wrap:wrap;gap:8px;margin-block:8px 24px}
+ .cn-choice-chip {min-height:44px;padding:8px 16px;border:var(--cn-border-field);border-radius:var(--cn-radius-pill);background:var(--cn-white);color:var(--cn-black);font:var(--cn-label);cursor:pointer}
+ .cn-choice-chip[aria-pressed="true"] {background:var(--cn-lime);border-color:var(--cn-black);font-weight:600}
+ select[hidden] {display:none!important}
+}
+
+@layer color-neon {
+  #cn-redesign .cn-hero .cn-hero-actions .cn-outline {
+    background:var(--cn-white)!important;
+    color:var(--cn-black)!important;
+    border:var(--cn-border-field)!important;
+    box-shadow:none!important;
+  }
+}
+
+@layer color-neon {
+  /* Product-card titles use their component role regardless of heading level. */
+  :is(.category-card,.cl-card,.shop-preview-card,.cn-product-card,.pb-card,.rgb-card,.collection-card,.pro-compare-card,.contact-form-card) {
+    container-type:inline-size;
+  }
+  :is(.category-card-caption,.cl-caption,.shop-preview-card,.cn-product-card,.pb-card-copy,.rgb-card,.collection-card,.pro-compare-card,.contact-form-card)
+    :is(h1,h2,h3,h4,[class*="card-title"],[class*="card-name"],[class*="product-title"]),
+  :is(.gallery-project-title,.shop-product-name,.cl-card-title) {
+    font:var(--cn-card-title)!important;
+    letter-spacing:var(--cn-track-title)!important;
+    text-transform:none!important;
+  }
+  :is(.cl-price-line strong,.shop-current-price,.shop-price,.product-price,.cn-product-price) {
+    font:var(--cn-price)!important;
+    color:var(--cn-black)!important;
+  }
+  :is(.cl-price-line del,.shop-old-price) {font:var(--cn-small)!important;color:var(--cn-grey)!important}
+  @container (max-width:239px) {
+    :is(.category-card-caption,.cl-caption,.shop-preview-card,.cn-product-card,.pb-card-copy,.rgb-card,.collection-card,.pro-compare-card,.contact-form-card)
+      :is(h1,h2,h3,h4,[class*="card-title"],[class*="card-name"],[class*="product-title"]),
+    :is(.cl-price-line strong,.shop-current-price,.shop-price,.product-price,.cn-product-price) {
+      font:var(--cn-card-title-small)!important;
+    }
+  }
+}
+
+@layer color-neon {
+  :is(.eyebrow,.section-kicker,.pro-kicker,[class$="-eyebrow"],[class$="-kicker"]) {
+    font:var(--cn-caps)!important;letter-spacing:var(--cn-track-caps)!important;text-transform:uppercase!important;color:var(--cn-grey);
+  }
+  :is(.cl-badge,.cn-tag,.pro-tag) {
+    font:var(--cn-tag)!important;letter-spacing:var(--cn-track-caps)!important;text-transform:uppercase!important;
+  }
+  :is(.contact-fields label,.contact-form-card label,.tx-controls label,.cfg-scroll label,.cn-logo-form label) {
+    font:var(--cn-label)!important;
+  }
+  :is(blockquote,[class$="-quote"],[class$="-quote-text"]) {
+    font:var(--cn-quote)!important;
+  }
+  :is(.section-lead,.intro-lead,.collection-intro p,.pro-hero-copy>p,.contact-heading>p) {
+    font:var(--cn-lead)!important;max-width:var(--cn-reading);
+  }
+  :is(.cnp-section,.pro-section,.rgb-section) small {
+    font:var(--cn-small)!important;color:var(--cn-grey);
+  }
+}
+
+/* 9 December 2026: six fixes (text sizes, product names, section titles, header quote, icons). */
+@layer color-neon {
+  /* 1. Phone category cards: title above description in size. */
+  @media(max-width:767px) {
+    .category-card .category-card-caption h3 {font:600 15px/20px var(--cn-font)!important;letter-spacing:normal!important}
+    .category-card .category-card-caption p {
+      font:400 12px/16px var(--cn-font)!important;
+      display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;line-clamp:2;overflow:hidden!important;
+    }
+  }
+
+  /* 2. Nothing under 12px. */
+  :is(.shop-product-badge,.pb-caption-badge,.cl-badge,.cn-tag,.pro-tag) {font:var(--cn-tag)!important;letter-spacing:var(--cn-track-caps)!important;height:auto!important;min-height:0!important}
+  .cn-cart-count {box-sizing:border-box!important;min-width:20px!important;width:auto!important;height:20px!important;padding:0 5px!important;border-radius:var(--cn-radius-pill)!important;font:600 12px/20px var(--cn-font)!important;text-align:center!important}
+  :is(.cn-language-options button span,.all-reviews-link span,.cn-footer small) {font-size:12px!important;line-height:16px!important}
+  /* Safety net: runtime.js marks any remaining text computed under 12px. */
+  /* :not(#a#b#c) only raises specificity so older page rules cannot win. */
+  .cn-min-text:not(#cn-x#cn-y#cn-z) {font-size:12px!important;line-height:16px!important}
+
+  /* 3. Product names wrap to two lines, price stays below. */
+  :is(.shop-preview-caption h3,.shop-product-name,.cl-card-title) {
+    display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;line-clamp:2;
+    white-space:normal!important;text-overflow:clip!important;overflow:hidden!important;overflow-wrap:anywhere;
+  }
+
+  /* 4. One style for every section title (Title 2). */
+  :is(.review-heading-copy h3,.collage-small-heading,.collage-editorial) {
+    font:var(--cn-h2)!important;letter-spacing:var(--cn-track-title)!important;text-transform:none!important;
+  }
+  :is(.collage-small-heading,.collage-editorial) > span {font:inherit!important;letter-spacing:inherit!important}
+  /* The two product-collage titles ("Un peu de lumière..." and "Votre prochain coup de cœur...") 4 px smaller than the other section titles (10 Dec 2026): 26/32 px desktop, 19/24 px phone. Back: delete these two lines. */
+  :is(#product-collage,#product-collage-bottom) > .collage-small-heading:not(#cn-x#cn-y#cn-z) {--cn-h2:700 26px/32px var(--cn-font)}
+  @media(max-width:767px) {:is(#product-collage,#product-collage-bottom) > .collage-small-heading:not(#cn-x#cn-y#cn-z) {--cn-h2:700 19px/24px var(--cn-font)}}
+  :is(h1,h2,.review-heading-copy h3,.collage-small-heading,.collage-editorial) :is(em,.category-heading-accent,.review-heading-accent) {
+    font-family:var(--cn-font)!important;font-size:inherit!important;line-height:inherit!important;
+    font-style:italic!important;font-weight:400!important;letter-spacing:var(--cn-track-title)!important;
+  }
+
+  /* 6. Header quote button reads as a button, not as a quotation. */
+  a.cn-header-quote:not(#cn-x#cn-y#cn-z) {font:var(--cn-button-weight,500) 15px/20px var(--cn-font)!important;letter-spacing:normal!important}
+  /* Button labels a little lighter (9 Dec 2026, Lea): Medium 500 instead of 600. Size and spacing unchanged. One number: */
+  :root {--cn-button-weight:500}
+  :is(.cn-solid,.cn-outline,.cn-header-quote,.cn-drawer-quote,.rgb-button,.cnp-button,.cn-product-cta,.pro-primary,.pro-outline,.lu-route-cta,.cn-room-cta,.lu-polaroid-cta,.rv-primary-action,.product-bento-cta,.contact-submit button,.cta,.cn-btn,.collection-intro .actions>a,.cn-configurator a[href="#formulaire-logo"],.cn-logo-form button[type="submit"],.blog-read):not(#cn-x#cn-y) {font-weight:var(--cn-button-weight)!important}
+  /* Hero buttons only (9 Dec 2026, Lea's reference picture): taller, more side room, bold label. Other buttons keep 500.
+     Picture measured at her 125% screen zoom: 67 px high, 33 px side room, 17 px gap -> 54 / 26 / 14 CSS px. */
+  :root {--cn-hero-button-height:54px;--cn-hero-button-padding-x:26px;--cn-hero-button-weight:700;--cn-hero-button-gap:14px}
+  :is(.cn-hero-actions,.pro-hero-actions):not(#cn-x#cn-y#cn-z) {gap:var(--cn-hero-button-gap)!important}
+  :is(.cn-hero-actions,.pro-hero-actions) > :is(.cn-solid,.cn-outline,.pro-primary,.pro-outline):not(#cn-x#cn-y#cn-z) {
+    min-height:var(--cn-hero-button-height)!important;padding-block:0!important;padding-inline:var(--cn-hero-button-padding-x)!important;
+    font-weight:var(--cn-hero-button-weight)!important;
+  }
+
+  /* 6. Lucide icons that replace typed characters. */
+  svg.cn-glyph {display:inline-block;width:1em;height:1em;flex:none;vertical-align:-0.125em;overflow:visible}
+  /* Product cards with the name and price on the photo: homepage collages (.shop-preview-*)
+     and collection pages (.cl-*). Small card style, white price, darker bottom shade, 44px buttons. */
+  :is(.shop-preview-caption,.cl-caption) :is(h1,h2,h3,h4):not(#cn-x) {font:600 14px/18px var(--cn-font)!important;letter-spacing:normal!important;color:var(--cn-white)!important}
+  :is(.shop-preview-caption,.cl-caption) :is(.shop-current-price,.shop-price,strong):not(#cn-x) {display:block;font:600 14px/18px var(--cn-font)!important;color:var(--cn-white)!important}
+  :is(.shop-preview-caption,.cl-caption) :is(.shop-old-price,del):not(#cn-x) {font:400 12px/16px var(--cn-font)!important;color:rgba(255,255,255,.7)!important}
+  @media(max-width:767px) {
+    :is(.shop-preview-caption,.cl-caption) :is(h1,h2,h3,h4,.shop-current-price,.shop-price,strong):not(#cn-x) {font-size:13px!important;line-height:18px!important}
+  }
+  /* Very light, uneven blur behind the text (9 Dec 2026, Lea: "too much black, not uneven, I want it very light").
+     The band is the text block (name + price, or title + description) plus a --cn-card-fade above it, so it follows
+     1 or 2 lines and phone sizes. It sits inside the masked photo: rounded corners and the cart cut still apply.
+     Tint and blur are both strongest at the bottom edge and fade smoothly to nothing at the top: no flat box, no edge.
+     White text is kept readable by its shadow rather than by darkness (below 4.5:1 on light photos, accepted by Lea).
+     Change the numbers here: */
+  :is(.shop-preview-card,.cl-card,.category-card) {--cn-card-blur-max:3px;--cn-card-tint-bottom:.34;--cn-card-tint-top:0}
+  :is(.shop-preview-caption,.cl-caption,.category-card-caption):not(#cn-x) {
+    position:absolute!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;z-index:1!important;
+    min-height:0!important;box-sizing:border-box!important;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;
+    --cn-card-fade:36px;padding-top:var(--cn-card-fade)!important;
+    /* Eased tint from the bottom edge: 100% / 88% / 53% / 20% of --cn-card-tint-bottom, then --cn-card-tint-top at the top. */
+    background:linear-gradient(to top,
+      rgba(40,36,44,var(--cn-card-tint-bottom)) 0%,
+      rgba(40,36,44,calc(var(--cn-card-tint-bottom) * .88)) 30%,
+      rgba(40,36,44,calc(var(--cn-card-tint-bottom) * .53)) 55%,
+      rgba(40,36,44,calc(var(--cn-card-tint-bottom) * .2)) 80%,
+      rgba(40,36,44,var(--cn-card-tint-top)) 100%)!important;
+    -webkit-mask-image:none!important;mask-image:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+  }
+  /* Collection cards: same left and bottom spacing as before (the page had them as left/bottom offsets). */
+  .cl-caption:not(#cn-x) {padding-left:18px!important;padding-bottom:16px!important}
+  @media(max-width:900px) {.cl-caption:not(#cn-x) {padding-left:12px!important;padding-bottom:12px!important}}
+  @media(max-width:700px) {.cl-caption:not(#cn-x) {padding-left:11px!important;padding-bottom:11px!important}}
+  /* The page's old full-photo shades are switched off. */
+  :is(.shop-preview-photo,.cl-photo,.category-image):not(#cn-x)::before,
+  :is(.shop-preview-photo,.cl-photo,.category-image):not(#cn-x)::after {content:none!important;display:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+  /* Blur layers, the size of the band. */
+  :is(.shop-preview-caption,.cl-caption,.category-card-caption):not(#cn-x)::before,
+  :is(.shop-preview-caption,.cl-caption,.category-card-caption):not(#cn-x)::after {
+    content:""!important;display:block!important;position:absolute!important;inset:0!important;height:auto!important;
+    z-index:-1!important;pointer-events:none!important;background:none!important;
+  }
+  /* Layer A: --cn-card-blur-max from the bottom edge, fading out between 25% and 40% of the band. */
+  :is(.shop-preview-caption,.cl-caption,.category-card-caption):not(#cn-x)::before {
+    -webkit-backdrop-filter:blur(var(--cn-card-blur-max))!important;backdrop-filter:blur(var(--cn-card-blur-max))!important;
+    -webkit-mask-image:linear-gradient(to top,#000 0%,#000 25%,transparent 40%)!important;
+    mask-image:linear-gradient(to top,#000 0%,#000 25%,transparent 40%)!important;
+  }
+  /* Layer B: half of it, in from 20%, out softly by 85%, so the blur fades to nothing near the top. */
+  :is(.shop-preview-caption,.cl-caption,.category-card-caption):not(#cn-x)::after {
+    -webkit-backdrop-filter:blur(calc(var(--cn-card-blur-max) / 2))!important;backdrop-filter:blur(calc(var(--cn-card-blur-max) / 2))!important;
+    -webkit-mask-image:linear-gradient(to top,transparent 15%,#000 30%,#000 50%,transparent 85%)!important;
+    mask-image:linear-gradient(to top,transparent 15%,#000 30%,#000 50%,transparent 85%)!important;
+  }
+  :is(.shop-preview-caption,.cl-caption) :is(h1,h2,h3,h4,.shop-current-price,.shop-price,.shop-old-price,strong,del):not(#cn-x) {text-shadow:0 1px 2px rgba(10,10,10,.45),0 0 10px rgba(10,10,10,.3)!important}
+  /* Name on one line, cut with an ellipsis; the price stays whole on the line below. */
+  :is(.shop-preview-caption,.cl-grid:not(.cl-list-view) .cl-caption) :is(h1,h2,h3,h4):not(#cn-x) {display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;-webkit-line-clamp:unset!important;max-width:100%!important}
+  :is(.shop-preview-caption,.cl-caption) :is(.shop-old-price,del):not(#cn-x) {white-space:nowrap!important}
+  /* No blur support: a light shade instead. */
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+    :is(.shop-preview-caption,.cl-caption,.category-card-caption):not(#cn-x) {background:linear-gradient(to top,rgba(10,10,10,.45),rgba(10,10,10,0))!important}
+  }
+  /* Home service cards: keep their grid (text left, round arrow right), text at the bottom of the band.
+     Title and description on one line each, cut with an ellipsis before the arrow. The page's old dark shade (caption ::before) is replaced by a blur layer above. */
+  .category-card-caption:not(#cn-x) {display:grid!important;align-content:end!important;grid-template-columns:minmax(0,1fr) auto!important}
+  .category-card-caption:not(#cn-x) > :is(h3,p) {grid-column:1!important;min-width:0!important;max-width:100%!important;display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;-webkit-line-clamp:unset!important;line-clamp:none!important;text-shadow:0 1px 2px rgba(10,10,10,.45),0 0 10px rgba(10,10,10,.3)!important}
+  /* Heart and cart: 44px tap area, 36px white circle, 20px black icon with a 1.5px line. */
+  :is(.shop-preview-heart,.shop-preview-cart,.cl-heart,.cl-cart):not(#cn-x) {
+    box-sizing:border-box!important;width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;max-height:none!important;
+    padding:4px!important;border:0!important;border-radius:50%!important;
+    background:var(--cn-white)!important;background-clip:content-box!important;box-shadow:none!important;
+    color:var(--cn-black)!important;display:grid!important;place-items:center!important;
+  }
+  .cl-cart > span:not(#cn-x) {display:grid!important;place-items:center!important;width:100%!important;height:100%!important;padding:0!important;background:transparent!important;border-radius:0!important}
+  :is(.shop-preview-heart,.shop-preview-cart,.cl-heart,.cl-cart) svg:not(#cn-x) {width:20px!important;height:20px!important;flex:none;color:var(--cn-black)!important}
+  :is(.shop-preview-heart,.shop-preview-cart,.cl-heart,.cl-cart) svg :is(path,circle,line,polyline) {stroke-width:1.5px!important;vector-effect:non-scaling-stroke}
+  .shop-preview-heart:not(#cn-x) {top:4px!important;right:4px!important;bottom:auto!important;left:auto!important}
+  /* Heart (wishlist) on product cards, 9 Dec 2026: heart only, no white background. White line with a soft shadow
+     so it reads on light and dark photos. Liked = filled white heart (the page sets aria-pressed="true"). */
+  :is(.shop-preview-heart,.cl-heart):not(#cn-x) {bottom:auto!important;left:auto!important}
+  /* Icon 18px from 1100px (10px from top and right), 16px below (8px) (Lea, 9 Dec: smaller heart). Transparent padding keeps a 44 x 44 tap area centred on the icon. */
+  :is(.shop-preview-heart,.cl-heart):not(#cn-x) {background:transparent!important;box-shadow:none!important;border:0!important;color:var(--cn-white)!important;padding:14px!important;top:-6px!important;right:-6px!important}
+  :is(.shop-preview-heart,.cl-heart):not(#cn-x) svg:not(#cn-y) {width:16px!important;height:16px!important;color:var(--cn-white)!important;filter:drop-shadow(0 1px 3px rgba(10,10,10,.55))}
+  @media(min-width:1100px) {
+    :is(.shop-preview-heart,.cl-heart):not(#cn-x) {padding:13px!important;top:-3px!important;right:-3px!important}
+    :is(.shop-preview-heart,.cl-heart):not(#cn-x) svg:not(#cn-y) {width:18px!important;height:18px!important}
+  }
+  /* Square corner cut: 22% of the card width, and the same number of pixels in height.
+     Same path as the page (same corner curves), only moved up. --cn-cut-top = where the cut starts.
+     Home collage cards are always 1.1:1 -> 24.2% high, top 75.8%.
+     Collection grid cards are 1.2:1 from 701px (26.4%, top 73.6%) and 1.03:1 up to 700px (22.7%, top 77.3%). */
+  :is(#product-collage,#product-collage-bottom) .shop-preview-card {--cn-cut-top:75.8%}
+  :is(#product-collage,#product-collage-bottom) .shop-preview-photo:not(#cn-x) {
+    -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M6 0H94Q100 0 100 4.5V71.8Q100 75.8 95 75.8H84Q78 75.8 78 80.8V95.5Q78 100 72 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z'/%3E%3C/svg%3E")!important;
+    mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M6 0H94Q100 0 100 4.5V71.8Q100 75.8 95 75.8H84Q78 75.8 78 80.8V95.5Q78 100 72 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z'/%3E%3C/svg%3E")!important;
+  }
+  :is(#product-collage,#product-collage-bottom) .shop-preview-border path {d:path("M .06 0 H .94 Q 1 0 1 .045 V .718 Q 1 .758 .95 .758 H .84 Q .78 .758 .78 .808 V .955 Q .78 1 .72 1 H .06 Q 0 1 0 .955 V .045 Q 0 0 .06 0 Z")}
+  .cl-grid:not(.cl-list-view) .cl-card {--cn-cut-top:73.6%}
+  .cl-grid:not(.cl-list-view) .cl-photo:not(#cn-x) {
+    clip-path:none!important;
+    -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M6 0H94Q100 0 100 4.5V69.6Q100 73.6 95 73.6H84Q78 73.6 78 78.6V95.5Q78 100 72 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z'/%3E%3C/svg%3E")!important;
+    mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M6 0H94Q100 0 100 4.5V69.6Q100 73.6 95 73.6H84Q78 73.6 78 78.6V95.5Q78 100 72 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z'/%3E%3C/svg%3E")!important;
+    -webkit-mask-size:100% 100%!important;mask-size:100% 100%!important;-webkit-mask-repeat:no-repeat!important;mask-repeat:no-repeat!important;
+  }
+  .cl-grid:not(.cl-list-view) .cl-card-outline path {d:path("M .06 0 H .94 Q 1 0 1 .045 V .696 Q 1 .736 .95 .736 H .84 Q .78 .736 .78 .786 V .955 Q .78 1 .72 1 H .06 Q 0 1 0 .955 V .045 Q 0 0 .06 0 Z")}
+  @media(max-width:700px) {
+    .cl-grid:not(.cl-list-view) .cl-card {--cn-cut-top:77.3%}
+    .cl-grid:not(.cl-list-view) .cl-photo:not(#cn-x) {
+      -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M6 0H94Q100 0 100 4.5V73.3Q100 77.3 95 77.3H84Q78 77.3 78 82.3V95.5Q78 100 72 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z'/%3E%3C/svg%3E")!important;
+      mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M6 0H94Q100 0 100 4.5V73.3Q100 77.3 95 77.3H84Q78 77.3 78 82.3V95.5Q78 100 72 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z'/%3E%3C/svg%3E")!important;
+    }
+    .cl-grid:not(.cl-list-view) .cl-card-outline path {d:path("M .06 0 H .94 Q 1 0 1 .045 V .733 Q 1 .773 .95 .773 H .84 Q .78 .773 .78 .823 V .955 Q .78 1 .72 1 H .06 Q 0 1 0 .955 V .045 Q 0 0 .06 0 Z")}
+  }
+  /* Cart: a white rounded square that fills the cut, 3px from each side (visible = cut - 6px), 12px corners.
+     The ::before keeps the tap area at least 44 x 44 when the cut is small (phone), reaching over the photo. */
+  :is(.shop-preview-cart,.cl-cart):not(#cn-x) {
+    --cn-cart-gap:4px;
+    top:calc(var(--cn-cut-top,80%) + var(--cn-cart-gap))!important;left:calc(var(--cn-cut-left,78%) + var(--cn-cart-gap))!important;right:var(--cn-cart-gap)!important;bottom:var(--cn-cart-gap)!important;
+    width:auto!important;height:auto!important;min-width:0!important;min-height:0!important;
+    padding:0!important;border-radius:12px!important;background-clip:border-box!important;overflow:visible!important;
+  }
+  :is(.shop-preview-cart,.cl-cart):not(#cn-x)::before {content:""!important;display:block!important;position:absolute!important;top:auto!important;left:auto!important;right:calc(-1 * var(--cn-cart-gap))!important;bottom:calc(-1 * var(--cn-cart-gap))!important;width:max(44px,calc(100% + 2 * var(--cn-cart-gap)))!important;height:max(44px,calc(100% + 2 * var(--cn-cart-gap)))!important;background:none!important;pointer-events:auto!important}
+  /* Gap between the cart and the edge of the cut: 6px from 1100px (larger cut, see below), 4px on smaller screens. */
+  @media(min-width:1100px) {:is(.shop-preview-cart,.cl-cart):not(#cn-x) {--cn-cart-gap:6px}}
+  :is(.shop-preview-cart,.cl-cart):not(#cn-x)::after {display:none!important}
+  /* Icon: 26px on desktop, 20px on tablet and phone, always with at least 4px clear space inside the square. */
+  :is(.shop-preview-cart,.cl-cart) svg:not(#cn-x) {width:clamp(14px,calc(100% - 8px),20px)!important;height:clamp(14px,calc(100% - 8px),20px)!important}
+  @media(min-width:1100px) {
+    :is(.shop-preview-cart,.cl-cart) svg:not(#cn-x) {width:clamp(14px,calc(100% - 20px),24px)!important;height:clamp(14px,calc(100% - 20px),24px)!important}
+  }
+  @media(max-width:767px) {
+    :is(.shop-preview-cart,.cl-cart):not(#cn-x) {border-radius:10px!important}
+    :is(.shop-preview-cart,.cl-cart) svg:not(#cn-x) {width:clamp(14px,calc(100% - 8px),18px)!important;height:clamp(14px,calc(100% - 8px),18px)!important}
+  }
+  /* Name and price stop before the cut, so they never run under the cart. */
+  :is(.shop-preview-caption,.cl-caption):not(#cn-x) {padding-right:calc(100% - var(--cn-cut-left,78%) + 4px)!important}
+  /* From 1100px: a larger square cut, 24% of the card width (home about 59px, collection about 71px).
+     Same path and corner curves, cut starts at 76% across. Home 1.1:1 -> top 73.6%. Collection 1.2:1 -> top 71.2%. */
+  @media(min-width:1100px) {
+    :is(#product-collage,#product-collage-bottom) .shop-preview-card {--cn-cut-top:73.6%;--cn-cut-left:76%}
+    :is(#product-collage,#product-collage-bottom) .shop-preview-photo:not(#cn-x) {
+      -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M6 0H94Q100 0 100 4.5V69.6Q100 73.6 95 73.6H82Q76 73.6 76 78.6V95.5Q76 100 70 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z'/%3E%3C/svg%3E")!important;
+      mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M6 0H94Q100 0 100 4.5V69.6Q100 73.6 95 73.6H82Q76 73.6 76 78.6V95.5Q76 100 70 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z'/%3E%3C/svg%3E")!important;
+    }
+    :is(#product-collage,#product-collage-bottom) .shop-preview-border path {d:path("M .06 0 H .94 Q 1 0 1 .045 V .696 Q 1 .736 .95 .736 H .82 Q .76 .736 .76 .786 V .955 Q .76 1 .70 1 H .06 Q 0 1 0 .955 V .045 Q 0 0 .06 0 Z")}
+    .cl-grid:not(.cl-list-view) .cl-card {--cn-cut-top:71.2%;--cn-cut-left:76%}
+    .cl-grid:not(.cl-list-view) .cl-photo:not(#cn-x) {
+      -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M6 0H94Q100 0 100 4.5V67.2Q100 71.2 95 71.2H82Q76 71.2 76 76.2V95.5Q76 100 70 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z'/%3E%3C/svg%3E")!important;
+      mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M6 0H94Q100 0 100 4.5V67.2Q100 71.2 95 71.2H82Q76 71.2 76 76.2V95.5Q76 100 70 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z'/%3E%3C/svg%3E")!important;
+    }
+    .cl-grid:not(.cl-list-view) .cl-card-outline path {d:path("M .06 0 H .94 Q 1 0 1 .045 V .672 Q 1 .712 .95 .712 H .82 Q .76 .712 .76 .762 V .955 Q .76 1 .70 1 H .06 Q 0 1 0 .955 V .045 Q 0 0 .06 0 Z")}
+  }
+  /* Below 1100px: keep the badge clear of the heart (same 12px text, tighter spacing; on a very narrow card it wraps to 2 lines). */
+  @media(max-width:1099px) {
+    :is(.shop-product-badge,.cl-badge):not(#cn-x) {letter-spacing:.02em!important;padding-left:6px!important;padding-right:6px!important;max-width:calc(100% - 50px)!important;white-space:normal!important}
+  }
+
+  /* Stars stay white on the Trustpilot green squares, at the size of the old character. */
+  svg.cn-glyph-star {fill:currentColor;width:.75em;height:.75em}
+}
+
+/* Header G (9 Dec 2026, your choice from the header options board, 1G1 with a bit of glass + 2G1).
+   Black announcement bar that scrolls away with the page. Under it, with no gap, a straight header from edge to edge,
+   square corners, no shadow. It sticks at the top and never hides.
+   Video pages = a page whose main starts with the hero (.cn-page > main > .cn-hero:first-child): the hero runs edge to edge
+   behind the header, and the header is light glass with a white logo, menu and icons until it is stuck at the top.
+   Stuck (runtime.js puts .cn-header-stuck on <html>), any open menu, and every other page: solid white, thin grey line.
+   Change the numbers here: */
+@layer color-neon {
+  :root {
+    --cn-bar-height:40px;--cn-bar-bg:var(--cn-black);--cn-bar-color:var(--cn-white);--cn-bar-font:500 13px/16px var(--cn-font);
+    --cn-header-height:72px;--cn-header-pad-x:40px;--cn-header-bg:var(--cn-white);--cn-header-line:var(--cn-line);--cn-header-color:var(--cn-black);
+    --cn-header-menu-font:500 15px/20px var(--cn-font); /* menu 15 px (10 Dec 2026, Lea), was 14 px */--cn-header-icon:24px;--cn-header-time:200ms;
+    --cn-header-quote-height:44px;--cn-header-quote-pad-x:16px;--cn-header-quote-font:500 12px/16px var(--cn-font);
+    --cn-header-glass-fill:rgba(255,255,255,.07);--cn-header-glass-blur:8px;--cn-header-glass-line:rgba(255,255,255,.25);
+    --cn-header-glass-color:var(--cn-white);--cn-header-glass-shadow:0 1px 2px rgba(10,10,10,.35);
+    /* Header on the video, black test (10 Dec 2026). To go back to the glass put: bg rgba(255,255,255,.07), header blur 8px, panel bg rgba(255,255,255,.07), panel blur 20px, line rgba(255,255,255,.25), shadow var(--cn-header-glass-shadow), muted rgba(255,255,255,.72), tile rgba(255,255,255,.12), top line transparent. */
+    --cn-header-video-bg:#0A0A0A;--cn-header-video-blur:0px;--cn-header-video-line:transparent;--cn-header-video-top-line:transparent;--cn-header-video-shadow:0 0 0 transparent;--cn-header-video-quote-bg:#A33BF0;--cn-header-video-quote-text:#FFFFFF;
+    /* Logo on the black header: #A33BF0. The logo is a PNG, so it is tinted with a filter (measured to within 1 unit of #A33BF0). Original purple: none. White: brightness(0) invert(1). */
+    --cn-header-video-logo:#A33BF0;--cn-header-video-logo-filter:brightness(0) invert(24%) sepia(71%) saturate(6827%) hue-rotate(264deg) brightness(122%) contrast(88%);
+    --cn-menu-panel-video-bg:#0A0A0A;--cn-menu-panel-video-blur:0px;--cn-menu-panel-video-muted:#A1A1A6;--cn-menu-panel-video-tile:#1D1D1F;
+  }
+  @media(max-width:1199px) {:root {--cn-header-pad-x:8px}}
+  @media(max-width:767px) {:root {--cn-header-height:60px;--cn-bar-height:36px;--cn-bar-font:500 12px/16px var(--cn-font)}}
+
+  /* Edge to edge: the bar, the header and the hero reach the window edges; the page clips the scrollbar width. */
+  .cn-page:has(> .cn-sticky-dock):not(#cn-x#cn-y#cn-z) {overflow-x:clip!important;overflow-y:visible!important}
+  .cn-sticky-dock:not(#cn-x#cn-y#cn-z) {display:contents!important}
+
+  /* Announcement bar: not sticky. */
+  .cn-sticky-dock > .cn-offer:not(#cn-x#cn-y#cn-z) {
+    position:relative!important;box-sizing:border-box!important;
+    height:var(--cn-bar-height)!important;min-height:var(--cn-bar-height)!important;max-height:var(--cn-bar-height)!important;
+    margin:0 calc(50% - 50vw)!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+    background:var(--cn-bar-bg)!important;color:var(--cn-bar-color)!important;font:var(--cn-bar-font)!important;
+  }
+  .cn-sticky-dock > .cn-offer .cn-offer-text:not(#cn-x#cn-y#cn-z) {font:var(--cn-bar-font)!important;color:inherit!important;overflow:hidden;text-overflow:ellipsis}
+  .cn-sticky-dock > .cn-offer .cn-offer-close:not(#cn-x#cn-y#cn-z) {color:inherit!important;background:transparent!important;height:var(--cn-bar-height)!important;min-height:var(--cn-bar-height)!important}
+  @media(hover:hover) {.cn-sticky-dock > .cn-offer .cn-offer-close:not(#cn-x#cn-y#cn-z):hover {background:rgba(255,255,255,.12)!important}}
+  /* Bar cross further in (10 Dec 2026): on desktop and tablet it sits right above the cart icon (header side padding + 10 px = 50 px at 1536);
+     on phone 8 px in (visual shift, the text keeps its place). Back: delete these two lines. */
+  @media(min-width:768px) {.cn-sticky-dock > .cn-offer .cn-offer-close:not(#cn-x#cn-y#cn-z) {right:calc(var(--cn-header-pad-x) + 2px)!important}} /* x 8 px more to the right (10 Dec 2026, Lea) */
+  @media(max-width:767px) {.cn-sticky-dock > .cn-offer .cn-offer-close:not(#cn-x#cn-y#cn-z) {position:relative!important;right:4px!important;left:auto!important}} /* x 4 px more to the right (10 Dec 2026) */
+  .cn-sticky-dock > .cn-offer:not(#cn-x#cn-y#cn-z) {--focus:var(--cn-focus-ring-dark)}
+
+  /* Header: straight, edge to edge, sticky at the top, always visible (the old hide-on-scroll is switched off). */
+  .cn-sticky-dock .cn-mast:not(#cn-x#cn-y#cn-z),
+  .cn-sticky-dock:is(.compact,.header-hidden,.no-announcement) .cn-mast:not(#cn-x#cn-y#cn-z) {
+    position:sticky!important;top:0!important;left:auto!important;right:auto!important;bottom:auto!important;z-index:40!important;
+    box-sizing:border-box!important;height:var(--cn-header-height)!important;min-height:var(--cn-header-height)!important;max-height:var(--cn-header-height)!important;
+    margin:0 calc(50% - 50vw) calc(-1 * var(--cn-header-height))!important;padding:0 var(--cn-header-pad-x)!important;
+    border:0!important;border-bottom:1px solid var(--cn-header-line)!important;border-radius:0!important;box-shadow:none!important;
+    background:var(--cn-header-bg)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;color:var(--cn-header-color)!important;
+    transform:none!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;
+    transition:background-color var(--cn-header-time) ease-out,border-color var(--cn-header-time) ease-out,color var(--cn-header-time) ease-out!important;
+  }
+  .cn-mast .cn-desktop-nav :is(.cn-nav-entry > a,.cn-desktop-nav > a):not(#cn-x#cn-y#cn-z) {
+    font:var(--cn-header-menu-font)!important;color:var(--cn-header-color)!important;text-shadow:none!important;
+    transition:color var(--cn-header-time) ease-out!important;
+  }
+  @media(hover:hover) {.cn-mast .cn-desktop-nav :is(.cn-nav-entry > a,.cn-desktop-nav > a):not(#cn-x#cn-y#cn-z):hover {color:var(--cn-purple)!important}}
+  .cn-mast :is(.cn-menu-toggle,.cn-search,.cn-account,.cn-cart):not(#cn-x#cn-y#cn-z) {
+    box-sizing:border-box!important;place-items:center!important;position:relative;
+    width:var(--cn-tap)!important;min-width:var(--cn-tap)!important;height:var(--cn-tap)!important;min-height:var(--cn-tap)!important;
+    padding:0!important;border:0!important;background:transparent!important;color:var(--cn-header-color)!important;
+    transition:color var(--cn-header-time) ease-out!important;
+  }
+  .cn-mast :is(.cn-search,.cn-account,.cn-cart):not(#cn-x#cn-y#cn-z) {display:grid!important}
+  .cn-mast > .cn-brand:not(#cn-x#cn-y#cn-z) {border:0!important}
+  .cn-mast :is(.cn-menu-toggle,.cn-search,.cn-account,.cn-cart) > svg:not(#cn-x#cn-y#cn-z) {width:var(--cn-header-icon)!important;height:var(--cn-header-icon)!important}
+  /* Header search, account and cart icons 22 px and 4 px closer; tap areas stay 44 px (10 Dec 2026, Lea). Was 24 px. */
+  .cn-mast :is(.cn-search,.cn-account,.cn-cart) > svg:not(#cn-x#cn-y#cn-z) {width:22px!important;height:22px!important}
+  .cn-mast :is(.cn-account,.cn-cart):not(#cn-x#cn-y#cn-z) {margin-left:-6px!important}
+  @media(max-width:767px) {.cn-mast :is(.cn-account,.cn-cart):not(#cn-x#cn-y#cn-z) {margin-left:0!important}} /* phone: 44 px tap areas side by side, no overlap */
+  .cn-mast .cn-language > summary:not(#cn-x#cn-y#cn-z) {color:var(--cn-header-color)!important;text-shadow:none!important;min-height:var(--cn-tap)!important}
+  .cn-mast a.cn-header-quote:not(#cn-x#cn-y#cn-z) {
+    min-height:var(--cn-header-quote-height)!important;height:var(--cn-header-quote-height)!important;padding:0 var(--cn-header-quote-pad-x)!important;
+    border:1px solid transparent!important;border-radius:var(--cn-radius-pill)!important;box-shadow:none!important;
+    background:var(--cn-purple)!important;color:var(--cn-white)!important;font:var(--cn-header-quote-font)!important;
+    transition:background-color var(--cn-header-time) ease-out,color var(--cn-header-time) ease-out!important;
+  }
+  /* Invisible tap area of 44 px around the smaller button; neighbours do not move. */
+  .cn-mast a.cn-header-quote:not(#cn-x#cn-y#cn-z) {position:relative!important}
+  .cn-mast a.cn-header-quote:not(#cn-x#cn-y#cn-z)::after {content:"";position:absolute;left:0;right:0;top:50%;height:max(100%,var(--cn-tap));transform:translateY(-50%)}
+  .cn-mast .cn-cart-count:not(#cn-x#cn-y#cn-z) {background:var(--cn-purple)!important;color:var(--cn-white)!important}
+  .cn-mast .cn-brand img:not(#cn-x#cn-y#cn-z) {filter:none!important;transition:filter var(--cn-header-time) ease-out}
+  /* Logo a bit larger (10 Dec 2026): scaled from its left edge on desktop, from its centre on phone and tablet; nothing around it moves. */
+  :root {--cn-header-logo-scale:1.2}
+  .cn-mast .cn-brand .cn-logo-art:not(#cn-x#cn-y#cn-z) {transform:scale(var(--cn-header-logo-scale));transform-origin:left center}
+  @media(max-width:1199px) {.cn-mast .cn-brand .cn-logo-art:not(#cn-x#cn-y#cn-z) {transform-origin:center}}
+  /* Menus that open from the header stay on white with the purple focus ring. */
+  .cn-mast :is(.cn-mega,.cn-search-preview,.cn-language-options):not(#cn-x#cn-y#cn-z) {--focus:var(--cn-focus-ring);color:var(--cn-black)}
+  /* Desktop menu panel (10 Dec 2026): attached under the header line, edge to edge, square, solid white. */
+  :root {--cn-menu-panel-bg:var(--cn-white);--cn-menu-panel-line:var(--cn-line);--cn-menu-panel-shadow:var(--cn-shadow-high);--cn-menu-panel-pad-y:32px}
+  .cn-mast .cn-mega:not(#cn-x#cn-y#cn-z) {
+    position:absolute!important;top:100%!important;left:0!important;right:0!important;width:auto!important;max-width:none!important;margin:0!important;
+    box-sizing:border-box!important;padding:var(--cn-menu-panel-pad-y) var(--cn-header-pad-x)!important;
+    border:0!important;border-top:1px solid var(--cn-menu-panel-line)!important;border-bottom:1px solid var(--cn-menu-panel-line)!important;border-radius:0!important;
+    background:var(--cn-menu-panel-bg)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:var(--cn-menu-panel-shadow)!important;
+  }
+  /* The header's own line is drawn by the panel's top line while it is open; no hover bridge is needed with no gap. */
+  .cn-mast .cn-mega:not(#cn-x#cn-y#cn-z)::before {display:none!important}
+  /* "En savoir plus" panel back to its earlier width (10 Dec 2026, Lea): 760 px (47.5rem), right-aligned as before the full-width change; still attached under the header, white, same line and padding. A line on its left side closes it. Back to full width: delete this line. */
+  .cn-mast .cn-mega.cn-information:not(#cn-x#cn-y#cn-z) {left:auto!important;right:0!important;width:min(47.5rem,100%)!important;border-left:1px solid var(--cn-menu-panel-line)!important}
+  /* Language list: the FR button is centred in the header, so half its height + half the header = just under the header line. */
+  /* Language control without country flags (10 Dec 2026): names and the FR code only. Flags back: delete this line. */
+  .cn-language-flag:not(#cn-x#cn-y#cn-z) {display:none!important}
+  .cn-mast .cn-language-options:not(#cn-x#cn-y#cn-z) {top:calc(50% + var(--cn-header-height) / 2 + 4px)!important;background:var(--cn-white)!important;border-radius:var(--cn-radius-12)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+
+  /* Video pages: the hero starts right under the bar, edge to edge, square, behind the header. */
+  .cn-page > main > .cn-hero:first-child:not(#cn-x#cn-y#cn-z) {margin-inline:calc(50% - 50vw)!important;border:0!important;border-radius:0!important}
+  /* The hero fills the first screen down to the bottom edge, so no strip of the page shows under it (10 Dec 2026). */
+  .cn-page > main > .cn-hero:first-child:not(#cn-x#cn-y#cn-z) {min-height:calc(100svh - var(--cn-bar-height))!important}
+  /* Video pages before the header is stuck (desktop menus included; burger, search and language list turn it white): light glass, white logo, menu and icons. */
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-sticky-dock .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])):not(#cn-x#cn-y#cn-z) {
+    background:var(--cn-header-video-bg)!important;box-shadow:inset 0 1px 0 var(--cn-header-video-top-line)!important;
+    -webkit-backdrop-filter:blur(var(--cn-header-video-blur))!important;backdrop-filter:blur(var(--cn-header-video-blur))!important;
+    border-bottom-color:var(--cn-header-video-line)!important;color:var(--cn-header-glass-color)!important;--focus:var(--cn-focus-ring-dark);
+  }
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) :is(.cn-desktop-nav .cn-nav-entry > a,.cn-desktop-nav > a,.cn-language > summary):not(#cn-x#cn-y#cn-z) {
+    color:var(--cn-header-glass-color)!important;text-shadow:var(--cn-header-video-shadow)!important;
+  }
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) :is(.cn-menu-toggle,.cn-search,.cn-account,.cn-cart):not(#cn-x#cn-y#cn-z) {
+    color:var(--cn-header-glass-color)!important;
+  }
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) :is(.cn-menu-toggle,.cn-search,.cn-account,.cn-cart,.cn-language > summary) svg:not(#cn-x#cn-y#cn-z) {
+    filter:drop-shadow(var(--cn-header-video-shadow));
+  }
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) a.cn-header-quote:not(#cn-x#cn-y#cn-z) {
+    background:var(--cn-header-video-quote-bg)!important;color:var(--cn-header-video-quote-text)!important;border-color:transparent!important;
+  }
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-cart-count:not(#cn-x#cn-y#cn-z) {
+    background:var(--cn-white)!important;color:var(--cn-black)!important;
+  }
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-brand img:not(#cn-x#cn-y#cn-z) {
+    filter:var(--cn-header-video-logo-filter)!important;
+  }
+  /* White header on the home video (10 Dec 2026): before scrolling the header now looks the same as the scrolled header
+     (same background, grey line, black menu and icons, purple logo, purple "Devis gratuit"). Back to the black header: delete these two rules. */
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-sticky-dock .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])):not(#cn-x#cn-y#cn-z) {
+    --cn-header-video-bg:var(--cn-header-bg);--cn-header-video-line:var(--cn-header-line);--cn-header-glass-color:var(--cn-header-color);
+    --cn-header-video-quote-bg:var(--cn-purple);--cn-header-video-quote-text:var(--cn-white);--cn-header-video-logo-filter:none;--focus:var(--cn-focus-ring);
+  }
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-cart-count:not(#cn-x#cn-y#cn-z) {
+    background:var(--cn-purple)!important;color:var(--cn-white)!important;
+  }
+
+  /* 10 Dec 2026: the menu panel stays white on the video header too. The dark/glass panel rules below only apply when <html> has the class cn-menu-panel-on-video (not set). */
+  /* Glass menu panel (10 Dec 2026): on the hero, header and open menu read as one sheet of glass.
+     The header's blur moves to a layer behind it, so the panel's own blur can see the video
+     (a blurred parent would otherwise hide the page from the panel). */
+  :root {--cn-menu-panel-glass-fill:var(--cn-header-glass-fill);--cn-menu-panel-glass-blur:20px;--cn-menu-panel-glass-muted:rgba(255,255,255,.72);--cn-menu-panel-glass-tile:rgba(255,255,255,.12)}
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-sticky-dock .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])):not(#cn-x#cn-y#cn-z) {
+    -webkit-backdrop-filter:none!important;backdrop-filter:none!important;will-change:auto!important;
+  }
+  html:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-sticky-dock .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])):not(#cn-x#cn-y#cn-z)::before {
+    content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;pointer-events:none!important;
+    -webkit-backdrop-filter:blur(var(--cn-header-video-blur))!important;backdrop-filter:blur(var(--cn-header-video-blur))!important;
+  }
+  .cn-mast .cn-mega:not(#cn-x#cn-y#cn-z) {transition:background-color var(--cn-header-time) ease-out,border-color var(--cn-header-time) ease-out,color var(--cn-header-time) ease-out!important}
+  html.cn-menu-panel-on-video:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-mega:not(#cn-x#cn-y#cn-z) {
+    background:var(--cn-menu-panel-video-bg)!important;
+    -webkit-backdrop-filter:blur(var(--cn-menu-panel-video-blur))!important;backdrop-filter:blur(var(--cn-menu-panel-video-blur))!important;
+    border-top-color:var(--cn-header-video-line)!important;border-bottom-color:var(--cn-header-video-line)!important;box-shadow:none!important;
+    color:var(--cn-white)!important;--focus:var(--cn-focus-ring-dark);
+  }
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+    html.cn-menu-panel-on-video:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-mega:not(#cn-x#cn-y#cn-z) {background:rgba(10,10,10,.72)!important}
+  }
+  /* Content on the glass: white text with the header's soft shadow, no purple. Photo cards and colour dots stay as they are. */
+  html.cn-menu-panel-on-video:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-mega :not(.cn-neon-card,.cn-neon-card *,.cn-collection-story,.cn-collection-story *,.cn-colour-dot):not(#cn-x#cn-y#cn-z) {
+    color:var(--cn-white)!important;-webkit-text-fill-color:currentColor!important;text-shadow:var(--cn-header-video-shadow)!important;border-color:var(--cn-header-video-line)!important;
+  }
+  html.cn-menu-panel-on-video:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-mega :is(small,p):not(.cn-neon-card *,.cn-collection-story *):not(#cn-x#cn-y#cn-z) {
+    color:var(--cn-menu-panel-video-muted)!important;
+  }
+  html.cn-menu-panel-on-video:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-mega :is(.cn-magic-link span,.cn-neon-footer-link):not(#cn-x#cn-y#cn-z) {
+    background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
+  }
+  html.cn-menu-panel-on-video:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-mega svg.cn-neon-heading-icon:not(#cn-x#cn-y#cn-z) {
+    background:var(--cn-menu-panel-video-tile)!important;color:var(--cn-white)!important;
+  }
+  html.cn-menu-panel-on-video:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-mega a:not(.cn-neon-card,.cn-collection-story):hover:not(#cn-x#cn-y#cn-z) {
+    color:var(--cn-white)!important;text-decoration:underline!important;text-underline-offset:3px;
+  }
+  /* A purple button inside the panel becomes a white pill with a black label, like "Devis gratuit" on the glass. */
+  html.cn-menu-panel-on-video:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-mega :is(.cn-step2-bottom,.cn-signage-footer,.cn-collections-bottom) > a:first-child:not(#cn-x#cn-y#cn-z),
+  html.cn-menu-panel-on-video:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-mega :is(.cn-step2-bottom,.cn-signage-footer,.cn-collections-bottom) > a:first-child *:not(#cn-x#cn-y#cn-z) {
+    background:var(--cn-white)!important;color:var(--cn-black)!important;text-shadow:none!important;box-shadow:none!important;text-decoration:none!important;
+  }
+  html.cn-menu-panel-on-video:not(.cn-header-stuck) .cn-page:has(> main > .cn-hero:first-child) .cn-mast:not(:has(.cn-menu-toggle[aria-expanded="true"],.cn-search[aria-expanded="true"],details[open])) .cn-mega :is(.cn-step2-bottom,.cn-signage-footer,.cn-collections-bottom) > a:first-child *:not(#cn-x#cn-y#cn-z) {background:none!important}
+
+  /* Footer, black and edge to edge (10 Dec 2026). The newsletter card, the e-mail field, the Trustpilot stars and the payment logos keep their own look. */
+  :root {--cn-footer-bg:#0A0A0A;--cn-footer-title:var(--cn-white);--cn-footer-link:#D2D2D7;--cn-footer-muted:#A1A1A6;--cn-footer-line:#3A3A3C;--cn-footer-tile:#1D1D1F;
+    --cn-footer-logo-filter:var(--cn-header-video-logo-filter)}
+  .cn-page:has(> footer.cn-footer):not(#cn-x#cn-y#cn-z) {padding-bottom:0!important}
+  footer.cn-footer:not(#cn-x#cn-y#cn-z) {
+    margin-inline:calc(50% - 50vw)!important;margin-bottom:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+    padding-inline:max(var(--cn-header-pad-x),16px)!important;background:var(--cn-footer-bg)!important;color:var(--cn-footer-title)!important;
+  }
+  footer.cn-footer :is(.cn-footer-top-row,.cn-footer-grid,.cn-footer-bottom) :not(input,.cn-stars,.cn-stars *,.cn-footer-payments,.cn-footer-payments *):not(#cn-x#cn-y#cn-z) {color:var(--cn-footer-title)!important}
+  footer.cn-footer :is(.cn-footer-grid,.cn-footer-top-row) a:not(#cn-x#cn-y#cn-z),
+  footer.cn-footer :is(.cn-footer-grid,.cn-footer-top-row) a *:not(#cn-x#cn-y#cn-z) {color:var(--cn-footer-link)!important}
+  @media(hover:hover) {footer.cn-footer :is(.cn-footer-grid,.cn-footer-top-row) a:hover:not(#cn-x#cn-y#cn-z),footer.cn-footer :is(.cn-footer-grid,.cn-footer-top-row) a:hover *:not(#cn-x#cn-y#cn-z) {color:var(--cn-white)!important}}
+  footer.cn-footer :is(.cn-footer-detail-note,.cn-footer-detail svg,.cn-footer-bottom p):not(#cn-x#cn-y#cn-z) {color:var(--cn-footer-muted)!important}
+  footer.cn-footer .cn-footer-bottom:not(#cn-x#cn-y#cn-z) {border-top-color:var(--cn-footer-line)!important}
+  footer.cn-footer .cn-footer-socials:not(#cn-x#cn-y#cn-z) {background:var(--cn-footer-tile)!important}
+  footer.cn-footer .cn-footer-socials :is(a,svg):not(#cn-x#cn-y#cn-z) {color:var(--cn-white)!important}
+  footer.cn-footer .cn-footer-logo img:not(#cn-x#cn-y#cn-z) {filter:var(--cn-footer-logo-filter)!important}
+  footer.cn-footer:not(#cn-x#cn-y#cn-z) {--focus:var(--cn-focus-ring-dark)}
+  /* White footer (10 Dec 2026): warm paper background, black titles and links, grey second text, grey lines, dark social icons.
+     The newsletter card, the Trustpilot stars, the payment logos and the purple logo keep their own look. Back to black: delete this block. */
+  footer.cn-footer:not(#cn-x#cn-y#cn-z) {
+    --cn-footer-bg:var(--cn-surface);--cn-footer-title:var(--cn-black);--cn-footer-link:var(--cn-black);--cn-footer-muted:var(--cn-grey);
+    --cn-footer-line:var(--cn-line);--cn-footer-tile:var(--cn-white);--focus:var(--cn-focus-ring);
+    --cn-footer-logo-filter:none; /* logo in its own purple, the header purple (10 Dec 2026, Lea). Light purple again: delete this line. */
+  }
+  @media(hover:hover) {footer.cn-footer :is(.cn-footer-grid,.cn-footer-top-row) a:hover:not(#cn-x#cn-y#cn-z),footer.cn-footer :is(.cn-footer-grid,.cn-footer-top-row) a:hover *:not(#cn-x#cn-y#cn-z) {color:var(--cn-purple)!important}}
+  footer.cn-footer .cn-footer-socials:not(#cn-x#cn-y#cn-z) {box-shadow:inset 0 0 0 1px var(--cn-line)!important}
+  footer.cn-footer .cn-footer-socials.cn-footer-socials :is(a,svg,svg *):not(#cn-x#cn-y#cn-z) {color:#7A6A88!important} /* lilac pill, grey-purple icons, as Lea's picture (10 Dec 2026). Back to neutral grey: var(--cn-grey) and remove the next line. */
+  footer.cn-footer .cn-footer-socials.cn-footer-socials:not(#cn-x#cn-y#cn-z) {background:#F1E6F8!important} /* social icons grey, black on hover (10 Dec 2026, Lea) */
+  /* No WhatsApp icon in the footer social pill: the floating WhatsApp button covers it (10 Dec 2026, Lea). Back: delete this line. */
+  footer.cn-footer .cn-footer-socials a[href*="wa.me"]:not(#cn-x#cn-y#cn-z) {display:none!important}
+  @media(max-width:767px) {footer.cn-footer .cn-footer-socials:not(#cn-x#cn-y#cn-z) {grid-template-columns:repeat(7,minmax(0,1fr))!important}} /* phone: 7 columns, no empty slot */
+  @media(hover:hover) {footer.cn-footer .cn-footer-socials.cn-footer-socials a:hover:not(#cn-x#cn-y#cn-z),footer.cn-footer .cn-footer-socials.cn-footer-socials a:hover :is(svg,svg *):not(#cn-x#cn-y#cn-z) {color:var(--cn-black)!important}}
+  /* Warm paper instead of pure white for backgrounds (10 Dec 2026). Text stays pure white. Pure white again: --cn-surface:#FFFFFF. */
+  :root {--cn-surface:#FAF9F6;--cn-header-bg:var(--cn-surface);--cn-menu-panel-bg:var(--cn-surface)}
+  :is(html,body,.cn-page):not(#cn-x#cn-y#cn-z) {background-color:var(--cn-surface)!important}
+  html:not(.cn-header-stuck) .cn-page:not(:has(> main > .cn-hero:first-child)) .cn-sticky-dock .cn-mast:not(#cn-x#cn-y#cn-z),
+  html.cn-header-stuck .cn-sticky-dock .cn-mast:not(#cn-x#cn-y#cn-z) {background-color:var(--cn-surface)!important}
+  :is(.collection-intro,.cn-language-options,.cl-cart,.cl-search,.cn-outline,.rgb-faq-list > details,.actions > a:has(.collection-import-icon)):not(#cn-x#cn-y#cn-z) {background-color:var(--cn-surface)!important}
+  /* Form fields (e-mail, search, sort) stay pure white so they read as fields. */
+  /* Home page only (the page that starts with the hero video): light text in warm paper instead of pure white (10 Dec 2026).
+     Photo captions stay pure white. Pure white again: --cn-home-light-text:var(--cn-white). */
+  :root {--cn-home-light-text:var(--cn-surface)}
+  .cn-page:has(> main > .cn-hero:first-child):not(#cn-x#cn-y#cn-z) {
+    --cn-bar-color:var(--cn-home-light-text);--cn-header-glass-color:var(--cn-home-light-text);
+    --cn-header-video-quote-text:var(--cn-home-light-text);--cn-footer-title:var(--cn-home-light-text);
+  }
+  .cn-page > main > .cn-hero:first-child :is(h1,p,.cn-trust-score,.cn-trust-sur,.cn-trust-transparent-logo,a.cn-solid):not(#cn-x#cn-y#cn-z) {color:var(--cn-home-light-text)!important}
+  /* Footer e-mail field: no inner outline; the white pill around it is the field. Keyboard focus shows a purple ring on the pill (10 Dec 2026). */
+  footer.cn-footer .cn-footer-news input:not(#cn-x#cn-y#cn-z) {border:0!important;box-shadow:none!important;outline:none!important;background:transparent!important}
+  footer.cn-footer .cn-footer-news div:has(> input):focus-within:not(#cn-x#cn-y#cn-z) {outline:2px solid var(--cn-purple)!important;outline-offset:2px}
+  /* Newsletter card on the black footer: the tilted photo strip is stretched so the photos reach every rounded corner (10 Dec 2026). */
+  footer.cn-footer .cn-footer-news .cn-footer-collage:not(#cn-x#cn-y#cn-z) {inset:-32px!important;transform:rotate(-3deg) scale(1.12)!important}
+  /* Trustpilot line (10 Dec 2026): stars, score, small green star, "Trustpilot"; no "sur", no arrow. The score itself is not changed here.
+     Back to "4,4/5 sur Trustpilot ↗": delete these three rules. */
+  a.cn-rating :is(.cn-trust-sur,.cn-review-arrow):not(#cn-x#cn-y#cn-z) {display:none!important}
+  /* Reviews line under "Les avis de nos clients": Lucide star icons in Trustpilot green, filled, the fifth half filled; no square tiles (10 Dec 2026, Lea).
+     The link "TOUS LES AVIS" without underline. Back: delete these lines. */
+  .review-trust-stars i:not(#cn-x#cn-y#cn-z) {font-size:0!important;color:transparent!important;background:#00B67A!important;border-radius:0!important;box-shadow:none!important;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M11.525%202.295a.53.53%200%200%201%20.95%200l2.31%204.679a2.123%202.123%200%200%200%201.595%201.16l5.166.756a.53.53%200%200%201%20.294.904l-3.736%203.638a2.123%202.123%200%200%200-.611%201.878l.882%205.14a.53.53%200%200%201-.771.56l-4.618-2.428a2.122%202.122%200%200%200-1.973%200L6.396%2021.01a.53.53%200%200%201-.77-.56l.881-5.139a2.122%202.122%200%200%200-.611-1.879L2.16%209.795a.53.53%200%200%201%20.294-.906l5.165-.755a2.122%202.122%200%200%200%201.597-1.16z'%20fill%3D'black'%20stroke%3D'black'%20stroke-width%3D'1.5'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E") center/contain no-repeat!important;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M11.525%202.295a.53.53%200%200%201%20.95%200l2.31%204.679a2.123%202.123%200%200%200%201.595%201.16l5.166.756a.53.53%200%200%201%20.294.904l-3.736%203.638a2.123%202.123%200%200%200-.611%201.878l.882%205.14a.53.53%200%200%201-.771.56l-4.618-2.428a2.122%202.122%200%200%200-1.973%200L6.396%2021.01a.53.53%200%200%201-.77-.56l.881-5.139a2.122%202.122%200%200%200-.611-1.879L2.16%209.795a.53.53%200%200%201%20.294-.906l5.165-.755a2.122%202.122%200%200%200%201.597-1.16z'%20fill%3D'black'%20stroke%3D'black'%20stroke-width%3D'1.5'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E") center/contain no-repeat!important}
+  .review-trust-stars i:last-child:not(#cn-x#cn-y#cn-z) {-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M11.525%202.295a.53.53%200%200%201%20.95%200l2.31%204.679a2.123%202.123%200%200%200%201.595%201.16l5.166.756a.53.53%200%200%201%20.294.904l-3.736%203.638a2.123%202.123%200%200%200-.611%201.878l.882%205.14a.53.53%200%200%201-.771.56l-4.618-2.428a2.122%202.122%200%200%200-1.973%200L6.396%2021.01a.53.53%200%200%201-.77-.56l.881-5.139a2.122%202.122%200%200%200-.611-1.879L2.16%209.795a.53.53%200%200%201%20.294-.906l5.165-.755a2.122%202.122%200%200%200%201.597-1.16z'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'1.5'%20stroke-linejoin%3D'round'%2F%3E%3Cpath%20d%3D'M12%2018.338a2.1%202.1%200%200%200-.987.244L6.396%2021.01a.53.53%200%200%201-.77-.56l.881-5.139a2.12%202.12%200%200%200-.611-1.879L2.16%209.795a.53.53%200%200%201%20.294-.906l5.165-.755a2.12%202.12%200%200%200%201.597-1.16l2.309-4.679A.53.53%200%200%201%2012%202'%20fill%3D'black'%20stroke%3D'black'%20stroke-width%3D'1.5'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E") center/contain no-repeat!important;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M11.525%202.295a.53.53%200%200%201%20.95%200l2.31%204.679a2.123%202.123%200%200%200%201.595%201.16l5.166.756a.53.53%200%200%201%20.294.904l-3.736%203.638a2.123%202.123%200%200%200-.611%201.878l.882%205.14a.53.53%200%200%201-.771.56l-4.618-2.428a2.122%202.122%200%200%200-1.973%200L6.396%2021.01a.53.53%200%200%201-.77-.56l.881-5.139a2.122%202.122%200%200%200-.611-1.879L2.16%209.795a.53.53%200%200%201%20.294-.906l5.165-.755a2.122%202.122%200%200%200%201.597-1.16z'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'1.5'%20stroke-linejoin%3D'round'%2F%3E%3Cpath%20d%3D'M12%2018.338a2.1%202.1%200%200%200-.987.244L6.396%2021.01a.53.53%200%200%201-.77-.56l.881-5.139a2.12%202.12%200%200%200-.611-1.879L2.16%209.795a.53.53%200%200%201%20.294-.906l5.165-.755a2.12%202.12%200%200%200%201.597-1.16l2.309-4.679A.53.53%200%200%201%2012%202'%20fill%3D'black'%20stroke%3D'black'%20stroke-width%3D'1.5'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E") center/contain no-repeat!important}
+  a.all-reviews-link:not(#cn-x#cn-y#cn-z),a.all-reviews-link *:not(#cn-x#cn-y#cn-z) {text-decoration:none!important;border-bottom:0!important}  /* Reviews line under "Les avis de nos clients": Trustpilot logo as in the hero and footer, black, no arrow (10 Dec 2026, Lea). */
+  a.review-overall .cn-trust-transparent-logo:not(#cn-x#cn-y#cn-z) {color:var(--cn-black)!important}
+  :is(a.cn-rating,a.review-overall) .cn-trust-transparent-logo:not(#cn-x#cn-y#cn-z) {display:inline-flex!important;align-items:center!important;gap:.2em!important}
+  :is(a.cn-rating,a.review-overall) .cn-trust-transparent-logo:not(#cn-x#cn-y#cn-z)::before {
+    content:""!important;display:inline-block!important;flex:none!important;width:1.05em!important;height:1.05em!important;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2300B67A' d='m16 2 3.4 10.4h10.9l-8.8 6.4 3.4 10.4-8.9-6.4-8.9 6.4 3.4-10.4-8.8-6.4h10.9Z'/%3E%3C/svg%3E") center/contain no-repeat!important;
+  }
+  /* Trustpilot text bigger (10 Dec 2026, twice): hero and phone menu 12 to 16 px, footer 14 to 18 px (13 to 17 px on phone).
+     The star boxes grow in the same proportion as the second step (x1.14). Back to the original: delete these lines. */
+  a.cn-rating:not(.cn-footer-trust) :is(.cn-trust-score,.cn-trust-transparent-logo):not(#cn-x#cn-y#cn-z) {font-size:16px!important}
+  a.cn-rating.cn-footer-trust :is(.cn-trust-score,.cn-trust-transparent-logo):not(#cn-x#cn-y#cn-z) {font-size:16px!important} /* footer back to 16 px (was 18), 10 Dec 2026 */
+  @media(max-width:767px) {a.cn-rating.cn-footer-trust :is(.cn-trust-score,.cn-trust-transparent-logo):not(#cn-x#cn-y#cn-z) {font-size:15px!important}}
+  a.cn-rating .cn-stars:not(#cn-x#cn-y#cn-z) {zoom:1.14}
+  /* WhatsApp button, bottom right, every page (10 Dec 2026). Added by runtime.js. Under the header (40), the phone menu (50) and search (55). */
+  a.cn-whatsapp-float:not(#cn-x#cn-y#cn-z) {
+    position:fixed!important;right:24px!important;bottom:24px!important;z-index:30!important;
+    display:grid!important;place-items:center!important;box-sizing:border-box!important;width:56px!important;height:56px!important;padding:0!important;
+    border:0!important;border-radius:50%!important;background:#25D366!important;color:#FFFFFF!important;
+    box-shadow:0 4px 14px rgba(10,10,10,.25)!important;text-decoration:none!important;--focus:var(--cn-focus-ring);
+    transition:transform var(--cn-header-time,200ms) ease-out!important;
+  }
+  a.cn-whatsapp-float svg:not(#cn-x#cn-y#cn-z) {width:30px!important;height:30px!important;display:block!important}
+  @media(hover:hover) {a.cn-whatsapp-float:not(#cn-x#cn-y#cn-z):hover {transform:scale(1.06)!important}}
+  a.cn-whatsapp-float:not(#cn-x#cn-y#cn-z):focus-visible {outline:2px solid var(--cn-purple)!important;outline-offset:3px!important}
+  @media(max-width:767px) {a.cn-whatsapp-float:not(#cn-x#cn-y#cn-z) {width:52px!important;height:52px!important;right:16px!important;bottom:16px!important}
+    a.cn-whatsapp-float svg:not(#cn-x#cn-y#cn-z) {width:28px!important;height:28px!important}}
+  @media print {a.cn-whatsapp-float:not(#cn-x#cn-y#cn-z) {display:none!important}}
+  /* Black footer: no line above the copyright row (10 Dec 2026). */
+  footer.cn-footer .cn-footer-bottom:not(#cn-x#cn-y#cn-z) {border-top:0!important}
+  /* Section titles on every page as on the home page: 30/36 px desktop, 23/28 px phone (10 Dec 2026, Lea). Was 34/40 and 26/32. */
+  #cn-redesign {--cn-h2:700 30px/36px var(--cn-font)}
+  @media(max-width:767px) {#cn-redesign {--cn-h2:700 23px/28px var(--cn-font)}}
+  /* Breadcrumb: the current page (purple, last item) in 600 (10 Dec 2026, Lea). */
+  nav.cn-breadcrumbs [aria-current="page"]:not(#cn-x#cn-y#cn-z) {font-weight:600!important}
+  /* No arrow after the footer address; the address stays a Google Maps link (10 Dec 2026, Lea). Back: delete this line. */
+  footer.cn-footer .cn-footer-address-arrow:not(#cn-x#cn-y#cn-z) {display:none!important}
+  /* Announcement bar text: a little bigger, sentence case, white on the black bar (warm paper on the home page) (10 Dec 2026). Lime: var(--cn-lime).
+     Back to plain: remove this block. Colour: --cn-bar-text-color. */
+  :root {--cn-bar-text-color:var(--cn-bar-color)}
+  .cn-sticky-dock > .cn-offer .cn-offer-text:not(#cn-x#cn-y#cn-z) {
+    font:600 14px/18px var(--cn-font)!important;text-transform:uppercase!important;letter-spacing:.02em!important; /* capitals (10 Dec 2026, Lea) */
+    color:var(--cn-bar-text-color)!important;
+  }
+  @media (max-width:767px) {.cn-sticky-dock > .cn-offer .cn-offer-text:not(#cn-x#cn-y#cn-z) {font-size:12px!important;line-height:16px!important;letter-spacing:0!important;text-transform:none!important}} /* Phone: capitals do not fit on one line at 12 px (text cut by about 30 px at 390 px), so normal case there. */
+  /* Home hero text block a little further right on computer screens (10 Dec 2026). Back: --cn-hero-copy-shift:0px. */
+  :root {--cn-hero-copy-shift:48px}
+  @media (min-width:1200px) {.cn-page > main > .cn-hero:first-child .cn-hero-copy:not(#cn-x#cn-y#cn-z) {margin-left:var(--cn-hero-copy-shift)!important}}
+  /* Home hero paragraph: a little bigger with more line spacing (10 Dec 2026). Was 16px/24px, max 465px. */
+  @media (min-width:768px) {.cn-page > main > .cn-hero:first-child .cn-hero-copy p:not(#cn-x#cn-y#cn-z) {font-size:18px!important;line-height:30px!important;max-width:540px!important}}
+  /* Home hero title: a little bigger with more line spacing on computer screens (10 Dec 2026). Was 52px/56px. */
+  @media (min-width:1200px) {.cn-page > main > .cn-hero:first-child .cn-hero-copy h1:not(#cn-x#cn-y#cn-z) {font-size:58px!important;line-height:66px!important}}
+  /* Phone and tablet: burger and search on the left, logo in the centre, account and cart on the right. */
+  @media(max-width:1199px) {
+    .cn-mast .cn-header-tools:not(#cn-x#cn-y#cn-z) {flex:0 0 auto!important;width:auto!important}
+    .cn-mast .cn-search:not(#cn-x#cn-y#cn-z) {position:absolute!important;left:calc(var(--cn-header-pad-x) + var(--cn-tap))!important;top:50%!important;transform:translateY(-50%)!important}
+    .cn-drawer :is(summary,details a):not(#cn-x#cn-y#cn-z) {font-size:15px!important}
+  }
+
+  @media(prefers-reduced-motion:reduce) {
+    .cn-sticky-dock .cn-mast:not(#cn-x#cn-y#cn-z),
+    .cn-mast :is(.cn-desktop-nav a,.cn-menu-toggle,.cn-search,.cn-account,.cn-cart,a.cn-header-quote,.cn-brand img):not(#cn-x#cn-y#cn-z) {transition:none!important}
+  }
+}

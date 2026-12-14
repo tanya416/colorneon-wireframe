@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Header options</title>
+<link rel="stylesheet" href="../design-system/fonts.css">
+<link rel="stylesheet" href="../design-system/tokens.css">
+<style>
+  /* Options board only. Nothing here is used by the site. 9 Dec 2026. */
+  * {box-sizing:border-box}
+  body {margin:0;background:#EDEDF0;color:var(--cn-black);font:400 15px/24px var(--cn-font)}
+  .board {max-width:1240px;margin:0 auto;padding:40px 24px 80px}
+  .board > h1 {font:700 32px/38px var(--cn-font);letter-spacing:-.01em;margin:0 0 8px}
+  .board > p {margin:0 0 8px;max-width:820px;color:#3A3A3C}
+  .cond {font:700 22px/28px var(--cn-font);margin:48px 0 4px}
+  .cond + p {margin:0 0 20px;color:#3A3A3C}
+  .opt {background:#fff;border-radius:20px;padding:20px;margin:0 0 20px;box-shadow:0 1px 2px rgba(10,10,10,.06)}
+  .opt h3 {font:700 18px/24px var(--cn-font);margin:0 0 4px}
+  .opt h3 b {display:inline-block;min-width:34px;height:26px;padding:0 8px;margin-right:8px;border-radius:999px;background:var(--cn-black);color:#fff;font:600 13px/26px var(--cn-font);text-align:center}
+  .opt .why {margin:0 0 14px;color:#3A3A3C;max-width:900px}
+  .opt .rec {display:inline-block;margin-left:8px;padding:2px 10px;border-radius:999px;background:var(--cn-tint);color:var(--cn-purple);font:600 12px/20px var(--cn-font);vertical-align:2px}
+  .views {display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:16px;align-items:start}
+  .fit {position:relative;overflow:hidden;border-radius:10px;background:#fff;outline:1px solid #D2D2D7}
+  .fit > .mock {position:absolute;top:0;left:0;transform-origin:0 0}
+  .lbl {font:500 12px/16px var(--cn-font);color:#6E6E73;margin:6px 0 0}
+  .size {font:400 13px/20px var(--cn-font);color:#6E6E73;margin:14px 0 0}
+  .after {margin-top:16px;max-width:calc(100% - 266px)}
+  @media (max-width:900px) {.after {max-width:none}}
+  .after .lbl {margin:0 0 6px;font-weight:600;color:#3A3A3C}
+  .scr .page {padding-top:28px}
+  .scr .crumbs {margin-bottom:16px}
+  .scr.s1c {background:linear-gradient(180deg,#F6F1FC,#fff 70%)}
+  .scr.s1c .hd {position:absolute;top:12px;left:0;right:0;margin:0 24px;border-radius:999px;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(20px) saturate(140%);backdrop-filter:blur(20px) saturate(140%);box-shadow:0 8px 20px rgba(10,10,10,.12)}
+  .scr.s1c .page {padding-top:104px}
+  .scr.s1c .cta, .o1c .cta {border:1px solid var(--cn-purple);color:var(--cn-purple)}
+  @media (max-width:900px) {.views {grid-template-columns:1fr} .views > div:last-child {max-width:300px}}
+
+  /* ---------- Mock page ---------- */
+  .mock {font-family:var(--cn-font);color:var(--cn-black);background:#fff;overflow:hidden}
+  .mock svg {width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .mock .chev {width:14px;height:14px;opacity:.8}
+  .ann {height:32px;display:flex;align-items:center;justify-content:center;position:relative;font:500 13px/16px var(--cn-font);z-index:3}
+  .ann .x {position:absolute;right:20px;top:50%;transform:translateY(-50%);display:flex}
+  .ann .x svg {width:16px;height:16px}
+  .hd {display:flex;align-items:center;gap:22px;height:72px;padding:0 28px;position:relative;z-index:3}
+  .hd .logo {width:66px;height:44px;background:url(logo.png) left center/contain no-repeat;flex:none}
+  .hd .sep {width:1px;height:32px;background:currentColor;opacity:.18;margin-left:-8px}
+  .hd nav {display:flex;gap:22px;font:500 15px/20px var(--cn-font);flex:1;white-space:nowrap}
+  .hd nav span {display:inline-flex;align-items:center;gap:4px}
+  .hd .right {display:flex;align-items:center;gap:16px}
+  .hd .cta {height:44px;padding:0 20px;border-radius:999px;display:inline-flex;align-items:center;font:500 15px/20px var(--cn-font);white-space:nowrap}
+  .hd .lang {display:inline-flex;align-items:center;gap:4px;font:500 13px/16px var(--cn-font)}
+  .flag {width:20px;height:14px;border-radius:2px;background:linear-gradient(90deg,#1F3FA8 0 33.3%,#fff 33.3% 66.6%,#E1323C 66.6%);box-shadow:0 0 0 .5px rgba(10,10,10,.25)}
+  .cart {position:relative;display:flex}
+  .cart i {position:absolute;top:-7px;right:-8px;min-width:17px;height:17px;border-radius:999px;background:var(--cn-purple);color:#fff;font:600 11px/17px var(--cn-font);font-style:normal;text-align:center}
+  .white-logo .logo {filter:brightness(0) invert(1)}
+
+  .hero {position:relative;background:#0A0A0A url("https://cdn.shopify.com/s/files/1/0638/6008/0873/files/Main_video_Fallback_Image_neon_sign.webp?v=1738336512") center/cover;color:#fff;height:440px}
+  .hero::before {content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55) 0%,rgba(10,10,10,.15) 35%,rgba(10,10,10,.65) 100%)}
+  .hero .copy {position:absolute;left:64px;bottom:48px;z-index:2;max-width:640px}
+  .hero h2 {font:700 52px/56px var(--cn-font);letter-spacing:-.01em;margin:0 0 16px}
+  .hero h2 em {color:var(--cn-lime);font-weight:600}
+  .hero p {font:400 17px/26px var(--cn-font);margin:0 0 24px;opacity:.92}
+  .hero .btns {display:flex;gap:14px}
+  .hero .btns span {height:54px;padding:0 26px;border-radius:999px;display:inline-flex;align-items:center;font:700 15px/20px var(--cn-font)}
+  .hero .btns span:first-child {background:var(--cn-purple-light);color:#fff}
+  .hero .btns span:last-child {background:#fff;color:var(--cn-black)}
+  .page {padding:20px 64px 40px}
+  .crumbs {font:400 13px/18px var(--cn-font);color:#6E6E73;margin-bottom:28px}
+  .page h2 {font:700 52px/56px var(--cn-font);letter-spacing:-.01em;margin:0 0 12px}
+  .page h2 em {color:var(--cn-purple);font-weight:600}
+  .page p {font:400 17px/26px var(--cn-font);color:#3A3A3C;max-width:560px;margin:0}
+
+  /* Phone */
+  .ph .ann {height:auto;min-height:32px;padding:7px 40px 7px 16px;font:500 12px/16px var(--cn-font);text-align:center}
+  .ph .ann .x {right:12px}
+  .ph .hd {height:60px;padding:0 14px;gap:10px}
+  .ph .hd .logo {width:54px;height:36px;margin:0 auto;background-position:center}
+  .ph .hd .side {display:flex;gap:14px;align-items:center;width:72px}
+  .ph .hd .side:last-child {justify-content:flex-end}
+  .ph .hero {height:560px}
+  .ph .hero .copy {left:20px;right:20px;bottom:28px}
+  .ph .hero h2 {font:700 32px/36px var(--cn-font)}
+  .ph .hero p {font:400 15px/22px var(--cn-font);margin-bottom:18px}
+  .ph .hero .btns {flex-direction:column;gap:12px}
+  .ph .hero .btns span {justify-content:center}
+  .ph .page {padding:14px 20px 28px}
+  .ph .page h2 {font:700 32px/36px var(--cn-font)}
+  .ph .page p {font:400 15px/22px var(--cn-font)}
+
+  /* ---------- Condition 1: over the hero or video ---------- */
+  /* 1A  Dark glass pill, bar inside the hero */
+  .o1a .hero {position:relative}
+  .o1a .top {position:absolute;inset:0 0 auto 0;z-index:3;color:#fff}
+  .o1a .ann {background:transparent;color:rgba(255,255,255,.92)}
+  .o1a .hd {margin:0 24px;border-radius:999px;background:rgba(10,10,10,.34);-webkit-backdrop-filter:blur(20px) saturate(140%);backdrop-filter:blur(20px) saturate(140%);border:1px solid rgba(255,255,255,.16)}
+  .o1a .cta {background:#fff;color:var(--cn-black)}
+  .o1a .cart i {background:#fff;color:var(--cn-black)}
+  .o1a.ph .hd {margin:0 10px}
+
+  /* 1B  Transparent, full width, thin line; black bar above */
+  .o1b .ann {background:var(--cn-black);color:#fff}
+  .o1b .top {position:absolute;inset:0 0 auto 0;z-index:3;color:#fff}
+  .o1b .hd {border-bottom:1px solid rgba(255,255,255,.2);padding:0 40px}
+  .o1b .cta {border:1px solid rgba(255,255,255,.75);color:#fff}
+  .o1b .cart i {background:#fff;color:var(--cn-black)}
+  .o1b.ph .hd {padding:0 16px}
+
+  /* 1D / 1E  1B as a rounded pill (asked by Lea, 9 Dec). Black bar above, white header on the video, no dark tint. */
+  :is(.o1d,.o1e,.o1f,.o1g) .ann {background:var(--cn-black);color:#fff}
+  :is(.o1d,.o1e,.o1f,.o1g) .top {position:absolute;inset:14px 0 auto 0;z-index:3;color:#fff}
+  :is(.o1d,.o1e,.o1f,.o1g) .hd {margin:0 24px;border-radius:999px;border:1px solid rgba(255,255,255,.45)}
+  :is(.o1d,.o1e,.o1f,.o1g) .hd nav {text-shadow:0 1px 2px rgba(10,10,10,.35)}
+  :is(.o1d,.o1e,.o1f,.o1g) .cta {background:#fff;color:var(--cn-black)}
+  :is(.o1d,.o1e,.o1f,.o1g) .cart i {background:#fff;color:var(--cn-black)}
+  :is(.o1d,.o1e,.o1f,.o1g).ph .top {top:10px}
+  :is(.o1d,.o1e,.o1f,.o1g).ph .hd {margin:0 10px}
+  .o1d .hd {background:none}
+  :is(.o1e,.o1f) .hd {background:rgba(255,255,255,var(--glass,.10));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  .earlier summary {cursor:pointer;margin:48px 0 8px;list-style:revert}
+  .newnote {margin:-8px 0 8px;font:500 14px/22px var(--cn-font);color:#3A3A3C}
+
+  /* 2D / 2E  The same pills on the other pages (header not on a video). */
+  :is(.o2d,.o2e,.o2f,.o2g) .ann {background:var(--cn-black);color:#fff}
+  :is(.o2d,.o2e,.o2f,.o2g) .hd {margin:14px 24px 0;border-radius:999px;border:1px solid var(--cn-line)}
+  :is(.o2d,.o2e,.o2f,.o2g,.s2d,.s2e,.s2f,.s2g) .cta {background:var(--cn-purple);color:#fff}
+  :is(.o2d,.o2e,.o2f,.o2g).ph .hd {margin:8px 10px 0}
+  .o2d .hd {background:none}
+  :is(.o2e,.o2f) .hd {background:rgba(10,10,10,var(--e-fill,.04));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  /* After scrolling: the page passes under the pill */
+  .scr:is(.s2d,.s2e,.s2f,.s2g) {position:relative;height:200px}
+  .scr:is(.s2d,.s2e,.s2f,.s2g) .hd {position:absolute;top:12px;left:0;right:0;margin:0 24px;border-radius:999px;border:1px solid var(--cn-line)}
+  .s2d .hd {background:#fff}
+  /* Pair F (Lea, 9 Dec): square header, full width edge to edge, attached right under the announcement bar. Light glass like E, a thin line at the bottom only. */
+  :is(.o1f,.o2f,.s2f,.o1g,.o2g,.s2g) .hd:not(#x) {border-radius:0;margin:0;border:0;padding:0 40px}
+  :is(.o1f,.o2f,.o1g,.o2g).ph .hd:not(#x) {padding:0 16px}
+  :is(.o1f,.o1g) .hd:not(#x) {border-bottom:1px solid rgba(255,255,255,.25)}
+  :is(.o2f,.s2f,.o2g,.s2g) .hd:not(#x) {border-bottom:1px solid var(--cn-line)}
+  :is(.o1f,.o1g) .top:not(#x) {top:0}
+  .scr:is(.s2f,.s2g) .hd:not(#x) {top:0}
+  .o2g .hd {background:none}
+  /* 1G1 with a bit of glass (asked 9 Dec): very light, no dark tint */
+  .o1g .hd {background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .s2g .hd {background:#fff}
+  .fo .hd:not(#x) {background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .forow {margin:0 0 20px}
+  :is(.s2e,.s2f) .hd {background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+  .tiles {position:absolute;left:64px;right:64px;top:-60px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .tiles span {height:250px;border-radius:12px;background:#222 url("https://cdn.shopify.com/s/files/1/0638/6008/0873/files/Main_video_Fallback_Image_neon_sign.webp?v=1738336512") center/cover}
+  .tiles span:nth-child(2) {background-position:30% 40%} .tiles span:nth-child(3) {background-position:70% 20%} .tiles span:nth-child(4) {background-position:90% 60%}
+
+  /* 1C  Light glass pill on a framed hero, lime bar */
+  .o1c {background:#fff}
+  .o1c .ann {background:var(--cn-tint);color:var(--cn-black)}
+  .o1c .frame {padding:0 16px 16px;background:var(--cn-tint)}
+  .o1c .hero {border-radius:28px;overflow:hidden}
+  .o1c .top {position:absolute;inset:16px 0 auto 0;z-index:3}
+  .o1c .hd {margin:0 24px;border-radius:999px;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(20px) saturate(140%);backdrop-filter:blur(20px) saturate(140%);box-shadow:0 8px 20px rgba(10,10,10,.12)}
+  .o1c .hd {color:var(--cn-black)}
+  .o1c:not(.ph) .hd {margin:0 12px;gap:20px;padding:0 22px}
+  .o1c:not(.ph) .hd nav {gap:20px}
+  .o1c:not(.ph) .hd .right {gap:14px}
+  .o1c .logo {filter:none}
+  .o1c.ph .frame {padding:0 8px 8px}
+  .o1c.ph .hero {border-radius:20px}
+  .o1c.ph .top {top:10px}
+  .o1c.ph .hd {margin:0 8px}
+
+  /* ---------- Condition 2: header on its own (other pages) ---------- */
+  /* 2A  Full width white, black bar */
+  .o2a .ann {background:var(--cn-black);color:#fff}
+  .o2a .hd {background:#fff;border-bottom:1px solid var(--cn-line);padding:0 40px}
+  .o2a .cta {background:var(--cn-purple);color:#fff}
+  .o2a.ph .hd {padding:0 16px}
+
+  /* 2B  Same pill as on the hero, on white; soft lilac bar */
+  .o2b .ann {background:var(--cn-tint);color:var(--cn-black)}
+  .o2b .hd {margin:12px 24px 0;border-radius:999px;background:rgba(255,255,255,.86);border:1px solid var(--cn-line);box-shadow:0 8px 20px rgba(10,10,10,.06)}
+  .o2b .cta {border:1px solid var(--cn-purple);color:var(--cn-purple)}
+  .o2b.ph .hd {margin:8px 10px 0}
+
+  /* 2C  Black header, lime bar */
+  .o2c .ann {background:var(--cn-tint);color:var(--cn-black)}
+  .o2c .hd {background:var(--cn-black);color:#fff;padding:0 40px}
+  .o2c .cta {background:#fff;color:var(--cn-black)}
+  .o2c .cart i {background:#fff;color:var(--cn-black)}
+  .o2c.ph .hd {padding:0 16px}
+</style>
+</head>
+<body>
+<main class="board">
+  <h1>Announcement bar and header: options</h1>
+  <p>Two situations. 1: the header sits on the hero photo or video (home, Texte en néon personnalisé). 2: the header stands on its own above the page (all other pages). Each option shows desktop (1280 px, scaled down) and phone (390 px), with the header after scrolling. Same French texts, same font, colours from the design tokens.</p>
+  <p>Three pairs: D (outline pill), E (pill with a hint of glass) and G (straight header, edge to edge, like 1B). Each pair has the video version and the matching version for the other pages. Pick D, E or G.</p>
+
+  <div class="opt" style="margin-top:20px"><p class="why" style="margin:0"><b>Rules decided on 9 December:</b> the announcement bar hides on scroll; the header always stays visible (it does not hide when scrolling down); no lime in the bar or the header. Pairs D and E: 1B as a rounded pill. Pair G: 1B as a straight header, edge to edge.</p></div>
+
+  <h2 class="cond">Pair D: outline pill</h2>
+  <p>1D on the video, 2D on the other pages.</p>
+  <div id="pd"></div>
+
+  <h2 class="cond">Pair E: pill with a hint of glass</h2>
+  <p>1E on the video, 2E on the other pages.</p>
+  <div id="pe"></div>
+
+  <h2 class="cond">Pair G: straight header, edge to edge</h2>
+  <p>Like 1B: square corners, across the full width, attached right under the bar. On the video a bit of very light glass; on the other pages no fill.</p>
+  <h3 class="cond" style="font-size:18px;margin-top:20px">G1: no fill</h3>
+  <div id="pg1"></div>
+
+
+  <details class="earlier">
+    <summary><h2 class="cond" style="display:inline">Earlier options (not chosen)</h2></summary>
+    <h3 class="cond" style="font-size:18px;margin-top:24px">1. Header over the hero or video</h3>
+    <div id="c1"></div>
+    <h3 class="cond" style="font-size:18px;margin-top:24px">2. Header on its own</h3>
+    <div id="c2"></div>
+    <div class="opt">
+      <p class="why" style="margin:0 0 8px"><b>1B + 2A.</b> The lightest straight header: nothing covers the video, only the logo and the menu. On the other pages a plain white header with a thin line.</p>
+      <p class="why" style="margin:0"><b>1A + 2B.</b> The same floating pill everywhere. Dark glass on the video, so the menu is readable on any frame, but it puts a dark band on the video.</p>
+    </div>
+  </details>
+</main>
+
+<script>
+const I = {
+  down:'<svg class="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>',
+  search:'<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>',
+  user:'<svg viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
+  bag:'<svg viewBox="0 0 24 24"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>',
+  menu:'<svg viewBox="0 0 24 24"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>',
+  x:'<svg viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>'
+};
+const ANN = '<div class="ann">Livraison offerte · Garantie 2 ans · Devis gratuit en 24 h<span class="x">'+I.x+'</span></div>';
+const cart = '<span class="cart">'+I.bag+'<i>2</i></span>';
+const HD = '<header class="hd"><span class="logo"></span><span class="sep"></span><nav>'+
+  ['Néons personnalisés','Enseignes lumineuses','Nos collections'].map(t=>'<span>'+t+I.down+'</span>').join('')+
+  '<span>Espace pro</span><span>En savoir plus'+I.down+'</span></nav>'+
+  '<div class="right"><span class="cta">Devis gratuit</span><span class="lang"><span class="flag"></span>FR'+I.down+'</span>'+I.search+I.user+cart+'</div></header>';
+const HDP = '<header class="hd"><span class="side">'+I.menu+I.search+'</span><span class="logo"></span><span class="side">'+I.user+cart+'</span></header>';
+const HERO = '<div class="copy"><h2>Néons personnalisés &amp; enseignes <em>sur mesure</em></h2><p>Transformez votre texte ou votre logo en néon LED, ou créez une enseigne lumineuse pour votre commerce.</p><div class="btns"><span>Créer mon néon</span><span>Demander un devis</span></div></div>';
+const PAGE = '<section class="page"><div class="crumbs">Accueil  ›  Toutes les collections  ›  Par couleur  ›  Rose</div><h2>Néons <em>rose</em></h2><p>La teinte rose permet de définir l’ambiance de votre création. Comparez votre mur, votre mobilier et l’éclairage du lieu avant de choisir votre couleur.</p></section>';
+
+function heroMock(cls, phone){
+  const hd = phone ? HDP : HD;
+  if (cls === 'o1b' || cls === 'o1d' || cls === 'o1e' || cls === 'o1f' || cls === 'o1g') return '<div class="mock '+cls+' white-logo'+(phone?' ph':'')+'">'+ANN+'<div class="hero"><div class="top">'+hd+'</div>'+HERO+'</div></div>';
+  if (cls === 'o1c') return '<div class="mock '+cls+(phone?' ph':'')+'">'+ANN+'<div class="frame"><div class="hero"><div class="top">'+hd+'</div>'+HERO+'</div></div></div>';
+  return '<div class="mock '+cls+' white-logo'+(phone?' ph':'')+'"><div class="hero"><div class="top">'+ANN+hd+'</div>'+HERO+'</div></div>';
+}
+function pageMock(cls, phone){
+  return '<div class="mock '+cls+(cls==='o2c'?' white-logo':'')+(phone?' ph':'')+'">'+ANN+(phone?HDP:HD)+PAGE+'</div>';
+}
+const OPTS1 = [
+  ['1A','o1a','Dark glass pill, bar inside the video',false,'The bar and the header both sit on the video. The bar is white text with no background. The header is a floating pill of dark frosted glass with a white menu and logo, so it reads on bright and dark frames alike. "Devis gratuit" is a white pill. When the visitor scrolls, the pill turns white (like 2B).'],
+  ['1B','o1b','Transparent full-width header, black bar above',true,'A slim black bar above the video. The header has no background at all: white logo and menu straight on the video, with a thin light line under it. "Devis gratuit" is a white outline. When the visitor scrolls it becomes a plain white header (like 2A). The video already has the dark veil that makes the white title readable, and the menu uses the same veil. A very bright video would need a soft fade at the top.']
+];
+const OPTS1NEW = [
+  ['1D','o1d','Clear pill, outline only',false,'Like 1B: slim black bar above the video, white logo, menu and icons straight on the video, no dark band. The header sits in a rounded pill with no fill and no blur, only a thin white outline. "Devis gratuit" is a solid white pill with a black label. The menu has a very soft text shadow for bright frames.'],
+  ['1E','o1e','Clear pill, hint of glass',false,'Same as 1D, but the pill has a very light clear glass: white at <span class="gv">10</span> % with a soft 12 px blur and the same thin white outline. No dark tint. The blur calms busy video frames behind the menu.']
+];
+const OPTS2NEW = [
+  ['2D','o2d','Clear pill, outline only (with 1D)',false,'Black bar with white text, as on the video pages. The header is the same rounded pill with no fill, only a thin grey outline (#D2D2D7), on the white page: purple logo, black menu and icons. "Devis gratuit" is a solid purple pill with a white label. Once the page scrolls under it, the pill gets a solid white fill (a pill with no fill would be unreadable over the content).'],
+  ['2E','o2e','Clear pill, hint of glass (with 1E)',false,'Same as 2D, but the pill has a very light glass that you can just see on white: a 4 % dark fill with a soft 12 px blur and the same thin grey outline. When the page scrolls under it, it becomes the design system glass (white at 72 %, 20 px blur), so the photos show softly blurred through the pill.']
+];
+const OPTS2 = [
+  ['2A','o2a','Full-width white header, black bar',true,'A black bar with white text, then a plain white header across the whole width with a thin grey line under it. "Devis gratuit" is a solid purple button. The most familiar layout for shoppers.'],
+  ['2B','o2b','White pill, soft lilac bar',false,'The same floating pill as on the hero, in white with a thin grey border, on a white page. The bar is soft lilac (tint) with black text. Keeps the site feeling the same from the home page to a collection page.']
+];
+function render(target, list, make, deskH, phoneH, add){
+  const el = document.getElementById(target); el.innerHTML = (add ? el.innerHTML : '') + list.map(([k,cls,title,rec,why]) =>
+    '<article class="opt"><h3><b>'+k+'</b>'+title+(rec?'<span class="rec">Recommended</span>':'')+'</h3><p class="why">'+why+'</p>'+
+    '<div class="views"><div><div class="fit" data-w="1280" data-h="'+deskH+'">'+make(cls,false)+'</div><p class="lbl">Desktop 1280 px</p></div>'+
+    '<div><div class="fit" data-w="390" data-h="'+phoneH+'">'+make(cls,true)+'</div><p class="lbl">Phone 390 px</p></div></div>'+
+    (AFTER[cls] ? '<div class="after"><p class="lbl">After scrolling (desktop): '+AFTER[cls][1]+'</p><div class="fit" data-w="1280" data-h="200">'+scrollMock(AFTER[cls][0])+'</div></div>' : '')+
+    '<p class="size" data-size="'+cls+'"></p></article>').join('');
+}
+const AFTER = {
+  o1d:['s2d','the bar scrolls away; the pill stays at the top and turns solid white with a thin grey outline, purple logo, black menu, purple "Devis gratuit" (the same as 2D).'],
+  o1e:['s2e','the bar scrolls away; the pill stays at the top and turns light white glass with a thin grey outline, purple logo, black menu, purple "Devis gratuit" (the same as 2E).'],
+  o2d:['s2d','the bar scrolls away; the pill stays at the top with a solid white fill and the same thin grey outline, no shadow. A pill with no fill would be unreadable over the content.'],
+  o2e:['s2e','the bar scrolls away; the pill stays and becomes the design system glass: white at 72 %, 20 px blur, thin grey outline, no shadow. The photos show softly blurred through it.'],
+  o1a:['o2b','the bar scrolls away; the header becomes a white pill with a thin grey border, like 2B.'],
+  o1b:['o2a','the bar scrolls away; the header becomes plain white across the full width with a thin grey line, like 2A.']
+};
+function scrollMock(k){
+  if (k === 's2d' || k === 's2e' || k === 's2f' || k === 's2g') return '<div class="mock scr '+k+'"><div class="tiles"><span></span><span></span><span></span><span></span></div>'+HD+'</div>';
+  if (k === 's1c') return '<div class="mock scr s1c">'+HD+PAGE+'</div>';
+  return '<div class="mock scr '+k+'">'+HD+PAGE+'</div>';
+}
+function sizes(){
+  document.querySelectorAll('[data-size]').forEach(p => {
+    const cls = p.dataset.size;
+    const [d, m] = [...document.querySelectorAll('.mock.'+cls)].filter(x => !x.classList.contains('scr'));
+    const px = v => Math.round(parseFloat(v));
+    const one = (mk, phone) => {
+      const a = mk.querySelector('.ann'), h = mk.querySelector('.hd'), c = mk.querySelector('.cta'), nav = mk.querySelector('nav'), ic = mk.querySelector('.hd > .right > svg, .hd .side svg');
+      const fa = getComputedStyle(a);
+      return 'bar '+a.offsetHeight+' px, text '+px(fa.fontSize)+' px Medium · header '+h.offsetHeight+' px · '+
+        (phone ? 'menu in the drawer, 16 px Medium · Devis gratuit in the drawer' : 'menu '+px(getComputedStyle(nav).fontSize)+' px Medium · Devis gratuit '+c.offsetHeight+' px high, '+px(getComputedStyle(c).fontSize)+' px Medium')+
+        ' · icons '+Math.round(ic.getBoundingClientRect().width/ (mk.getBoundingClientRect().width/mk.offsetWidth)) +' px, 1.5 px line, 44 px tap';
+    };
+    p.textContent = 'Real sizes at 100%. Desktop: '+one(d,false)+'. Phone: '+one(m,true)+'.'+(/[fg]$/.test(cls)?' Full width, square corners, attached under the bar; thin line at the bottom.':'');
+  });
+}
+render('pd', [OPTS1NEW[0]], heroMock, 472, 560); render('pd', [OPTS2NEW[0]], pageMock, 300, 420, true);
+render('pe', [OPTS1NEW[1]], heroMock, 472, 560); render('pe', [OPTS2NEW[1]], pageMock, 300, 420, true);
+const OPTSG1 = [
+  ['1G1','o1g','A bit of glass, on the video',false,'Like 1B: black bar, then directly under it, with no gap, the header across the full width, square corners, with a bit of very light clear glass (white at 8 %, 10 px blur, no dark tint). White logo, menu and icons with a very soft text shadow and a thin light line under the header. "Devis gratuit" is a solid white pill with a black label.'],
+  ['2G1','o2g','No fill, on the other pages',false,'Black bar, then the header across the full width, square corners, on the white page, with a thin grey line under it (#D2D2D7). Purple logo, black menu and icons; "Devis gratuit" is a solid purple pill with a white label.']
+];
+const OPTSG2 = [
+  ['1G2','o1f','Hint of glass, on the video',false,'Same as 1G1, but the header strip has a very light clear glass from edge to edge (white at 10 %, 12 px blur), with the thin light line under it.'],
+  ['2G2','o2f','Hint of glass, on the other pages',false,'Same as 2G1, but the header strip has a very light glass you can just see on white (a 4 % dark fill, 12 px blur), with the thin grey line under it.']
+];
+AFTER.o1g = ['s2g','the bar scrolls away; the header sticks to the very top, full width, solid white with the thin grey line, no shadow.'];
+AFTER.o2g = AFTER.o1g;
+AFTER.o1f = ['s2f','the bar scrolls away; the header sticks to the very top, full width, and becomes the design system glass: white at 72 %, 20 px blur, thin grey line under it, no shadow; the photos show softly blurred through it.'];
+AFTER.o2f = AFTER.o1f;
+render('pg1', [OPTSG1[0]], heroMock, 472, 560); render('pg1', [OPTSG1[1]], pageMock, 300, 420, true);
+render('c1', OPTS1, heroMock, 456, 560);
+render('c2', OPTS2, pageMock, 300, 420);
+function fit(){
+  document.querySelectorAll('.fit').forEach(f => {
+    const w = +f.dataset.w, h = +f.dataset.h, s = f.clientWidth / w, m = f.firstElementChild;
+    m.style.width = w+'px'; m.style.transform = 'scale('+s+')'; f.style.height = Math.round(h*s)+'px';
+  });
+}
+fit(); addEventListener('resize', fit); document.fonts.ready.then(sizes);
+</script>
+</body>
+</html>

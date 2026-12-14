@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Color Neon - breadcrumb options P to T (11-12-2026)</title>
+<style>
+body{margin:0;padding:28px 32px 60px;background:#EDEBF0;font-family:"Instrument Sans",system-ui,sans-serif;color:#0A0A0A}
+h1{font-size:26px;margin:0 0 6px}
+.intro{font-size:14px;color:#55555A;margin:0 0 10px;max-width:1300px;line-height:1.5}
+ul.pr{font-size:14px;color:#3A3A3F;margin:0 0 24px;padding-left:20px;line-height:1.55;max-width:1300px}
+.opt{background:#fff;border-radius:14px;padding:18px 20px 20px;margin:0 0 22px}
+.head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
+.letter{font-size:40px;font-weight:700;color:#8105DC;line-height:1;min-width:58px}
+.name{font-size:20px;font-weight:600}
+.why{font-size:14px;color:#3A3A3F;margin:0 0 12px;max-width:1300px;line-height:1.45}
+.pg{font-size:13px;font-weight:600;color:#55555A;margin:10px 0 6px;display:flex;gap:10px}
+.pg span.m{font-weight:400;color:#3A3A3F}
+.row{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.frame{border:1px solid #DDD;border-radius:8px;overflow:hidden;position:relative;background:#FAF9F6;flex:none}
+.frame .lbl{position:absolute;right:6px;bottom:6px;font-size:11px;background:#0A0A0Acc;color:#fff;padding:2px 6px;border-radius:4px;z-index:3}
+.desk{width:960px;height:255px}
+.desk iframe{width:1280px;height:340px;transform:scale(.75);transform-origin:0 0;border:0}
+.phone{width:300px;height:285px}
+.phone iframe{width:390px;height:370px;border:0;transform:scale(.77);transform-origin:0 0}
+</style>
+</head>
+<body>
+<h1>More left-aligned designs (P to T)</h1>
+<p class="intro">Two real pages: "Effets et finitions" (centred title) and "Mariages et anniversaires" (left title), real header, title and intro. Desktop at 1280 px (shown at 75 %), phone at 390 px (shown at 77 %). Space = from the bottom of the header to the top of the page title, measured in each frame. Nothing on the site was changed. On "Effets et finitions", "Néons personnalisés" is not a link today; in every option it links to pages-neons-personnalises.html.</p>
+<ul class="pr">
+<li>A breadcrumb is navigation, so it keeps one fixed place on every page: the left content edge, 48 px desktop, 30 px phone.</li>
+<li>On a centred page the left trail must look tied to the page frame (the logo and header edge), not left floating.</li>
+<li>The space is lost by stacking gaps (header gap + trail line + the title section's own top padding). The best saving lets the trail use the padding that is already there.</li>
+<li>One component for all 59 pages, same behaviour on phone, never running off the screen.</li>
+</ul>
+<div id="opts"></div>
+<script>
+const SEP={P:'chev',Q:'dot',R:'slash',S:'chev',T:'chev'};const PAGES=[['E','../effets-et-finitions.html','Effets et finitions (centred title)'],['M','../collection-mariages-anniversaires.html','Mariages et anniversaires (left title)']];
+const OPTS=[
+ ['NOW','Current breadcrumb',''],
+ ['P','Lime tag on the current page','Grey trail with thin chevrons; the current page sits in a small lime tag (brand accent #E7FFB4, dark text). Very clear "you are here", friendly, on brand.'],
+ ['Q','Middle dots and an underline','Separators are soft middle dots. The current page is black with a 2 px purple underline instead of colour only. Quiet, editorial, reads well for colour-blind users.'],
+ ['R','Small capitals','12 px capitals with wide letter spacing and "/" separators, current page in purple. A fashion and editorial look that matches the uppercase header bar.'],
+ ['S','Hanging tab','The trail hangs from the bottom of the header in a small white tab with rounded lower corners. It visibly belongs to the header, so it looks deliberate above a centred title.'],
+ ['T','Ghost chips','Each level is a light chip that fills on hover; the current page chip is lilac with purple text. More "app-like", larger tap targets, still one line.']];
+const root=document.getElementById('opts');
+OPTS.forEach(([k,n,why])=>{const d=document.createElement('section');d.className='opt';
+ let rows='';PAGES.forEach(([p,src,label])=>{const extra=false?`<div class="frame phone"><iframe id="x${k}${p}" src="${src}?bc=${k}open" scrolling="no"></iframe><span class="lbl">phone, menu open</span></div>`:'';
+  rows+=`<div class="pg">${label}<span class="m" id="i${k}${p}">measuring…</span></div><div class="row"><div class="frame desk"><iframe id="d${k}${p}" src="${src}?bc=${k}" scrolling="no"></iframe><span class="lbl">desktop 1280</span></div><div class="frame phone"><iframe id="p${k}${p}" src="${src}?bc=${k}" scrolling="no"></iframe><span class="lbl">phone 390</span></div>${extra}</div>`});
+ d.innerHTML=`<div class="head"><span class="letter">${k}</span><span class="name">${n}</span></div><p class="why">${why}</p>${rows}`;root.appendChild(d)});
+
+const sv=(c,inner)=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="${c}">${inner}</svg>`;
+const P=d=>`<path vector-effect="non-scaling-stroke" d="${d}"/>`;
+const HOUSE=sv('house',P('M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8')+P('M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'));
+const RIGHT=sv('chev',P('m9 18 6-6-6-6')),LEFT=sv('left',P('m15 18-6-6 6-6'));
+const CSS=`
+.bcx{font-family:"Instrument Sans",system-ui,sans-serif;position:relative;z-index:5;display:block!important;box-sizing:border-box;margin:0;padding:0;text-align:left}
+.bcx ol{list-style:none;margin:0;padding:0;display:flex;align-items:center;white-space:nowrap;overflow:hidden;font-size:12px;font-weight:500;line-height:18px;color:#6E6E73;max-width:100%;box-sizing:border-box}
+.bcx li{display:flex;align-items:center;flex:none;min-width:0}
+.bcx li.cur{flex:0 1 auto;overflow:hidden}
+.bcx [aria-current]{color:#8105DC;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.bcx a,.bcx button.more{color:inherit;text-decoration:none;position:relative;display:inline-flex;align-items:center;font:inherit;background:none;border:0;padding:0;cursor:pointer}
+.bcx a::after,.bcx button.more::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
+.bcx a:hover,.bcx button.more:hover{color:#8105DC}
+.bcx .chev{width:12px;height:12px;color:#A1A1A6;margin:0 6px;flex:none}
+.bcx .house{width:14px;height:14px;display:block}
+.bcx li.mid{display:none}
+.bcx.collapsed li.lvl,.bcx-N li.lvl{display:none}.bcx.collapsed li.mid,.bcx-N li.mid{display:flex}
+.bcx-L{display:flex!important;align-items:center;height:36px;background:#FAF9F6;border-bottom:1px solid #E8E8ED}
+.bcx.back a{font-size:13px;font-weight:500;line-height:20px;color:#0A0A0A;gap:4px}
+.bcx.back a:hover{color:#8105DC}
+.bcx.back .left{width:14px;height:14px}
+.bcx .pop{display:none;position:absolute;top:26px;min-width:200px;background:#fff;border:1px solid #D2D2D7;border-radius:12px;box-shadow:0 10px 28px rgba(16,12,24,.14);padding:4px;z-index:9}
+.bcx .pop a{display:flex;min-height:44px;align-items:center;padding:0 12px;border-radius:8px;font-size:13px;font-weight:500;color:#0A0A0A;white-space:nowrap}
+.bcx .pop a::after{display:none}
+.bcx .pop a:hover{background:#F6F1FC;color:#8105DC}
+.bcx.open .pop{display:block}
+.bcx .sep{color:#C7C7CC;margin:0 8px}.bcx .sep.dot{font-weight:700;margin:0 7px;color:#A1A1A6}
+.bcx-P [aria-current]{background:#E7FFB4;color:#1F2A0A;font-weight:600;padding:1px 8px;border-radius:6px;line-height:18px}
+.bcx-Q [aria-current]{color:#0A0A0A;font-weight:600;text-decoration:underline;text-decoration-color:#8105DC;text-decoration-thickness:2px;text-underline-offset:4px;padding-bottom:3px}
+.bcx-R ol{text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.bcx-S ol{display:inline-flex;background:#fff;border:1px solid #E8E8ED;border-top:0;border-radius:0 0 12px 12px;padding:6px 14px 7px;margin-left:-14px;max-width:calc(100% + 14px)}
+.bcx-T ol{gap:4px}.bcx-T .chev{margin:0 2px}.bcx-T li a,.bcx-T [aria-current]{padding:4px 10px;border-radius:999px;line-height:18px}.bcx-T li a:hover{background:#EFEDF2}.bcx-T [aria-current]{background:#F6F1FC}.bcx-T li:first-child a{padding:4px 8px}`;
+function all(doc){const a=[];const w=r=>r.querySelectorAll('*').forEach(e=>{a.push(e);if(e.shadowRoot)w(e.shadowRoot)});w(doc);return a}
+function items(old){return [...old.querySelectorAll('li')].map(li=>{const a=li.querySelector('a'),c=li.querySelector('[aria-current]');return a?{t:(a.getAttribute('aria-label')||a.textContent).trim(),h:a.getAttribute('href')}:c?{t:c.textContent.trim(),cur:true}:{t:li.textContent.trim(),h:'pages-neons-personnalises.html',nolink:true}})}
+function trail(it,menu,sk){const S=sk==='dot'?'<span class="sep dot" aria-hidden="true">·</span>':sk==='slash'?'<span class="sep" aria-hidden="true">/</span>':RIGHT;const RIGHTX=S;const last=it.length-1,hidden=it.slice(1,last);return '<ol>'+it.map((x,i)=>{const sep=i?S:'';if(i===0)return `<li><a href="${x.h}" aria-label="Accueil">${HOUSE}</a></li>`;
+ if(x.cur)return (last>1?`<li class="mid">${S}${menu?`<button class="more" type="button" aria-expanded="false" aria-label="Afficher : ${hidden.map(y=>y.t).join(', ')}">…</button>`:`<a href="${it[last-1].h}" aria-label="${hidden.map(y=>y.t).join(', ')}">…</a>`}</li>`:'')+`<li class="cur">${sep}<span aria-current="page">${x.t}</span></li>`;
+ return `<li class="lvl">${sep}<a href="${x.h}">${x.t}</a></li>`}).join('')+'</ol>'+(menu?`<div class="pop" role="menu">${hidden.map(y=>`<a role="menuitem" href="${y.h}">${y.t}</a>`).join('')}</div>`:'')}
+const imp=(el,p,v)=>el.style.setProperty(p,v,'important');
+const pad=el=>parseFloat(getComputedStyle(el).paddingTop)||0;
+function apply(f,k,phone,open){const doc=f.contentDocument;if(!doc)return null;if(f.__m)return measure(f,k,phone);
+ const a=all(doc);const old=a.find(e=>e.classList&&e.classList.contains('cn-breadcrumbs'));const hdr=a.find(e=>e.classList&&e.classList.contains('cn-mast'));const h1=a.find(e=>e.tagName==='H1');
+ if(!old||!hdr||!h1)return null;const sec=h1.closest('section')||h1.parentNode;const it=items(old);const padBefore=pad(sec);
+ f.__ctx={hdr,h1,sec,old,padBefore,padAfter:padBefore};
+ if(k==='NOW'){f.__ctx.nav=old;f.__m=1;return measure(f,k,phone)}
+ const rootN=old.getRootNode();if(!rootN.querySelector('style.bcx-style')){const s=doc.createElement('style');s.className='bcx-style';s.textContent=CSS;(rootN.head||rootN).appendChild(s)}
+ const nav=doc.createElement('nav');nav.setAttribute('aria-label','Fil d’Ariane : '+it.map(x=>x.t).join(' › '));nav.className='bcx bcx-'+k;f.__ctx.nav=nav;
+ const parent=it[it.length-2];const L=phone?30:48;
+ if(k==='M'){nav.classList.add('back');nav.innerHTML=`<a href="${parent.h}">${LEFT}<span>${parent.t}</span></a>`}else nav.innerHTML=trail(it,false,SEP[k]);
+ imp(old,'display','none');
+ const hb=()=>hdr.getBoundingClientRect().bottom;const first=()=>nav.querySelector('ol,a');
+ const fixLeft=()=>{const ml=parseFloat(getComputedStyle(nav).marginLeft)||0;imp(nav,'margin-left',(ml+L-first().getBoundingClientRect().left)+'px')};
+ const collapse=()=>{const c=nav.querySelector('[aria-current]');if(c&&c.scrollWidth>c.clientWidth+1)nav.classList.add('collapsed')};
+ const placeTitle=(gapPx,ref)=>{ // move the section so the title sits gapPx below ref bottom (or below header when ref null)
+  imp(sec,'margin-top','0px');const base=ref?ref.getBoundingClientRect().bottom:hb();const d=h1.getBoundingClientRect().top-base;
+  const want=d-gapPx;const pt=pad(sec);const cut=Math.min(pt,want);imp(sec,'padding-top',(pt-cut)+'px');f.__ctx.padAfter=pt-cut;
+  const rest=want-cut;if(Math.abs(rest)>0.5)imp(sec,'margin-top',(-rest)+'px')};
+ if(false){
+  const minPad=phone?40:48;imp(sec,'position','relative');
+  // section directly under header, padding at least minPad, title at section top + padding
+  imp(sec,'margin-top','0px');const pt=Math.max(pad(sec),minPad);imp(sec,'padding-top',pt+'px');f.__ctx.padAfter=pt;
+  const sTop=sec.getBoundingClientRect().top;imp(sec,'margin-top',(hb()-sTop+(k==='O'?0:0))+'px');
+  sec.prepend(nav);imp(nav,'position','absolute');imp(nav,'width','max-content');imp(nav,'max-width',(doc.documentElement.clientWidth-L-(phone?20:48))+'px');
+  const sr=sec.getBoundingClientRect();imp(nav,'left',(L-sr.left)+'px');
+  if(k==='O'){imp(nav,'top',(phone?12:16)+'px');collapse()}
+  else{const rg=doc.createRange();rg.selectNodeContents(h1);const line=[...rg.getClientRects()].filter(r=>r.width>0).sort((x,y)=>x.top-y.top)[0];
+   imp(nav,'top',(line.top+line.height/2-10-sr.top)+'px');
+   const nr=nav.getBoundingClientRect();const tl=Math.min(...[...rg.getClientRects()].filter(r=>r.width>0&&Math.abs(r.top-line.top)<6).map(r=>r.left));
+   if(nr.right+16>tl){ // no room on the title band: put the link above the title instead
+    f.__ctx.fallback=true;nav.remove();imp(nav,'position','static');h1.before(nav);imp(sec,'padding-top','0px');f.__ctx.padAfter=0;imp(sec,'margin-top','0px');fixLeft();
+    const g=nav.getBoundingClientRect().top-hb();imp(sec,'margin-top',(12-g)+'px');imp(nav,'margin-bottom',(8-(h1.getBoundingClientRect().top-nav.getBoundingClientRect().bottom))+'px')}}}
+ else{
+  const top=k==='S'?0:(phone?8:12);
+  sec.before(nav);imp(nav,'margin','0');
+  if(false){const nl=nav.getBoundingClientRect().left;imp(nav,'margin-left',(-nl)+'px');imp(nav,'width',doc.documentElement.clientWidth+'px');imp(nav,'padding-left',L+'px');imp(nav,'padding-right','20px')}else{fixLeft();imp(nav,'padding-right',(phone?20:48)+'px')}
+  if(k!=='M')collapse();
+  const g=nav.getBoundingClientRect().top-hb();imp(nav,'margin-top',(top-g)+'px');
+  const gap=phone?12:16;placeTitle(gap,nav)}
+ if(k==='N'){const b=nav.querySelector('button.more'),pop=nav.querySelector('.pop');if(b&&pop){imp(pop,'left',(b.getBoundingClientRect().left-nav.getBoundingClientRect().left-8)+'px');b.addEventListener('click',()=>{nav.classList.toggle('open');b.setAttribute('aria-expanded',nav.classList.contains('open'))});if(open){nav.classList.add('open');b.setAttribute('aria-expanded','true')}}}
+ f.__m=1;return measure(f,k,phone)}
+function measure(f,k,phone){const {hdr,h1,nav,sec}=f.__ctx;const doc=f.contentDocument;const hb=hdr.getBoundingClientRect().bottom,ht=h1.getBoundingClientRect().top;
+ const el=nav.querySelector('ol')||nav.querySelector('a')||nav;const r=el.getBoundingClientRect();
+ const rg=doc.createRange();rg.selectNodeContents(h1);const rects=[...rg.getClientRects()].filter(x=>x.width>0);
+ const hit=q=>!(q.right<r.left||q.left>r.right||q.bottom<r.top||q.top>r.bottom);
+ const cur=nav.querySelector('[aria-current]');
+ return {space:Math.round(ht-hb),left:Math.round((nav.querySelector('ol a,ol button,a')||el).getBoundingClientRect().left),lines:r.height<34?1:2,
+  title:k!=='NOW'&&rects.some(hit),icons:k!=='NOW'&&[...sec.querySelectorAll('.category-heading-icon')].map(e=>e.getBoundingClientRect()).filter(q=>q.width>0).some(hit),
+  cut:cur?cur.scrollWidth>cur.clientWidth+1:false,collapsed:nav.classList.contains('collapsed')||k==='N',off:r.right>doc.documentElement.clientWidth+.5,
+  pad:[Math.round(f.__ctx.padBefore),Math.round(f.__ctx.padAfter)],fallback:!!f.__ctx.fallback}}
+const RES={};
+function run(){OPTS.forEach(([k])=>PAGES.forEach(([p])=>{RES[k+p]={d:apply(document.getElementById('d'+k+p),k,false),p:apply(document.getElementById('p'+k+p),k,true)};const x=document.getElementById('x'+k+p);if(x)apply(x,k,true,true)}));
+ OPTS.forEach(([k])=>PAGES.forEach(([p])=>{const r=RES[k+p],n=RES['NOW'+p],el=document.getElementById('i'+k+p);if(!r.d||!r.p){el.textContent='could not measure';return}
+  if(k==='NOW'){el.textContent=`${r.d.space} px desktop, ${r.p.space} px phone. Title section top padding ${r.d.pad[0]} / ${r.p.pad[0]} px.${r.p.off?' Phone trail runs off the screen.':''}`;return}
+  const notes=[];notes.push(r.d.lines===1&&r.p.lines===1?'one line':'wraps');if(r.p.collapsed&&k!=='N')notes.push('phone shows …');if(r.p.cut)notes.push('phone page name cut with …');if(r.d.cut||r.d.off)notes.push('desktop cut');if(r.p.off)notes.push('phone runs off');
+  if(r.d.title||r.p.title)notes.push('TOUCHES THE TITLE'+(r.d.title?' desktop':'')+(r.p.title?' phone':''));if(r.d.icons||r.p.icons)notes.push('touches a decorative icon'+(r.d.icons?' desktop':'')+(r.p.icons?' phone':''));
+  if(r.d.fallback)notes.push('desktop: no room beside the title, link placed above it');
+  if(false)notes.push(`section padding ${r.d.pad[0]}→${r.d.pad[1]} px desktop, ${r.p.pad[0]}→${r.p.pad[1]} px phone`);
+  el.textContent=`${r.d.space} px desktop (saves ${n.d.space-r.d.space}), ${r.p.space} px phone (saves ${n.p.space-r.p.space}). Left edge ${r.d.left} / ${r.p.left} px. ${notes.join(', ')}.`}));window.__RES=RES}
+setTimeout(()=>document.querySelectorAll('iframe').forEach(i=>{try{i.contentWindow.dispatchEvent(new Event('resize'))}catch(e){}}),7000);setTimeout(run,9000);setTimeout(run,13000);setTimeout(run,17000);
+</script>
+</body>
+</html>

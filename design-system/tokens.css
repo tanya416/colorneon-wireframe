@@ -1,0 +1,162 @@
+/*
+  Color Neon – new website – design tokens
+  Source: "Design system – new Color Neon site", section 15 (state of 9 December 2026).
+  Every value is written once here. Pages only use the names.
+
+  Status of each group:
+    DECIDED  = chosen by the owner, do not change.
+    PROPOSED = written to complete the system, waiting for the owner's OK. Build with it, but keep it easy to change.
+    OPEN     = a choice the owner has not made yet.
+*/
+
+:root {
+  /* ---------- Colours ---------- */
+  /* DECIDED */
+  --cn-black: #0A0A0A;         /* text, dark sections. The only black: no #000, no purple-tinted dark */
+  --cn-white: #FFFFFF;         /* background, text on dark */
+  --cn-purple: #8105DC;        /* what can be clicked, on light sections */
+  --cn-purple-light: #A33BF0;  /* main button on dark sections only. Never text, never on white */
+  --cn-lime: #DDF7A0;          /* second brand colour, not restricted. Text on lime is always black. Never text on white */
+  --cn-tint: #F6F1FC;          /* soft background */
+  --cn-grey: #6E6E73;          /* second text. Nothing paler is used for text */
+  --cn-line: #D2D2D7;          /* lines and card borders */
+  --cn-field: #86868B;         /* border of a field and of a secondary button (a colour, not a text style) */
+  --cn-green: #15803D;         /* success */
+  --cn-red: #B91C1C;           /* error */
+  /* PROPOSED (helper colours) */
+  --cn-disabled: #E8E8ED;      /* fill of a part that is not available */
+  --cn-dark-card: #1D1D1F;     /* card on a dark section */
+  --cn-dark-grey: #A1A1A6;     /* second text on dark */
+  --cn-dark-line: #3A3A3C;     /* line on dark, fill of a button that is off on dark */
+  --cn-green-soft: #E9F6EE;
+  --cn-red-soft: #FBECEC;
+  --cn-amber: #9A4A04;         /* warning */
+  --cn-amber-soft: #FDF3E3;
+
+  /* ---------- Font ---------- */
+  /* DECIDED: Instrument Sans only, weights 400 500 600 700 and their italics, served from the site itself */
+  --cn-font: "Instrument Sans", system-ui, sans-serif;
+  --cn-track-title: -0.01em;   /* titles */
+  --cn-track-caps: 0.08em;     /* small capital labels and tags */
+
+  /* ---------- Text styles (desktop): weight size/line-height family ----------
+     Use as:  font: var(--cn-h1);
+     Sizes and weights are DECIDED. Line heights and the styles from caps down are PROPOSED. */
+  --cn-h1: 700 52px/56px var(--cn-font);          /* + letter-spacing: var(--cn-track-title) */
+  --cn-h2: 700 34px/40px var(--cn-font);          /* + letter-spacing: var(--cn-track-title) */
+  --cn-h3: 700 24px/30px var(--cn-font);          /* + letter-spacing: var(--cn-track-title) */
+  --cn-card-title: 600 18px/24px var(--cn-font);
+  --cn-card-title-small: 600 15px/20px var(--cn-font);  /* + letter-spacing: var(--cn-track-title) */
+  --cn-lead: 400 17px/26px var(--cn-font);
+  --cn-body: 400 15px/24px var(--cn-font);
+  --cn-small: 400 13px/18px var(--cn-font);
+  --cn-caps: 600 13px/16px var(--cn-font);        /* + text-transform: uppercase; letter-spacing: var(--cn-track-caps) */
+  --cn-tag: 600 12px/16px var(--cn-font);         /* + text-transform: uppercase; letter-spacing: var(--cn-track-caps) */
+  --cn-button: 600 16px/20px var(--cn-font);
+  --cn-button-small: 600 14px/18px var(--cn-font);
+  --cn-label: 500 14px/20px var(--cn-font);
+  --cn-menu: 500 15px/20px var(--cn-font);
+  --cn-link: 600 16px/24px var(--cn-font);
+  --cn-price: 600 17px/24px var(--cn-font);
+  --cn-quote: 400 20px/30px var(--cn-font);
+  --cn-field-text: 400 16px/24px var(--cn-font);
+
+  /* ---------- Spaces and widths (PROPOSED) ---------- */
+  --cn-space-4: 4px;
+  --cn-space-8: 8px;
+  --cn-space-12: 12px;
+  --cn-space-16: 16px;
+  --cn-space-24: 24px;
+  --cn-space-32: 32px;
+  --cn-space-48: 48px;
+  --cn-space-64: 64px;
+  --cn-space-96: 96px;
+  --cn-content: 1280px;   /* content width */
+  --cn-gutter: 24px;      /* side space, desktop */
+  --cn-text: 560px;       /* longest line of body text */
+  --cn-reading: 640px;    /* lead, article and legal pages */
+  --cn-centred: 720px;    /* centred block */
+
+  /* ---------- Corners, borders, shadows, glass (PROPOSED) ---------- */
+  --cn-radius-6: 6px;
+  --cn-radius-12: 12px;
+  --cn-radius-20: 20px;
+  --cn-radius-28: 28px;
+  --cn-radius-pill: 999px;
+  --cn-border: 1px solid var(--cn-line);
+  --cn-border-field: 1px solid var(--cn-field);
+  --cn-shadow-low: 0 8px 20px rgba(10, 10, 10, .08);
+  --cn-shadow-high: 0 16px 40px rgba(10, 10, 10, .16);
+  --cn-glass-bg: rgba(255, 255, 255, .72);   /* header and phone bottom bar only */
+  --cn-glass-blur: 20px;
+
+  /* ---------- Buttons, fields, focus (PROPOSED) ---------- */
+  --cn-btn-h-lg: 52px;
+  --cn-btn-h-md: 44px;
+  --cn-btn-h-sm: 36px;
+  --cn-btn-pad-lg: 28px;
+  --cn-btn-pad-md: 22px;
+  --cn-btn-pad-sm: 16px;
+  /* OPEN: button shape. A = pill (written here). B = 12px corners: change this one line to var(--cn-radius-12) */
+  --cn-btn-radius: var(--cn-radius-pill);
+  --cn-field-h: 48px;
+  --cn-tap: 44px;         /* smallest area that can be touched */
+  /* Focus ring: 2px, 2px away. Purple on light, white on a dark section.
+     Use as:  outline: var(--cn-focus-ring); outline-offset: var(--cn-focus-gap); */
+  --cn-focus-ring: 2px solid var(--cn-purple);
+  --cn-focus-ring-dark: 2px solid var(--cn-white);
+  --cn-focus-gap: 2px;
+
+  /* ---------- Movement (PROPOSED) ---------- */
+  --cn-time-press: 100ms;
+  --cn-time-hover: 150ms;
+  --cn-time-panel: 250ms;
+  --cn-ease: ease-out;
+
+  /* ---------- Icons ---------- */
+  /* Lucide only. Line of 1.5px on screen at every size is DECIDED. Sizes are PROPOSED. */
+  --cn-icon-16: 16px;   /* stroke-width in the SVG: 2.25 */
+  --cn-icon-20: 20px;   /* stroke-width in the SVG: 1.8 */
+  --cn-icon-24: 24px;   /* stroke-width in the SVG: 1.5 */
+  --cn-icon-40: 40px;   /* stroke-width in the SVG: 0.9 */
+  --cn-icon-line: 1.5px;
+}
+
+/*
+  Phone values.
+  NOT FIXED in the design system: the width where the phone values start. 767px is used here
+  as a common value. The boards were checked at 1440px (desktop) and 390px (phone). To confirm with the owner.
+*/
+@media (max-width: 767px) {
+  :root {
+    --cn-h1: 700 32px/36px var(--cn-font);
+    --cn-h2: 700 26px/32px var(--cn-font);
+    --cn-h3: 700 20px/26px var(--cn-font);
+    --cn-card-title: 600 18px/24px var(--cn-font);
+  --cn-card-title-small: 600 14px/18px var(--cn-font);
+    --cn-lead: 400 16px/24px var(--cn-font);
+    --cn-body: 400 16px/26px var(--cn-font);
+    --cn-small: 400 12px/16px var(--cn-font);
+    --cn-caps: 600 12px/16px var(--cn-font);
+    --cn-menu: 500 16px/24px var(--cn-font);
+    --cn-price: 600 16px/24px var(--cn-font);
+    --cn-quote: 400 18px/28px var(--cn-font);
+    --cn-gutter: 20px;
+  }
+}
+
+/* Movements are replaced by a simple change with no slide */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --cn-time-press: 0ms;
+    --cn-time-hover: 0ms;
+    --cn-time-panel: 0ms;
+  }
+}
+
+/*
+  Class names (PROPOSED):
+  .cn-btn with --primary, --secondary, --lime, --lg, --sm
+  .cn-link  .cn-icon-btn  .cn-field  .cn-check  .cn-chip  .cn-tag  .cn-card  .cn-glass  .cn-icon
+  (--lime was added on 8 December 2026 with the lime change: lime fill, black label.)
+*/

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Color Neon – bar and capitals options</title>
+<meta name="claude:search" content="A review sheet of seven website design options for a neon sign shop: four background colours for the top announcement bar and three ways to set words in capitals in the home page hero. Each option is a labelled screenshot of the page, stacked in one column like a proof sheet.">
+<style>
+/* VOICE calm proof sheet for a client to choose from
+   IDEA a printer's proof: labelled plates in one column
+   PICTURE the screenshots themselves, full width
+   COLOUR and TYPE warm white, ink, brand purple for labels; Inter Tight
+   LAYOUT one column, two groups, letter + label above each plate */
+:root{color-scheme:light dark;--bg:light-dark(#FAF9F6,#111113);--ink:light-dark(#0A0A0A,#F2F1EE);--mute:light-dark(#6E6E73,#A1A1A6);--line:light-dark(#D2D2D7,#2C2C30);--acc:light-dark(#8105DC,#C08AF5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,56px) max(4vw,16px) 64px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.05;margin:0 0 8px;text-wrap:balance}
+.lead{color:var(--mute);margin:0 0 40px;max-width:70ch}
+h2{font-size:22px;margin:48px 0 16px;padding-top:16px;border-top:1px solid var(--line)}
+figure{margin:0 0 32px}
+figcaption{display:flex;gap:12px;align-items:baseline;margin:0 0 10px}
+figcaption b{color:var(--acc);font-size:18px;flex:none}
+figcaption span{color:var(--ink)}
+figcaption em{color:var(--mute);font-style:normal;font-size:14px}
+img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+.hero img{max-width:760px}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&display=swap">
+</head>
+<body>
+<main>
+<h1>Color Neon – bar and capitals options (10-12-2026)</h1>
+<p class="lead">Seven options shown on the real home page, desktop 1536 px. Nothing is applied to the site yet. Pick one bar colour and any capitals you like.</p>
+
+<h2>Announcement bar background</h2>
+<figure><figcaption><b>A1</b><span>Black, white text</span><em>current</em></figcaption><img src="a1.jpg" alt="Bar in black with white text"></figure>
+<figure><figcaption><b>A2</b><span>Dark grey #1D1D1F, white text</span></figcaption><img src="a2.jpg" alt="Bar in dark grey with white text"></figure>
+<figure><figcaption><b>A3</b><span>Light purple tint #F6F1FC, black text</span><em>soft brand touch</em></figcaption><img src="a3.jpg" alt="Bar in light purple tint with black text"></figure>
+<figure><figcaption><b>A4</b><span>Warm white, black text, thin grey line under it</span></figcaption><img src="a4.jpg" alt="Bar in warm white with black text and a thin grey line"></figure>
+
+<h2>Capitals in the hero</h2>
+<figure class="hero"><figcaption><b>B1</b><span>"BASÉ EN FRANCE" on the sticker</span><em>recommended</em></figcaption><img src="b1.jpg" alt="Hero with the sticker text in capitals"></figure>
+<figure class="hero"><figcaption><b>B2</b><span>"NÉON LED" and "ENSEIGNE LUMINEUSE" in the paragraph</span></figcaption><img src="b2.jpg" alt="Hero with the lime words in capitals"></figure>
+<figure class="hero"><figcaption><b>B3</b><span>"SUR MESURE" in the title, lime italic kept</span></figcaption><img src="b3.jpg" alt="Hero with sur mesure in capitals"></figure>
+</main>
+</body>
+</html>

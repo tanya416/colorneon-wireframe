@@ -1,0 +1,1925 @@
+Color Neon - font weight 650 places (10-12-2026). Read-only check, nothing changed.
+
+== wireframe-push-copy: C:\Users\tanya\OneDrive\Documents\ChatGPT\CODEX\Tanya Color Neon\tmp\colorneon-wireframe-push-2026-11-17
+2026-11-09 - Homepage planning wireframe - Tanya.html: 7
+  L3039  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L3039  .ig-mobile-bio strong  { font-weight:650 }
+  L3039  .ig-mobile-buttons a  { font-weight:650 }
+  L3039  \n.shop-preview-caption h3  { font-weight:650 }
+  L3039  \n.shop-product-badge  { font-weight:650 }
+  L3039  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L3039  \n#block-9 .faq-contact-button  { font-weight:650 }
+2026-11-16 - Homepage sections working copy - Tanya.html: 7
+  L151  #block-4 .collection-tabs button  { font-weight:650 }
+  L250  .ig-mobile-bio strong  { font-weight:650 }
+  L251  .ig-mobile-buttons a  { font-weight:650 }
+  L434  .shop-preview-caption h3  { font-weight:650 }
+  L475  .shop-product-badge  { font-weight:650 }
+  L513  #block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L519  #block-9 .faq-contact-button  { font-weight:650 }
+avis-clients.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+blog-et-conseils.html: 11
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-card-meta b  { font-weight:650 }
+  L3028  .blog-read  { font-weight:650 }
+  L3028  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3028  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+cn-signage-runtime.js: 39
+  L81  \n#rgb-faq summary  { font-weight:650 }
+  L81  \n.rgb-faq-contact a  { font-weight:650 }
+  L81  \n.rgb-reassurance h3  { font-weight:650 }
+  L81  \n#info-faq summary  { font-weight:650 }
+  L81  \n.rgb-faq-contact a  { font-weight:650 }
+  L81  .blog-card-meta b  { font-weight:650 }
+  L81  .blog-read  { font-weight:650 }
+  L81  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L81  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L81  .blog-support-label  { font-weight:650 }
+  L81  .blog-support-label  { font-weight:650 }
+  L81  .cnp-page h3  { font-weight:650 }
+  L81  .cnp-page .cnp-button  { font-weight:650 }
+  L81  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L81  .tx-project-instagram strong  { font-weight:650 }
+  L81  .lu-form legend  { font-weight:650 }
+  L81  .lu-journey-step>a  { font-weight:650 }
+  L81  .lu-logo-benefits li  { font-weight:650 }
+  L81  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L81  .lu-creations-link  { font-weight:650 }
+  L81  .lu-route-item strong  { font-weight:650 }
+  L81  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L81  \n.lu-creations-link  { font-weight:650 }
+  L81  .cn-product-cta  { font-weight:650 }
+  L81  .lu-route-item strong  { font-weight:650 }
+  L81  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L81  .ig-mobile-bio strong  { font-weight:650 }
+  L81  .ig-mobile-buttons a  { font-weight:650 }
+  L81  \n.shop-preview-caption h3  { font-weight:650 }
+  L81  \n.shop-product-badge  { font-weight:650 }
+  L81  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L81  \n#block-9 .faq-contact-button  { font-weight:650 }
+  L246  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L246  .ig-mobile-bio strong  { font-weight:650 }
+  L246  .ig-mobile-buttons a  { font-weight:650 }
+  L246  \n.shop-preview-caption h3  { font-weight:650 }
+  L246  \n.shop-product-badge  { font-weight:650 }
+  L246  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L246  \n#block-9 .faq-contact-button  { font-weight:650 }
+collection-barbiers-beaute.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-blanc-chaud.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-blanc.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-bleu-fonce.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-bleu-glace.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-jaune.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-magique.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-orange.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-rgb.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-rose.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-rouge.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-vert.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-violet.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-cuisine-boissons.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-decoration-interieure.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-design.css: 1
+  L71  #block-4 .collection-tabs button  { font-weight:650 }
+collection-evenements-soirees.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-gaming-streaming.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-home-reviews.js: 7
+  L1  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L1  .ig-mobile-bio strong  { font-weight:650 }
+  L1  .ig-mobile-buttons a  { font-weight:650 }
+  L1  \n.shop-preview-caption h3  { font-weight:650 }
+  L1  \n.shop-product-badge  { font-weight:650 }
+  L1  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L1  \n#block-9 .faq-contact-button  { font-weight:650 }
+collection-kits-neon-diy.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-mariages-anniversaires.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-miroirs-lumineux.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-offres-du-moment.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-restaurants-bars.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-salles-de-sport.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-toutes-les-collections.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collections-par-activite.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+collections-par-couleur.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+collections-par-occasion.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+comment-ca-marche.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+contactez-nous.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+decoupe-a-la-lettre.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+decoupe-sur-mesure.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+effets-et-finitions.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+enseignes-led.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+enseignes-par-usage.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+espace-pro.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+espace-pro.js: 89
+  L4  \n#rgb-faq summary  { font-weight:650 }
+  L4  \n.rgb-faq-contact a  { font-weight:650 }
+  L4  \n.rgb-reassurance h3  { font-weight:650 }
+  L4  \n#info-faq summary  { font-weight:650 }
+  L4  \n.rgb-faq-contact a  { font-weight:650 }
+  L4  .blog-card-meta b  { font-weight:650 }
+  L4  .blog-read  { font-weight:650 }
+  L4  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L4  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L4  .blog-support-label  { font-weight:650 }
+  L4  .blog-support-label  { font-weight:650 }
+  L4  .cnp-page h3  { font-weight:650 }
+  L4  .cnp-page .cnp-button  { font-weight:650 }
+  L4  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L4  .tx-project-instagram strong  { font-weight:650 }
+  L4  .lu-form legend  { font-weight:650 }
+  L4  .lu-journey-step>a  { font-weight:650 }
+  L4  .lu-logo-benefits li  { font-weight:650 }
+  L4  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L4  .lu-creations-link  { font-weight:650 }
+  L4  .lu-route-item strong  { font-weight:650 }
+  L4  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L4  \n.lu-creations-link  { font-weight:650 }
+  L4  .cn-product-cta  { font-weight:650 }
+  L4  .lu-route-item strong  { font-weight:650 }
+  L4  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L4  .ig-mobile-bio strong  { font-weight:650 }
+  L4  .ig-mobile-buttons a  { font-weight:650 }
+  L4  \n.shop-preview-caption h3  { font-weight:650 }
+  L4  \n.shop-product-badge  { font-weight:650 }
+  L4  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L4  \n#block-9 .faq-contact-button  { font-weight:650 }
+  L11  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L11  .ig-mobile-bio strong  { font-weight:650 }
+  L11  .ig-mobile-buttons a  { font-weight:650 }
+  L11  \n.shop-preview-caption h3  { font-weight:650 }
+  L11  \n.shop-product-badge  { font-weight:650 }
+  L11  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L11  \n#block-9 .faq-contact-button  { font-weight:650 }
+  L20  \n#rgb-faq summary  { font-weight:650 }
+  L20  \n.rgb-faq-contact a  { font-weight:650 }
+  L20  \n.rgb-reassurance h3  { font-weight:650 }
+  L20  \n#info-faq summary  { font-weight:650 }
+  L20  \n.rgb-faq-contact a  { font-weight:650 }
+  L20  .blog-card-meta b  { font-weight:650 }
+  L20  .blog-read  { font-weight:650 }
+  L20  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L20  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L20  .blog-support-label  { font-weight:650 }
+  L20  .blog-support-label  { font-weight:650 }
+  L20  .cnp-page h3  { font-weight:650 }
+  L20  .cnp-page .cnp-button  { font-weight:650 }
+  L20  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L20  .tx-project-instagram strong  { font-weight:650 }
+  L20  .lu-form legend  { font-weight:650 }
+  L20  .lu-journey-step>a  { font-weight:650 }
+  L20  .lu-logo-benefits li  { font-weight:650 }
+  L20  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L20  .lu-creations-link  { font-weight:650 }
+  L20  .lu-route-item strong  { font-weight:650 }
+  L20  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L20  \n.lu-creations-link  { font-weight:650 }
+  L20  .cn-product-cta  { font-weight:650 }
+  L20  .lu-route-item strong  { font-weight:650 }
+  L21  \n#rgb-faq summary  { font-weight:650 }
+  L21  \n.rgb-faq-contact a  { font-weight:650 }
+  L21  \n.rgb-reassurance h3  { font-weight:650 }
+  L21  \n#info-faq summary  { font-weight:650 }
+  L21  \n.rgb-faq-contact a  { font-weight:650 }
+  L21  .blog-card-meta b  { font-weight:650 }
+  L21  .blog-read  { font-weight:650 }
+  L21  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L21  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L21  .blog-support-label  { font-weight:650 }
+  L21  .blog-support-label  { font-weight:650 }
+  L21  .cnp-page h3  { font-weight:650 }
+  L21  .cnp-page .cnp-button  { font-weight:650 }
+  L21  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L21  .tx-project-instagram strong  { font-weight:650 }
+  L21  .lu-form legend  { font-weight:650 }
+  L21  .lu-journey-step>a  { font-weight:650 }
+  L21  .lu-logo-benefits li  { font-weight:650 }
+  L21  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L21  .lu-creations-link  { font-weight:650 }
+  L21  .lu-route-item strong  { font-weight:650 }
+  L21  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L21  \n.lu-creations-link  { font-weight:650 }
+  L21  .cn-product-cta  { font-weight:650 }
+  L21  .lu-route-item strong  { font-weight:650 }
+faq-editorial.css: 2
+  L36  #block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L42  #block-9 .faq-contact-button  { font-weight:650 }
+fond-neon.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+formes-de-panneaux.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+homepage-reviews.js: 7
+  L1  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L1  .ig-mobile-bio strong  { font-weight:650 }
+  L1  .ig-mobile-buttons a  { font-weight:650 }
+  L1  \n.shop-preview-caption h3  { font-weight:650 }
+  L1  \n.shop-product-badge  { font-weight:650 }
+  L1  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L1  \n#block-9 .faq-contact-button  { font-weight:650 }
+index.html: 7
+  L3039  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L3039  .ig-mobile-bio strong  { font-weight:650 }
+  L3039  .ig-mobile-buttons a  { font-weight:650 }
+  L3039  \n.shop-preview-caption h3  { font-weight:650 }
+  L3039  \n.shop-product-badge  { font-weight:650 }
+  L3039  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L3039  \n#block-9 .faq-contact-button  { font-weight:650 }
+instagram-mobile.css: 2
+  L10  .ig-mobile-bio strong  { font-weight:650 }
+  L11  .ig-mobile-buttons a  { font-weight:650 }
+installation-et-alimentation.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+lettres-et-signaletique.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+livraison-et-garantie.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+  L3028  .delivery-copy a  { font-weight:650 }
+logo-neon-personnalise.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+magic-neon-rgbw.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-batterie.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-double-face.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-exterieur.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-impression-uv.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-led-interactif.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-led-rgb.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-mur-vegetal.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-premium-plexi-moule.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-suspendu.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-usb.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+nos-realisations.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+panneau-neon.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+product-listing.css: 2
+  L15  .shop-preview-caption h3  { font-weight:650 }
+  L56  .shop-product-badge  { font-weight:650 }
+questions-frequentes.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+support-neon.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+texte-neon-personnalise.html: 22
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .tx-step legend  { font-weight:650 }
+  L3054  .tx-measured-sizes button strong  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  .cnp-page--text .tx-project-help-actions>a  { font-weight:650 }
+TOTAL wireframe-push-copy: 893 places in 70 files
+
+== research-copy: C:\Users\tanya\OneDrive\Documents\ChatGPT\CODEX\Tanya Color Neon\Website redevelopment\research\2026-11-09-homepage
+2026-11-09 - Homepage planning wireframe - Tanya.html: 7
+  L3039  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L3039  .ig-mobile-bio strong  { font-weight:650 }
+  L3039  .ig-mobile-buttons a  { font-weight:650 }
+  L3039  \n.shop-preview-caption h3  { font-weight:650 }
+  L3039  \n.shop-product-badge  { font-weight:650 }
+  L3039  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L3039  \n#block-9 .faq-contact-button  { font-weight:650 }
+2026-11-16 - Homepage sections working copy - Tanya.html: 7
+  L151  #block-4 .collection-tabs button  { font-weight:650 }
+  L250  .ig-mobile-bio strong  { font-weight:650 }
+  L251  .ig-mobile-buttons a  { font-weight:650 }
+  L434  .shop-preview-caption h3  { font-weight:650 }
+  L475  .shop-product-badge  { font-weight:650 }
+  L513  #block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L519  #block-9 .faq-contact-button  { font-weight:650 }
+avis-clients.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+blog-et-conseils.html: 11
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-card-meta b  { font-weight:650 }
+  L3028  .blog-read  { font-weight:650 }
+  L3028  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3028  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+cn-signage-runtime.js: 39
+  L81  \n#rgb-faq summary  { font-weight:650 }
+  L81  \n.rgb-faq-contact a  { font-weight:650 }
+  L81  \n.rgb-reassurance h3  { font-weight:650 }
+  L81  \n#info-faq summary  { font-weight:650 }
+  L81  \n.rgb-faq-contact a  { font-weight:650 }
+  L81  .blog-card-meta b  { font-weight:650 }
+  L81  .blog-read  { font-weight:650 }
+  L81  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L81  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L81  .blog-support-label  { font-weight:650 }
+  L81  .blog-support-label  { font-weight:650 }
+  L81  .cnp-page h3  { font-weight:650 }
+  L81  .cnp-page .cnp-button  { font-weight:650 }
+  L81  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L81  .tx-project-instagram strong  { font-weight:650 }
+  L81  .lu-form legend  { font-weight:650 }
+  L81  .lu-journey-step>a  { font-weight:650 }
+  L81  .lu-logo-benefits li  { font-weight:650 }
+  L81  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L81  .lu-creations-link  { font-weight:650 }
+  L81  .lu-route-item strong  { font-weight:650 }
+  L81  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L81  \n.lu-creations-link  { font-weight:650 }
+  L81  .cn-product-cta  { font-weight:650 }
+  L81  .lu-route-item strong  { font-weight:650 }
+  L81  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L81  .ig-mobile-bio strong  { font-weight:650 }
+  L81  .ig-mobile-buttons a  { font-weight:650 }
+  L81  \n.shop-preview-caption h3  { font-weight:650 }
+  L81  \n.shop-product-badge  { font-weight:650 }
+  L81  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L81  \n#block-9 .faq-contact-button  { font-weight:650 }
+  L246  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L246  .ig-mobile-bio strong  { font-weight:650 }
+  L246  .ig-mobile-buttons a  { font-weight:650 }
+  L246  \n.shop-preview-caption h3  { font-weight:650 }
+  L246  \n.shop-product-badge  { font-weight:650 }
+  L246  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L246  \n#block-9 .faq-contact-button  { font-weight:650 }
+collection-barbiers-beaute.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-blanc-chaud.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-blanc.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-bleu-fonce.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-bleu-glace.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-jaune.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-magique.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-orange.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-rgb.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-rose.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-rouge.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-vert.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-couleur-violet.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-cuisine-boissons.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-decoration-interieure.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-design.css: 1
+  L71  #block-4 .collection-tabs button  { font-weight:650 }
+collection-evenements-soirees.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-gaming-streaming.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-home-reviews.js: 7
+  L1  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L1  .ig-mobile-bio strong  { font-weight:650 }
+  L1  .ig-mobile-buttons a  { font-weight:650 }
+  L1  \n.shop-preview-caption h3  { font-weight:650 }
+  L1  \n.shop-product-badge  { font-weight:650 }
+  L1  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L1  \n#block-9 .faq-contact-button  { font-weight:650 }
+collection-kits-neon-diy.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-mariages-anniversaires.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-miroirs-lumineux.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-offres-du-moment.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-restaurants-bars.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-salles-de-sport.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collection-toutes-les-collections.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#collection-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.shop-preview-caption h3  { font-weight:650 }
+  L3028  \n.shop-product-badge  { font-weight:650 }
+collections-par-activite.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+collections-par-couleur.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+collections-par-occasion.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+comment-ca-marche.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+contactez-nous.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+decoupe-a-la-lettre.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+decoupe-sur-mesure.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+effets-et-finitions.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+enseignes-led.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+enseignes-par-usage.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+espace-pro.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+espace-pro.js: 89
+  L4  \n#rgb-faq summary  { font-weight:650 }
+  L4  \n.rgb-faq-contact a  { font-weight:650 }
+  L4  \n.rgb-reassurance h3  { font-weight:650 }
+  L4  \n#info-faq summary  { font-weight:650 }
+  L4  \n.rgb-faq-contact a  { font-weight:650 }
+  L4  .blog-card-meta b  { font-weight:650 }
+  L4  .blog-read  { font-weight:650 }
+  L4  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L4  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L4  .blog-support-label  { font-weight:650 }
+  L4  .blog-support-label  { font-weight:650 }
+  L4  .cnp-page h3  { font-weight:650 }
+  L4  .cnp-page .cnp-button  { font-weight:650 }
+  L4  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L4  .tx-project-instagram strong  { font-weight:650 }
+  L4  .lu-form legend  { font-weight:650 }
+  L4  .lu-journey-step>a  { font-weight:650 }
+  L4  .lu-logo-benefits li  { font-weight:650 }
+  L4  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L4  .lu-creations-link  { font-weight:650 }
+  L4  .lu-route-item strong  { font-weight:650 }
+  L4  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L4  \n.lu-creations-link  { font-weight:650 }
+  L4  .cn-product-cta  { font-weight:650 }
+  L4  .lu-route-item strong  { font-weight:650 }
+  L4  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L4  .ig-mobile-bio strong  { font-weight:650 }
+  L4  .ig-mobile-buttons a  { font-weight:650 }
+  L4  \n.shop-preview-caption h3  { font-weight:650 }
+  L4  \n.shop-product-badge  { font-weight:650 }
+  L4  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L4  \n#block-9 .faq-contact-button  { font-weight:650 }
+  L11  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L11  .ig-mobile-bio strong  { font-weight:650 }
+  L11  .ig-mobile-buttons a  { font-weight:650 }
+  L11  \n.shop-preview-caption h3  { font-weight:650 }
+  L11  \n.shop-product-badge  { font-weight:650 }
+  L11  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L11  \n#block-9 .faq-contact-button  { font-weight:650 }
+  L20  \n#rgb-faq summary  { font-weight:650 }
+  L20  \n.rgb-faq-contact a  { font-weight:650 }
+  L20  \n.rgb-reassurance h3  { font-weight:650 }
+  L20  \n#info-faq summary  { font-weight:650 }
+  L20  \n.rgb-faq-contact a  { font-weight:650 }
+  L20  .blog-card-meta b  { font-weight:650 }
+  L20  .blog-read  { font-weight:650 }
+  L20  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L20  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L20  .blog-support-label  { font-weight:650 }
+  L20  .blog-support-label  { font-weight:650 }
+  L20  .cnp-page h3  { font-weight:650 }
+  L20  .cnp-page .cnp-button  { font-weight:650 }
+  L20  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L20  .tx-project-instagram strong  { font-weight:650 }
+  L20  .lu-form legend  { font-weight:650 }
+  L20  .lu-journey-step>a  { font-weight:650 }
+  L20  .lu-logo-benefits li  { font-weight:650 }
+  L20  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L20  .lu-creations-link  { font-weight:650 }
+  L20  .lu-route-item strong  { font-weight:650 }
+  L20  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L20  \n.lu-creations-link  { font-weight:650 }
+  L20  .cn-product-cta  { font-weight:650 }
+  L20  .lu-route-item strong  { font-weight:650 }
+  L21  \n#rgb-faq summary  { font-weight:650 }
+  L21  \n.rgb-faq-contact a  { font-weight:650 }
+  L21  \n.rgb-reassurance h3  { font-weight:650 }
+  L21  \n#info-faq summary  { font-weight:650 }
+  L21  \n.rgb-faq-contact a  { font-weight:650 }
+  L21  .blog-card-meta b  { font-weight:650 }
+  L21  .blog-read  { font-weight:650 }
+  L21  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L21  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L21  .blog-support-label  { font-weight:650 }
+  L21  .blog-support-label  { font-weight:650 }
+  L21  .cnp-page h3  { font-weight:650 }
+  L21  .cnp-page .cnp-button  { font-weight:650 }
+  L21  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L21  .tx-project-instagram strong  { font-weight:650 }
+  L21  .lu-form legend  { font-weight:650 }
+  L21  .lu-journey-step>a  { font-weight:650 }
+  L21  .lu-logo-benefits li  { font-weight:650 }
+  L21  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L21  .lu-creations-link  { font-weight:650 }
+  L21  .lu-route-item strong  { font-weight:650 }
+  L21  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L21  \n.lu-creations-link  { font-weight:650 }
+  L21  .cn-product-cta  { font-weight:650 }
+  L21  .lu-route-item strong  { font-weight:650 }
+faq-editorial.css: 2
+  L36  #block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L42  #block-9 .faq-contact-button  { font-weight:650 }
+fond-neon.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+formes-de-panneaux.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+homepage-reviews.js: 7
+  L1  \n#block-4 .collection-tabs button  { font-weight:650 }
+  L1  .ig-mobile-bio strong  { font-weight:650 }
+  L1  .ig-mobile-buttons a  { font-weight:650 }
+  L1  \n.shop-preview-caption h3  { font-weight:650 }
+  L1  \n.shop-product-badge  { font-weight:650 }
+  L1  \n#block-9 .faq-editorial-list .faq summary  { font-weight:650 }
+  L1  \n#block-9 .faq-contact-button  { font-weight:650 }
+instagram-mobile.css: 2
+  L10  .ig-mobile-bio strong  { font-weight:650 }
+  L11  .ig-mobile-buttons a  { font-weight:650 }
+installation-et-alimentation.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+lettres-et-signaletique.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#category-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .category-heading .category-eyebrow  { font-weight:650 }
+livraison-et-garantie.html: 7
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+  L3028  .delivery-copy a  { font-weight:650 }
+logo-neon-personnalise.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+magic-neon-rgbw.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-batterie.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-double-face.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-exterieur.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-impression-uv.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-led-interactif.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-led-rgb.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-mur-vegetal.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-premium-plexi-moule.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-suspendu.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+neon-usb.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+nos-realisations.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+panneau-neon.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+product-listing.css: 2
+  L15  .shop-preview-caption h3  { font-weight:650 }
+  L56  .shop-product-badge  { font-weight:650 }
+questions-frequentes.html: 6
+  L3028  \n#rgb-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  \n.rgb-reassurance h3  { font-weight:650 }
+  L3028  \n#info-faq summary  { font-weight:650 }
+  L3028  \n.rgb-faq-contact a  { font-weight:650 }
+  L3028  .blog-support-label  { font-weight:650 }
+support-neon.html: 25
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  .lu-form legend  { font-weight:650 }
+  L3054  .lu-journey-step>a  { font-weight:650 }
+  L3054  .lu-logo-benefits li  { font-weight:650 }
+  L3054  .lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  .lu-creations-link  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+texte-neon-personnalise.html: 22
+  L3054  \n#rgb-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  \n.rgb-reassurance h3  { font-weight:650 }
+  L3054  \n#info-faq summary  { font-weight:650 }
+  L3054  \n.rgb-faq-contact a  { font-weight:650 }
+  L3054  .blog-card-meta b  { font-weight:650 }
+  L3054  .blog-read  { font-weight:650 }
+  L3054  .blog-card--price .blog-feature-description a  { font-weight:650 }
+  L3054  .blog-card--christmas .blog-card-foot  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .blog-support-label  { font-weight:650 }
+  L3054  .cnp-page h3  { font-weight:650 }
+  L3054  .cnp-page .cnp-button  { font-weight:650 }
+  L3054  .tx-step legend  { font-weight:650 }
+  L3054  .tx-measured-sizes button strong  { font-weight:650 }
+  L3054  .cnp-page .tx-faq-accordion summary  { font-weight:650 }
+  L3054  .tx-project-instagram strong  { font-weight:650 }
+  L3054  \n.lu-creations-copy .cnp-button  { font-weight:650 }
+  L3054  \n.lu-creations-link  { font-weight:650 }
+  L3054  .cn-product-cta  { font-weight:650 }
+  L3054  .lu-route-item strong  { font-weight:650 }
+  L3054  .cnp-page--text .tx-project-help-actions>a  { font-weight:650 }
+TOTAL research-copy: 886 places in 69 files

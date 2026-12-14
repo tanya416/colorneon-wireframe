@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Color Neon - breadcrumb options F to J, centred pages (11-12-2026)</title>
+<style>
+body{margin:0;padding:28px 32px 60px;background:#EDEBF0;font-family:"Instrument Sans",system-ui,sans-serif;color:#0A0A0A}
+h1{font-size:26px;margin:0 0 4px}
+.intro{font-size:14px;color:#55555A;margin:0 0 24px;max-width:1300px}
+.opt{background:#fff;border-radius:14px;padding:18px 20px 20px;margin:0 0 22px}
+.head{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.letter{font-size:40px;font-weight:700;color:#8105DC;line-height:1;min-width:44px}
+.name{font-size:20px;font-weight:600}
+.info{font-size:14px;color:#3A3A3F;margin-left:auto;text-align:right;max-width:520px}
+.row{display:flex;gap:22px;align-items:flex-start}
+.frame{border:1px solid #DDD;border-radius:8px;overflow:hidden;position:relative;background:#FAF9F6}
+.frame .lbl{position:absolute;right:6px;bottom:6px;font-size:11px;background:#0A0A0Acc;color:#fff;padding:2px 6px;border-radius:4px;z-index:3}
+.desk{width:960px;height:300px}
+.desk iframe{width:1280px;height:400px;transform:scale(.75);transform-origin:0 0;border:0}
+.phone{width:390px;height:480px}
+.phone iframe{width:390px;height:480px;border:0}
+</style>
+</head>
+<body>
+<h1>Centred pages (for example Effets et finitions)</h1>
+<p class="intro">Real page "Effets et finitions" (3 levels: Accueil, Néons personnalisés, Effets et finitions), real header, title and intro. Desktop at 1280 px (scaled to 75 %), phone at 390 px. Space = from the bottom of the header to the top of the page title, measured in each frame. Nothing on the site was changed. In H the full trail stays only in the page's structured data. On the current page "Néons personnalisés" is not a link; in these options it links to pages-neons-personnalises.html.</p>
+<div id="opts"></div>
+<script>
+const OPTS=[
+ ['NOW','Current breadcrumb (left aligned, 14 px)'],
+ ['F','Centred slim line'],
+ ['G','Centred lilac pill'],
+ ['H','Section label (parent only)'],
+ ['I','Back link at the left, title stays centred'],
+ ['J','Trail under the intro']];
+const PAGE='../effets-et-finitions.html';
+const root=document.getElementById('opts');
+OPTS.forEach(([k,n])=>{const d=document.createElement('section');d.className='opt';
+ d.innerHTML=`<div class="head"><span class="letter">${k}</span><span class="name">${n}</span><span class="info" id="i${k}">measuring…</span></div><div class="row"><div class="frame desk"><iframe id="d${k}" src="${PAGE}?bc=${k}" scrolling="no"></iframe><span class="lbl">desktop 1280</span></div><div class="frame phone"><iframe id="p${k}" src="${PAGE}?bc=${k}" scrolling="no"></iframe><span class="lbl">phone 390</span></div></div>`;
+ root.appendChild(d)});
+const sv=(d,inner)=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="${d}">${inner}</svg>`;
+const P=d=>`<path vector-effect="non-scaling-stroke" d="${d}"/>`;
+const HOUSE=sv('house',P('M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8')+P('M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'));
+const RIGHT=sv('chev',P('m9 18 6-6-6-6')),LEFT=sv('left',P('m15 18-6-6 6-6'));
+const CSS=`
+.bcx{font-family:"Instrument Sans",system-ui,sans-serif;position:relative;z-index:2;display:block;box-sizing:border-box;max-width:100%;margin:0;padding:0 24px;text-align:center}
+.bcx ol{list-style:none;margin:0 auto;padding:0;display:inline-flex;align-items:center;white-space:nowrap;overflow:hidden;font-size:12px;font-weight:500;line-height:18px;color:#6E6E73;max-width:100%;box-sizing:border-box;vertical-align:top}
+.bcx li{display:flex;align-items:center;flex:none;min-width:0}
+.bcx li.cur{flex:0 1 auto;overflow:hidden}
+.bcx [aria-current]{color:#8105DC;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.bcx a{color:inherit;text-decoration:none;position:relative;display:inline-flex;align-items:center}
+.bcx a::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
+.bcx a:hover{color:#8105DC}
+.bcx .chev{width:12px;height:12px;color:#A1A1A6;margin:0 6px;flex:none}
+.bcx .house{width:14px;height:14px;display:block}
+.bcx li.mid{display:none}
+.bcx.collapsed li.lvl{display:none}.bcx.collapsed li.mid{display:flex}
+.bcx-G ol{height:28px;background:#F6F1FC;border-radius:999px;padding:0 12px}
+.bcx-H a{color:#8105DC;font-size:12px;font-weight:600;line-height:16px;text-transform:uppercase;letter-spacing:.06em;gap:4px}
+.bcx-H .left{width:12px;height:12px}
+.bcx-I{text-align:left;padding:0;font-size:13px;line-height:20px}
+.bcx-I a{color:#0A0A0A;font-weight:500;gap:4px}
+.bcx-I a:hover{color:#8105DC}
+.bcx-I .left{width:14px;height:14px}
+@media (max-width:600px){.bcx{padding:0 20px}}`;
+function all(doc){const a=[];const w=r=>r.querySelectorAll('*').forEach(e=>{a.push(e);if(e.shadowRoot)w(e.shadowRoot)});w(doc);return a}
+function items(old){return [...old.querySelectorAll('li')].map(li=>{const a=li.querySelector('a'),c=li.querySelector('[aria-current]');return a?{t:(a.getAttribute('aria-label')||a.textContent).trim(),h:a.getAttribute('href')}:c?{t:c.textContent.trim(),cur:true}:{t:li.textContent.trim(),h:'pages-neons-personnalises.html',nolink:true}})}
+function trail(it){const last=it.length-1;return '<ol>'+it.map((x,i)=>{const sep=i?RIGHT:'';if(i===0)return `<li><a href="${x.h}" aria-label="Accueil">${HOUSE}</a></li>`;
+ if(x.cur)return (last>1?`<li class="mid">${RIGHT}<a href="${it[last-1].h}" aria-label="${it.slice(1,last).map(y=>y.t).join(', ')}">…</a></li>`:'')+`<li class="cur">${sep}<span aria-current="page">${x.t}</span></li>`;
+ return `<li class="lvl">${sep}<a href="${x.h}">${x.t}</a></li>`}).join('')+'</ol>'}
+const imp=(el,p,v)=>el.style.setProperty(p,v,'important');
+function gapTo(a,b){return b.getBoundingClientRect().top-a.getBoundingClientRect().bottom}
+function apply(f,k,phone){const doc=f.contentDocument;if(!doc)return null;if(f.__m)return measure(f,k,phone);
+ const a=all(doc);const old=a.find(e=>e.classList&&e.classList.contains('cn-breadcrumbs'));const hdr=a.find(e=>e.classList&&e.classList.contains('cn-mast'));const h1=a.find(e=>e.tagName==='H1');
+ if(!old||!hdr||!h1)return null;const sec=h1.closest('section')||h1.parentNode;const it=items(old);
+ f.__ctx={hdr,h1,sec,old};
+ if(k==='NOW'){f.__ctx.nav=old;f.__m=1;return measure(f,k,phone)}
+ const rootN=old.getRootNode();if(!rootN.querySelector('style.bcx-style')){const s=doc.createElement('style');s.className='bcx-style';s.textContent=CSS;(rootN.head||rootN).appendChild(s)}
+ const nav=doc.createElement('nav');nav.setAttribute('aria-label','Fil d’Ariane');nav.className='bcx bcx-'+k;f.__ctx.nav=nav;
+ const parent=it[it.length-2];
+ if(k==='H')nav.innerHTML=`<a href="${parent.h}">${LEFT}<span>${parent.t}</span></a>`;
+ else if(k==='I')nav.innerHTML=`<a href="${parent.h}">${LEFT}<span>${parent.t}</span></a>`;
+ else nav.innerHTML=trail(it);
+ imp(old,'display','none');imp(sec,'margin-top','0px');
+ const top=k==='J'?(phone?16:24):(k==='I'&&!phone?24:(phone?12:16));const toTitle={F:8,G:12,H:8,I:8}[k];
+ if(k==='J'){const p=sec.querySelector('.category-heading-description')||h1.nextElementSibling;p.after(nav);imp(nav,'margin-top','12px');
+  const g=h1.getBoundingClientRect().top-hdr.getBoundingClientRect().bottom;imp(sec,'margin-top',(top-g)+'px')}
+ else if(k==='I'&&!phone){imp(sec,'position','relative');sec.appendChild(nav);imp(nav,'position','absolute');
+  const g=h1.getBoundingClientRect().top-hdr.getBoundingClientRect().bottom;imp(sec,'margin-top',(top-g)+'px');
+  const sr=sec.getBoundingClientRect();const rg=doc.createRange();rg.selectNodeContents(h1);const line=[...rg.getClientRects()].filter(r=>r.width>0).sort((x,y)=>x.top-y.top)[0];
+  const nh=nav.getBoundingClientRect().height;imp(nav,'left',(48-sr.left)+'px');imp(nav,'top',(line.top+line.height/2-nh/2-sr.top)+'px');imp(nav,'width','auto')}
+ else{h1.before(nav);if(k==='I'){const pl=parseFloat(getComputedStyle(nav).paddingLeft);imp(nav,'padding-left',(pl+30-nav.querySelector('a').getBoundingClientRect().left)+'px')}
+  {const c=nav.querySelector('[aria-current]');if(c&&c.scrollWidth>c.clientWidth+1)nav.classList.add('collapsed')}
+  const g=nav.getBoundingClientRect().top-hdr.getBoundingClientRect().bottom;imp(sec,'margin-top',(top-g)+'px');
+  const d=gapTo(nav,h1);imp(nav,'margin-bottom',(toTitle-d)+'px')}
+ f.__m=1;return measure(f,k,phone)}
+function measure(f,k,phone){const {hdr,h1,nav}=f.__ctx;const doc=f.contentDocument;const hb=hdr.getBoundingClientRect().bottom,ht=h1.getBoundingClientRect().top;
+ const el=nav.querySelector('ol')||nav.querySelector('a')||nav;const r=el.getBoundingClientRect();
+ const rg=doc.createRange();rg.selectNodeContents(h1);const rects=[...rg.getClientRects()].filter(x=>x.width>0);const hc=(Math.min(...rects.map(x=>x.left))+Math.max(...rects.map(x=>x.right)))/2;
+ const first=rects.sort((x,y)=>x.top-y.top)[0];const overlap=k==='I'&&!phone?r.right>Math.min(...rects.filter(x=>Math.abs(x.top-first.top)<4).map(x=>x.left))-8:false;
+ const cur=nav.querySelector('[aria-current]');
+ return {space:Math.round(ht-hb),lines:r.height<34?1:2,axis:Math.round((r.left+r.right)/2-hc),cut:cur?cur.scrollWidth>cur.clientWidth+1:false,collapsed:nav.classList.contains('collapsed'),overflow:r.right>doc.documentElement.clientWidth+.5,overlap,left:Math.round(r.left)}}
+const RES={};
+function run(){OPTS.forEach(([k])=>{RES[k]={d:apply(document.getElementById('d'+k),k,false),p:apply(document.getElementById('p'+k),k,true)}});
+ const n=RES.NOW;OPTS.forEach(([k])=>{const r=RES[k],el=document.getElementById('i'+k);if(!r.d||!r.p){el.textContent='could not measure';return}
+  if(k==='NOW'){el.textContent=`Takes ${r.d.space} px on desktop, ${r.p.space} px on phone. Trail sits at the left, the title is centred.`;return}
+  const notes=[];if(r.d.lines>1||r.p.lines>1)notes.push('wraps');else notes.push('one line');if(r.p.collapsed)notes.push('phone: middle level shown as …');if(r.p.cut)notes.push('phone: page name cut with …');if(r.d.overflow||r.d.cut)notes.push('desktop cut');if(r.d.overlap)notes.push('touches the title');
+  if(k==='J')notes.push('trail sits under the intro');
+  el.textContent=`Takes ${r.d.space} px desktop (saves ${n.d.space-r.d.space} px), ${r.p.space} px phone (saves ${n.p.space-r.p.space} px). ${notes.join(', ')}.`});window.__RES=RES}
+setTimeout(()=>document.querySelectorAll('iframe').forEach(i=>{try{i.contentWindow.dispatchEvent(new Event('resize'))}catch(e){}}),3500);setTimeout(run,5500);setTimeout(run,8000);
+</script>
+</body>
+</html>

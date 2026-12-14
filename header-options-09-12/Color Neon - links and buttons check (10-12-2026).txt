@@ -1,0 +1,41 @@
+Color Neon - links and buttons check (10-12-2026)
+Local wireframe, push copy, http://127.0.0.1:8772. Read only: no file changed.
+All 88 HTML pages read at 1536 px in Edge headless (links found inside shadow roots too). Click tests on the header, the mega panels and sample buttons on a product page (logo-neon-personnalise), an enseigne page (enseigne-drapeau), the FAQ page and a collection page (collection-couleur-rose).
+
+(a) Broken local links: 1
+- pages-neons-personnalises.html (index page of local pages): "Néon à poser / sur pied" -> neon-sur-pied.html. The file does not exist.
+
+(b) Empty or "#" links: 0.
+Links whose #target does not exist on the page: 14 kinds, the same on about 83 pages (they are in the shared header, mega panels and footer):
+- They open something (OK):
+  - header menu "Néons personnalisés", "Enseignes lumineuses", "Nos collections", "En savoir plus": open their drop-down panel.
+  - logo "Color Neon — accueil" (#accueil): opens the home page (planning wireframe).
+  - "Lettres en relief lumineuses" card: opens its page.
+- Clicking does nothing (no page, no panel, no scroll):
+  - header "Devis gratuit" (#devis), on every page
+  - "Devis gratuit" (#devis-enseigne), in the Enseignes lumineuses panel
+  - "Maquette offerte" (#maquette-enseigne), same panel
+  - "Une question ? Contactez-nous" (#contact), same panel
+  - "Enseigne drapeau et caisson" card (#enseigne-drapeau-caisson), same panel. A local page enseigne-drapeau.html exists.
+  - footer "Enseignes lumineuses" (#enseignes-sur-mesure). A local page enseignes-lumineuses.html exists.
+  - home page "Configurez votre enseigne" (#configurateur-enseigne)
+
+(c) Buttons with no action (checked by clicking):
+- Header "Mon compte" and "Panier" (cart): nothing opens, on every page. No account page or cart panel exists in the wireframe.
+- Working: "Rechercher" opens the search panel, the language choices (FR/EN/NL/DE) switch, the menu chevrons open their panels, and the "Voir l’exemple" options show their example. The configurator, FAQ and carousel buttons react on click.
+- Note: an automatic scan flagged 150 kinds of buttons as "no click handler found", but the click tests show most of them work through shared scripts. The scan is not reliable for buttons, so I only list what I confirmed by clicking.
+
+(d) External links to a wrong or placeholder address: none ("example.com", "#", "lien" not found).
+To decide:
+- All review links ("Lire nos avis clients", "4,4/5 sur Trustpilot", "TOUS LES AVIS", 318 links on 84 pages) go to the live site https://colorneon.com/pages/avis-client, not to the local page avis-clients.html. I did not open the live address.
+- Other external addresses: colorneon.com (3115 links, live site pages), Instagram, wa.me (WhatsApp), Trustpilot, Calendly, social networks, Google, cm2c.net, Shopify privacy, edpb.europa.eu. I did not open external sites, so I could not confirm they load.
+
+5) Main navigation click-through
+- Home > Néons personnalisés: the menu opens its panel. Its page links point to existing local files.
+- Home > Nos collections: the panel opens. Its links point to existing local files.
+- Header "Devis gratuit": does nothing.
+- Cart icon: does nothing.
+- Search icon: opens the search panel.
+- Logo: opens the home page.
+
+Not checked: external sites (not opened), the phone menu drawer, form submissions.

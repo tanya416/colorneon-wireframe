@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Color Neon - hero options "Basé en France" (review only, 10 Dec 2026)</title>
+<link rel="stylesheet" href="design-system/tokens.css">
+<style>
+  /* Review page only. The home page (index.html) is not changed: each frame loads it and adds one option inside the frame. */
+  body {margin:0;background:#EDEBE6;font-family:var(--cn-font);color:var(--cn-black)}
+  .review {padding:24px 32px 40px}
+  .review h1 {font:600 20px/28px var(--cn-font);margin:0 0 4px}
+  .review > p {font:400 14px/20px var(--cn-font);color:var(--cn-grey);margin:0 0 24px}
+  .option {margin:0 0 40px}
+  .option h2 {font:600 16px/24px var(--cn-font);margin:0 0 4px}
+  .option h2 em {font-style:normal;background:var(--cn-lime);padding:2px 8px;border-radius:999px;font-size:12px;margin-left:8px}
+  .option p {font:400 13px/20px var(--cn-font);color:var(--cn-grey);margin:0 0 12px;max-width:900px}
+  .frames {display:flex;gap:32px;align-items:flex-start}
+  .box {overflow:hidden;border-radius:12px;box-shadow:0 2px 12px rgba(10,10,10,.12);background:#000;flex:none}
+  .box iframe {border:0;display:block;transform-origin:0 0}
+  .box small {display:block}
+  .label {font:500 12px/16px var(--cn-font);color:var(--cn-grey);margin:0 0 6px}
+</style>
+</head>
+<body>
+<div class="review">
+  <h1>"Basé en France" in the home hero: three options</h1>
+  <p>Review page only, nothing is live. Each frame is the real home page with one option added. Desktop 1536 px and phone 390 px.</p>
+  <div id="options"></div>
+</div>
+<script>
+(() => {
+  const FLAG = '<svg class="fr-flag" viewBox="0 0 3 2" aria-hidden="true" focusable="false"><path fill="#002395" d="M0 0h1v2H0z"/><path fill="#FFFFFF" d="M1 0h1v2H1z"/><path fill="#ED2939" d="M2 0h1v2H2z"/></svg>';
+  const OPTIONS = {
+    A: {
+      title: 'Option A: dark pill above the rating',
+      note: 'A small dark pill with the flag, above the Trustpilot line. Calm and clear, close to the "Livraison garantie" pill in your example.',
+      css: `.fr-a{display:flex;margin:0 0 16px}.fr-a span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--cn-dark-card,#1D1D1F);color:#FFFFFF;font:500 14px/18px var(--cn-font)}
+            .fr-flag{width:15px;height:10px;flex:none;border-radius:1.5px;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+            @media(max-width:767px){.fr-a{margin-bottom:12px}.fr-a span{font-size:13px;padding:7px 12px}}`,
+      add(doc) { const r = doc.querySelector('.cn-hero a.cn-rating'); const d = doc.createElement('div'); d.className = 'fr-a'; d.innerHTML = '<span>' + FLAG + 'Basé en France</span>'; r.before(d); }
+    },
+    B: {
+      title: 'Option B: a line under the paragraph',
+      note: 'A quiet line with the flag between the paragraph and the buttons, where "Livraison gratuite en 3 jours" sits in your example. "en France" in lime semi-bold.',
+      css: `.fr-b{display:flex;align-items:center;gap:8px;margin:-8px 0 24px;color:rgba(250,249,246,.72);font:400 16px/22px var(--cn-font)}
+            .fr-b b{color:var(--cn-lime);font-weight:600}
+            .fr-flag{width:16px;height:11px;flex:none;border-radius:1.5px;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+            @media(max-width:767px){.fr-b{font-size:14px;margin:-6px 0 20px}}`,
+      add(doc) { const a = doc.querySelector('.cn-hero .cn-hero-actions'); const d = doc.createElement('p'); d.className = 'fr-b'; d.innerHTML = FLAG + '<span>Basé <b>en France</b></span>'; a.before(d); }
+    },
+    C: {
+      title: 'Option C: tilted lime sticker next to the rating',
+      note: 'The most creative option: a small sticker, tilted like the yellow tag in your example, in the brand lime with black text, next to the Trustpilot line.',
+      badge: 'most creative',
+      css: `.fr-c-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin:0 0 0}
+            .fr-c{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:8px;background:var(--cn-lime);color:var(--cn-black);font:600 14px/18px var(--cn-font);transform:rotate(-3deg);box-shadow:0 2px 8px rgba(10,10,10,.25)}
+            .fr-flag{width:15px;height:10px;flex:none;border-radius:1.5px;box-shadow:0 0 0 1px rgba(10,10,10,.2)}
+            @media(max-width:767px){.fr-c{font-size:13px;padding:5px 10px}}`,
+      add(doc) { const r = doc.querySelector('.cn-hero a.cn-rating'); const row = doc.createElement('div'); row.className = 'fr-c-row'; r.before(row); row.append(r); const t = doc.createElement('span'); t.className = 'fr-c'; t.innerHTML = FLAG + 'Basé en France'; row.append(t); const cs = doc.defaultView.getComputedStyle(r); row.style.marginBottom = cs.marginBottom; r.style.marginBottom = '0'; }
+    }
+  };
+
+  const params = new URLSearchParams(location.search);
+  const only = params.get('opt');
+  const scale = parseFloat(params.get('scale') || (only ? '0.7' : '0.6'));
+  const host = document.getElementById('options');
+
+  const frame = (key, w, h) => {
+    const box = document.createElement('div'); box.className = 'box';
+    box.style.width = Math.round(w * scale) + 'px'; box.style.height = Math.round(h * scale) + 'px';
+    const f = document.createElement('iframe'); f.src = 'index.html'; f.width = w; f.height = h; f.title = 'Option ' + key + ', ' + w + ' px';
+    f.style.transform = 'scale(' + scale + ')';
+    f.addEventListener('load', () => {
+      const doc = f.contentDocument; const o = OPTIONS[key];
+      const st = doc.createElement('style'); st.textContent = o.css; doc.head.append(st);
+      o.add(doc);
+      const v = doc.querySelector('#cn-live-hero-video'); if (v) { v.pause(); }
+      const wa = doc.querySelector('.cn-whatsapp-float'); if (wa) wa.remove();
+    });
+    box.append(f); return box;
+  };
+
+  for (const key of Object.keys(OPTIONS)) {
+    if (only && only !== key) continue;
+    const o = OPTIONS[key];
+    const sec = document.createElement('section'); sec.className = 'option';
+    sec.innerHTML = '<h2>' + o.title + (o.badge ? '<em>' + o.badge + '</em>' : '') + '</h2><p>' + o.note + '</p>';
+    const row = document.createElement('div'); row.className = 'frames';
+    const d = document.createElement('div'); d.innerHTML = '<div class="label">Desktop, 1536 px</div>'; d.append(frame(key, 1536, 864));
+    const m = document.createElement('div'); m.innerHTML = '<div class="label">Phone, 390 px</div>'; m.append(frame(key, 390, 844));
+    row.append(d, m); sec.append(row); host.append(sec);
+  }
+})();
+</script>
+</body>
+</html>

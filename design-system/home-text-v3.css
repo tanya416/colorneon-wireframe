@@ -1,0 +1,41 @@
+/* v3 typography scoped to the homepage. */
+#cn-redesign {
+  --cn-h1: 700 52px/56px var(--cn-font);
+  --cn-h2: 700 30px/36px var(--cn-font); /* section titles 4 px smaller (10 Dec 2026), was 34px/40px */
+  --cn-h3: 700 24px/30px var(--cn-font);
+  --cn-card-title: 600 18px/24px var(--cn-font);
+  --cn-card-title-small: 600 14px/18px var(--cn-font);
+  --cn-lead: 400 16px/24px var(--cn-font);
+  --cn-body: 400 14px/22px var(--cn-font);
+  --cn-small: 400 12px/16px var(--cn-font);
+  --cn-caps: 600 12px/16px var(--cn-font);
+  --cn-tag: 600 12px/16px var(--cn-font);
+  --cn-button: 600 15px/20px var(--cn-font);
+  --cn-button-small: 600 14px/18px var(--cn-font);
+  --cn-label: 500 13px/18px var(--cn-font);
+  --cn-link: 600 15px/22px var(--cn-font);
+  --cn-price: 600 16px/22px var(--cn-font);
+  --cn-quote: 400 18px/28px var(--cn-font);
+  --cn-field-text: 400 16px/24px var(--cn-font);
+}
+@media (max-width: 767px) {
+  #cn-redesign {
+    --cn-h1: 700 32px/36px var(--cn-font);
+    --cn-h2: 700 23px/28px var(--cn-font); /* was 26px/32px (10 Dec 2026) */
+    --cn-h3: 700 20px/26px var(--cn-font);
+    --cn-card-title: 600 17px/22px var(--cn-font);
+    --cn-card-title-small: 600 13px/18px var(--cn-font);
+    --cn-lead: 400 15px/22px var(--cn-font);
+    --cn-body: 400 15px/24px var(--cn-font);
+    --cn-price: 600 15px/22px var(--cn-font);
+    --cn-quote: 400 17px/26px var(--cn-font);
+  }
+}
+/* The existing header and footer typography stays at its earlier sizes. */
+#cn-redesign .cn-mast, #cn-redesign .cn-footer {
+  --cn-body: 400 15px/24px var(--cn-font);
+  --cn-button: 600 16px/20px var(--cn-font);
+}
+@media (max-width: 767px) {
+  #cn-redesign .cn-mast, #cn-redesign .cn-footer {--cn-body:400 16px/26px var(--cn-font)}
+}

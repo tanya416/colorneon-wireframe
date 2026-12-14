@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lilas sur papier chaud, options</title>
+<style>
+body{margin:0;background:#FAF9F6;font-family:Inter,system-ui,sans-serif;color:#1d1d1f;padding:32px}
+h1{font-size:22px;margin:0 0 6px}p.note{color:#6e6e73;font-size:13px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.opt h2{font-size:15px;margin:0 0 4px}.opt code{font-size:11px;color:#6e6e73;display:block;margin-bottom:14px;line-height:1.5}
+.card{border-radius:20px;padding:22px;border:1px solid var(--bd);background:var(--bg)}
+label{display:block;font-size:13px;margin:0 0 12px}
+input{display:block;width:100%;box-sizing:border-box;margin-top:6px;height:40px;border-radius:12px;border:1px solid var(--field);background:#fff;padding:0 12px;font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.btn{height:38px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:600;border:0;display:inline-flex;align-items:center}
+.p{background:#8105DC;color:#fff}.s{background:var(--btn);color:#5B1A9A;border:1px solid var(--bd)}.s:hover{background:var(--hover)}
+.faq{display:grid;gap:8px}
+.q{background:var(--bg);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;font-size:14px;font-weight:600;display:flex;justify-content:space-between}
+.q.open{background:var(--hover)}.q span{color:#8105DC}
+.a{font-weight:400;color:#515154;font-size:13px;padding:2px 16px 6px}
+</style></head><body>
+<h1>Lilas sur papier chaud (#FAF9F6)</h1>
+<p class="note">Trois options pour les formulaires, les boutons secondaires et la FAQ. Le bouton violet principal ne change pas.</p>
+<div class="grid">
+<div class="opt" style="--bg:#F6F1FC;--bd:#ECE3F7;--field:#E4D9F2;--btn:#F1E9FA;--hover:#EFE6F8">
+<h2>A. Doux</h2><code>fond #F6F1FC · bordure #ECE3F7<br>bouton #F1E9FA · ouvert/survol #EFE6F8</code>
+<div class="card"><label>Votre nom *<input placeholder="Prénom et nom"></label><label>Votre e-mail *<input placeholder="nom@exemple.fr"></label><div class="row" style="margin:6px 0 0"><button class="btn p">Recevoir mon devis gratuit</button></div></div>
+<div class="row"><button class="btn p">Bouton principal</button><button class="btn s">Bouton secondaire</button></div>
+<div class="faq"><div class="q open">Quel délai de livraison ? <span>−</span></div><div class="a">Environ 5 à 7 jours ouvrés après validation.</div><div class="q">Puis-je voir une maquette ? <span>+</span></div><div class="q">La garantie couvre quoi ? <span>+</span></div></div>
+</div>
+<div class="opt" style="--bg:#F3ECFA;--bd:#E6DAF4;--field:#DDCFEF;--btn:#EDE3F8;--hover:#EAE0F6">
+<h2>B. Équilibré (recommandé)</h2><code>fond #F3ECFA · bordure #E6DAF4<br>bouton #EDE3F8 · ouvert/survol #EAE0F6</code>
+<div class="card"><label>Votre nom *<input placeholder="Prénom et nom"></label><label>Votre e-mail *<input placeholder="nom@exemple.fr"></label><div class="row" style="margin:6px 0 0"><button class="btn p">Recevoir mon devis gratuit</button></div></div>
+<div class="row"><button class="btn p">Bouton principal</button><button class="btn s">Bouton secondaire</button></div>
+<div class="faq"><div class="q open">Quel délai de livraison ? <span>−</span></div><div class="a">Environ 5 à 7 jours ouvrés après validation.</div><div class="q">Puis-je voir une maquette ? <span>+</span></div><div class="q">La garantie couvre quoi ? <span>+</span></div></div>
+</div>
+<div class="opt" style="--bg:#F0E5FA;--bd:#E2D3F3;--field:#D8C6EE;--btn:#EADDF8;--hover:#E6D8F5">
+<h2>C. Plus marqué</h2><code>fond #F0E5FA · bordure #E2D3F3<br>bouton #EADDF8 · ouvert/survol #E6D8F5</code>
+<div class="card"><label>Votre nom *<input placeholder="Prénom et nom"></label><label>Votre e-mail *<input placeholder="nom@exemple.fr"></label><div class="row" style="margin:6px 0 0"><button class="btn p">Recevoir mon devis gratuit</button></div></div>
+<div class="row"><button class="btn p">Bouton principal</button><button class="btn s">Bouton secondaire</button></div>
+<div class="faq"><div class="q open">Quel délai de livraison ? <span>−</span></div><div class="a">Environ 5 à 7 jours ouvrés après validation.</div><div class="q">Puis-je voir une maquette ? <span>+</span></div><div class="q">La garantie couvre quoi ? <span>+</span></div></div>
+</div>
+</div></body></html>

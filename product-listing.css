@@ -1,24 +1,24 @@
 #product-collage,#product-collage-bottom{background:transparent;border-radius:0;padding:0!important;margin:1.5rem 1.7rem 2rem!important}
 #product-collage .product-collage-track,#product-collage-bottom .product-collage-track{display:flex!important;gap:1rem;height:auto!important;padding:.5rem .2rem .875rem!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
 .product-collage-track::-webkit-scrollbar{display:none}
-.collage-small-heading{color:#26222c;justify-content:flex-start;padding:.5rem .2rem 1rem}
+.collage-small-heading{color:var(--cn-black);justify-content:flex-start;padding:.5rem .2rem 1rem}
 .collage-small-heading>span{font-size:1.25rem;font-weight:400;letter-spacing:-.035rem;text-align:left}
 @font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url('https://fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zATiw.ttf') format('truetype')}
-.collage-small-heading em{position:relative;display:inline-block;font-family:'Instrument Serif',serif;font-style:italic;font-size:1.2em;line-height:1.1;font-weight:400;letter-spacing:-.015rem;white-space:nowrap}
+.collage-small-heading em{position:relative;display:inline-block;font-family:var(--cn-font);font-style:italic;font-size:1.2em;line-height:1.1;font-weight:400;letter-spacing:-.015rem;white-space:nowrap}
 .collage-small-heading em:after{content:"";position:absolute;left:-.1rem;right:-.2rem;bottom:-.8rem;height:.8rem;filter:drop-shadow(0 0 .15rem #8105dc99) drop-shadow(0 0 .3rem #8105dc44);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 18' preserveAspectRatio='none'%3E%3Cpath d='M2 12 C45 2 91 22 149 11 S239 2 298 12' fill='none' stroke='%238105dc' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .shop-preview-card{position:relative;flex:0 0 calc((100% - 4rem)/5);height:21rem;min-width:0;scroll-snap-align:start;filter:drop-shadow(0 .35rem .5rem #4d245b26)}
 .shop-preview-photo{display:block;position:absolute;inset:0;overflow:hidden;color:white;background:#352238;clip-path:none;mask-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27 preserveAspectRatio=%27none%27%3E%3Cpath fill=%27white%27 d=%27M6 0H94Q100 0 100 4.5V76Q100 80 95 80H84Q78 80 78 85V95.5Q78 100 72 100H6Q0 100 0 95.5V4.5Q0 0 6 0Z%27/%3E%3C/svg%3E");mask-size:100% 100%;mask-repeat:no-repeat}
 .shop-preview-border{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:2;filter:drop-shadow(0 0 .2rem #ffffff80)}
 .shop-preview-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
 .shop-preview-photo:hover img{transform:scale(1.04)}
-.shop-preview-caption{position:absolute;inset:auto 0 0;padding:3.5rem 3.5rem .875rem .875rem;background:linear-gradient(transparent,#452447bb 60%,#442149d9);backdrop-filter:blur(.15rem);mask-image:linear-gradient(transparent,#000 35%);color:#fff}
+.shop-preview-caption{position:absolute;inset:auto 0 0;padding:3.5rem 3.5rem .875rem .875rem;background:linear-gradient(transparent,#452447bb 60%,#442149d9);backdrop-filter:none;mask-image:linear-gradient(transparent,#000 35%);color:#fff}
 .shop-preview-caption h3{font-size:.9375rem!important;line-height:1.2;margin:0 0 .3rem!important;font-weight:650}
 .shop-preview-caption p{font-size:.625rem;line-height:1.4;margin:0 0 .5rem;color:#ffffffdb;max-width:12rem}
 .shop-preview-caption strong{font-size:.8125rem}
-.shop-preview-heart{position:absolute;top:.625rem;right:.625rem;display:grid;place-items:center;width:1.75rem;height:1.75rem;padding:.375rem;border:0;border-radius:50%;color:#fff;background:#ffffff36;backdrop-filter:blur(.5rem);cursor:pointer}
+.shop-preview-heart{position:absolute;top:.625rem;right:.625rem;display:grid;place-items:center;width:1.75rem;height:1.75rem;padding:.375rem;border:0;border-radius:50%;color:#fff;background:#ffffff36;backdrop-filter:none;cursor:pointer}
 .shop-preview-heart svg,.shop-preview-cart svg{width:100%;height:100%}
 .shop-preview-heart[aria-pressed=true] svg{fill:#fff}
-.shop-preview-cart{position:absolute;bottom:.375rem;right:0;width:3.25rem;height:3.25rem;border-radius:1rem;background:white;color:#54495a;display:grid;place-items:center;padding:1.05rem;box-shadow:0 .15rem .5rem #4c285321;transition:transform .2s}
+.shop-preview-cart{position:absolute;bottom:.375rem;right:0;width:3.25rem;height:3.25rem;border-radius:1rem;background:white;color:#54495a;display:grid;place-items:center;padding:1.05rem;box-shadow:none;transition:transform .2s}
 .shop-preview-cart:hover{transform:translateY(-.15rem)}
 .canvas.mobile .shop-preview-card{flex-basis:72%;height:19rem}
 .canvas.tablet .shop-preview-card{flex-basis:calc((100% - 1rem)/2)}
@@ -53,6 +53,6 @@
 .canvas.mobile #product-collage-bottom .product-collage-track{grid-template-rows:auto!important;grid-auto-columns:48%}
 .shop-preview-caption h3{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;margin-bottom:.375rem!important}
 .shop-price-row{display:flex;align-items:baseline;gap:.5rem;white-space:nowrap}.shop-old-price{font-size:.6875rem;color:#ffffffa6;font-weight:400}.shop-current-price{font-size:.8125rem;color:#fff}
-.shop-product-badge{position:absolute;top:.625rem;left:.625rem;max-width:70%;padding:.3125rem .625rem;background:#fffdf4e8;color:#423349;border:.0625rem solid #ffffffaa;border-radius:2rem;font-size:.5625rem;font-weight:650;line-height:1.2;backdrop-filter:blur(.5rem);z-index:3;white-space:nowrap}
+.shop-product-badge{position:absolute;top:.625rem;left:.625rem;max-width:70%;padding:.3125rem .625rem;background:#fffdf4e8;color:#423349;border:.0625rem solid #ffffffaa;border-radius:var(--cn-radius-6);font-size:.5625rem;font-weight:650;line-height:1.2;backdrop-filter:none;z-index:3;white-space:nowrap}
 @media(max-width:45rem){.shop-product-badge{left:.4375rem;top:.4375rem;font-size:.5rem;padding:.25rem .4375rem}.shop-price-row{gap:.3125rem}.shop-old-price{font-size:.5625rem}.shop-current-price{font-size:.6875rem}}
 .canvas.mobile .shop-product-badge{left:.4375rem;top:.4375rem;font-size:.5rem;padding:.25rem .4375rem}.canvas.mobile .shop-price-row{gap:.3125rem}.canvas.mobile .shop-old-price{font-size:.5625rem}.canvas.mobile .shop-current-price{font-size:.6875rem}

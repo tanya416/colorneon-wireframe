@@ -1,0 +1,85 @@
+Color Neon - home page check (10-12-2026)
+Page: http://127.0.0.1:8772/ (local wireframe, push copy). Review only: no file changed for this check.
+Widths: 1536 px, 1000 px, 390 px (phone emulation). Measured in Edge headless plus the in-app browser.
+Severity: BREAKING / WRONG VS STANDARD / SMALL
+
+1) BREAKING
+- Nothing breaks the page:
+  - no console errors and no failed requests (images, fonts, scripts)
+  - no horizontal scroll at any width
+  - no broken images
+  - hero: nothing overlaps. The bar and header are clear of the title, and the sticker and Trustpilot line are clear of the title. The title, paragraph and buttons don't overlap.
+- BREAKING (phone) - WhatsApp button covers footer content when scrolled to the bottom.
+  - At 390 px it sits over these footer links: Nos collections, Espace pro, Livraison et garantie, Questions fréquentes, Mentions légales, Conditions générales de vente.
+  - At 1000 px it covers "Politique d'expédition". At 1536 px nothing is covered.
+  - Fix options: extra bottom padding on the footer, or hide/shrink the button near the footer.
+- SMALL - Footer collage images stick out on the right (to 438 px at 390, 1623 px at 1536) and the "cylinder" carousel stage goes to 1597 px. They are clipped, so there's no scroll bar, but please confirm the crop is intended.
+
+2) TYPE
+- OK: Instrument Sans is loaded and used everywhere (no fallback font). There's no text under 12 px.
+- OK: section titles are 30 px desktop and 1000 px, 23 px phone. The two collage headings are 26 / 19 px (checked earlier today).
+- WRONG VS STANDARD - Font weight 650 is used on 5 elements (8 on phone). Only 400/500/600/700 are allowed.
+- WRONG VS STANDARD - "Les avis de nos clients." is styled as a section title (30 / 23 px) but it's an H3 tag, not H2. It's also the only section title ending with a full stop.
+- SMALL - Capitals:
+  - "TOUS LES AVIS" (reviews button) uses uppercase. That fits a small label, but please confirm.
+  - The footer has "© COLOR NEON 2026" and "SIREN" typed in capitals. SIREN is fine. "© Color Neon 2026" would match the system.
+  - The bar is in capitals on desktop, by your choice today, and in sentence case on phone.
+  - The hero lime words are in sentence case, as you chose.
+- SMALL - Card titles are 14 px desktop and 13 px phone, the benefit H3s 18 px desktop and 13 px phone. 13 px for the benefit titles on phone is small next to their 18 px desktop size.
+
+3) COLOUR AND CONTRAST
+- OK: black on warm white, white on the black bar, black on lime (Basé en France sticker), purple buttons with white text.
+- OK: footer social icons grey #6E6E73 on white, about 5.1:1.
+- OK: the hero text over the video reads well. The tool couldn't measure it automatically because of the video.
+- WRONG VS STANDARD - Leftover purple-tinted greys are still used, outside the design system tokens. Examples:
+  - text greys: #706A77 (most used, 156 elements), #4C4652, #877C92, #817988, #82778E, #83798D, #84798F, #766780, #7D7687, #736B7C, #51475B, #352238
+  - tints: #EEE7F4, #EEE4F8, #EEE2FB, #DFD9E7, #D8BBEF, #EED5FF
+  - purples: #A35BD0, #400C5B
+- WRONG VS STANDARD - Text under 4.5:1 (all on light backgrounds, all from those leftover greys):
+  - "Ce qui accompagne chaque création" (#82778E on #F6F0FC): 3.77:1
+  - benefit texts "Chaque néon est dessiné...", "Un éclairage LED...", "LED intégrée...", "Fixation murale..." (#84798F on white): 4.11:1
+  - "Comment ça marche" step texts "Personnalisez votre texte...", "Consultez le prix...", "Validez les détails...", "Votre création est contrôlée..." (#82778E on white): 4.22:1
+  - collection tabs "Par occasion", "Pour votre commerce" (#7D7687 on white): 4.36:1
+  - Fix: use --cn-grey #6E6E73 (5.1:1) for all of them.
+- SMALL - Instagram block: "Suivre" white on Instagram blue is 3.17:1, and a play icon is white on a light grey. These come from the Instagram embed, so they're Instagram's styling, not ours.
+- OK: the header and footer colours match the system (warm white header, black bar, white footer, purple logo, black links with a purple hover).
+
+4) COMPONENTS
+- OK: the language control shows FR and has no flags. The cart badge is purple with a white number. Icons come from one line set (Lucide, 1.5 stroke).
+- WRONG VS STANDARD - Tap areas under 44 px:
+  - bar × is 24 x 40 on desktop (44 x 36 on phone)
+  - header submenu chevrons 18 x 18
+  - language button 28 wide
+  - product "Voir ..." dots 28 x 28 (26 on phone)
+  - "Allumer toutes les couleurs" 32 x 32
+  - carousel arrows 40 x 40
+  - "TOUS LES AVIS" 32 high
+  - Trustpilot links 28-34 high
+  - colour swatches in the colour strip ("Blanc chaud", "Blanc", "Bleu glacé", "Rose vif", "Rouge") are only 4 x 4 px as tap areas: the smallest item on the page.
+- Not tested in this run: keyboard focus rings and hover states, section by section. The footer e-mail field has a purple focus ring (set earlier today).
+
+5) CONTENT AND CLAIMS
+- OK: Trustpilot shows 4,4/5 everywhere on the page. I found no other score.
+- OK: the "Basé en France" sticker is present (lime, flag, tilted) at all three widths.
+- OK: the WhatsApp number is the same in the button and the footer (+33 7 44 42 55 10).
+- SMALL - The two links are written differently: the footer has wa.me/+33744425510 (with "+"), the button wa.me/33744425510. WhatsApp's documented format is without "+". Make both the same.
+- OK: footer SIREN 990356719 matches the number in your notes. It isn't written in the company pack files 01-08, so I could only compare it with the notes. The footer address "8 rue Henri Coudert, 95600 Eaubonne, France" matches the pack (based in Eaubonne).
+- OK: no placeholder text (lorem, TODO) and no empty "#" links.
+- SMALL - The logo link goes to "#accueil" rather than the home page URL. That's fine in the wireframe but needs the real URL in the theme.
+
+6) ACCESSIBILITY BASICS
+- OK:
+  - one H1
+  - page language fr
+  - every image has alt text
+  - every button and link has a name
+  - the × has aria-label "Fermer l'annonce", the WhatsApp button "WhatsApp", the cart "Panier, 2 articles de démonstration"
+- WRONG VS STANDARD - Heading order: "Les avis de nos clients." is an H3 between H2 sections (see 2). The product card H3s appear twice in the page, because the carousel is duplicated for looping, so screen readers hear every product twice. The copy should be aria-hidden.
+
+Top items to fix first:
+1. WhatsApp button over the footer links on phone and at 1000 px (breaking).
+2. Leftover purple-tinted greys; 4 groups of text below 4.5:1 (switch to #6E6E73).
+3. Tap areas: colour swatches 4 px, bar × 24 px wide, header chevrons 18 px.
+4. Weight 650 on 5-8 elements.
+5. "Les avis de nos clients." H3 -> H2 and remove the full stop; duplicate carousel headings aria-hidden.
+6. WhatsApp link format, "© COLOR NEON" capitals, phone benefit titles 13 px.

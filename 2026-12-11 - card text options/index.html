@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Color Neon - card text options (11-12-2026)</title>
+<style>
+@font-face{font-family:'Instrument Sans';src:url(../design-system/instrument-normal.woff2) format('woff2');font-weight:400 700}
+body{margin:0;padding:28px;background:#EEEBF2;font-family:'Instrument Sans',system-ui,sans-serif;color:#1A1A1A}
+h1{font-size:24px;margin:0 0 6px}.intro{font-size:14px;max-width:1100px;line-height:1.5;margin:0 0 22px}
+.opt{background:#fff;border-radius:16px;padding:20px 22px 24px;margin:0 0 22px}
+.opt h2{font-size:22px;margin:0 0 4px;display:flex;gap:14px;align-items:baseline}.opt h2 b{color:#8105DC;font-size:30px}
+.opt .why{font-size:14px;margin:0 0 14px;color:#444;max-width:1200px}
+.row{display:flex;gap:20px;align-items:flex-start}.lab{font-size:12px;color:#666;margin:0 0 6px}
+.desk{display:grid;grid-template-columns:repeat(4,250px);gap:14px}
+.phone{width:358px;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px;background:#FAF9F6;border-radius:18px;outline:1px solid #ddd}
+.card{position:relative;aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:#352238;color:#fff}
+.phone .card{border-radius:14px}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:48px 16px 16px;background:linear-gradient(to top,rgba(20,16,24,.82) 0%,rgba(20,16,24,.6) 45%,rgba(20,16,24,0) 100%);display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:end}
+.phone .cap{padding:36px 10px 10px}
+.t{margin:0;grid-column:1}.s{margin:0;grid-column:1;color:rgba(255,255,255,.92)}.k{grid-column:1;margin:0}
+.arr{grid-column:2;grid-row:1/4;align-self:end;width:36px;height:36px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center}
+.phone .arr{width:28px;height:28px}.arr svg{width:18px;height:18px}.phone .arr svg{width:15px;height:15px}
+/* NOW (as on your picture) */
+.NOW .t{font:600 21px/1.2 'Instrument Sans',sans-serif}.NOW .s{font:400 15px/1.35 'Instrument Sans',sans-serif;margin-top:4px}
+.phone .NOW .t,.phone.NOW .t{font-size:14px}.phone.NOW .s{font-size:12px}
+/* A one-line subtext */
+.A .t{font:600 21px/1.2 'Instrument Sans',sans-serif}.A .s{font:500 15px/1.3 'Instrument Sans',sans-serif;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phone.A .t{font-size:14px}.phone.A .s{font-size:12px}
+/* B bolder title */
+.B .t{font:700 24px/1.1 'Instrument Sans',sans-serif;letter-spacing:-.01em}.B .s{font:400 15px/1.3 'Instrument Sans',sans-serif;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phone.B .t{font-size:15px}.phone.B .s{font-size:12px}
+/* C capitals */
+.C .t{font:600 15px/1.25 'Instrument Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase}.C .s{font:400 14px/1.3 'Instrument Sans',sans-serif;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phone.C .t{font-size:12px;letter-spacing:.04em}.phone.C .s{font-size:12px}
+/* D label + big line */
+.D .k{font:600 12px/1 'Instrument Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:6px}.D .t{font:600 22px/1.15 'Instrument Sans',sans-serif}.D .s{display:none}
+.phone.D .k{font-size:12px;letter-spacing:.04em}.phone.D .t{font-size:14px}
+/* E title only */
+.E .t{font:700 22px/1.15 'Instrument Sans',sans-serif}.E .s{font:400 14px/1.3 'Instrument Sans',sans-serif;max-height:0;opacity:0;overflow:hidden;transition:.2s}.E .card.hov .s{max-height:60px;opacity:1;margin-top:4px}
+.phone.E .t{font-size:14px;white-space:normal}
+.G .t{font:700 18px/1.2 'Instrument Sans',sans-serif;white-space:nowrap}.G .s{font:400 13px/1.3 'Instrument Sans',sans-serif;color:rgba(255,255,255,.85);margin-top:5px;white-space:nowrap}.G .lk{grid-column:1;font:600 14px/1 'Instrument Sans',sans-serif;text-decoration:underline;text-underline-offset:4px;margin-top:10px;color:#fff}.G .arr{display:none}.desk.G{grid-template-columns:repeat(4,280px)}.phone.G{grid-template-columns:1fr}.phone.G .card{aspect-ratio:16/10}.phone.G .t{font-size:18px}.phone.G .s{font-size:14px}.phone.G .lk{font-size:14px}.F .k{font:600 12px/1 'Instrument Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:6px}.F .t{font:700 24px/1.1 'Instrument Sans',sans-serif}.F .s{font:400 15px/1.35 'Instrument Sans',sans-serif;color:rgba(255,255,255,.8);margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.F .lk{grid-column:1;font:600 15px/1 'Instrument Sans',sans-serif;text-decoration:underline;text-underline-offset:4px;margin-top:10px;color:#fff}.F .arr{display:none}.phone.F .t{font-size:15px}.phone.F .s{font-size:12px}.phone.F .lk{font-size:12px;margin-top:6px}.phone.G .t{font:700 18px/1.2 'Instrument Sans',sans-serif;white-space:nowrap}.G .s{font:400 13px/1.3 'Instrument Sans',sans-serif;color:rgba(255,255,255,.85);margin-top:5px;white-space:nowrap}.G .lk{grid-column:1;font:600 14px/1 'Instrument Sans',sans-serif;text-decoration:underline;text-underline-offset:4px;margin-top:10px;color:#fff}.G .arr{display:none}.desk.G{grid-template-columns:repeat(4,280px)}.phone.G{grid-template-columns:1fr}.phone.G .card{aspect-ratio:16/10}.phone.G .t{font-size:18px}.phone.G .s{font-size:14px}.phone.G .lk{font-size:14px}.F .k{letter-spacing:.03em}.note{font-size:13px;color:#333;margin:10px 0 0}
+</style></head><body>
+<h1>Card text options (home, "Découvrez nos catégories")</h1>
+<p class="intro">Same photos, card size, corners, bottom shade and solid white arrow in every option; only the text changes. Desktop row = 4 cards at 250 px (about the 1280 px page). Phone = 2 cards per row at 390 px. Instrument Sans, nothing under 12 px, white on the dark shade (worst card about 7:1 for white on the shade, above 4.5:1). Real texts, not rewritten. Nothing on the site was changed.</p>
+<div id="b"></div>
+<script>
+const C=[['color-neon-default-title-enseigne-neon-xoxo-36454286328041.webp?v=1780045423','Texte en néon personnalisé','Créez votre texte en néon, choisissez votre style.','Texte','Créez votre texte, choisissez votre style.'],
+['color-neon-default-title-enseigne-neon-thunderclap-36454286098665.webp?v=1780045418','Logo en néon personnalisé','Votre identité en lumière, avec votre logo sur mesure.','Logo','Votre identité, mise en lumière.'],
+['color-neon-default-title-enseigne-neon-amour-36454276563177.webp?v=1780045421','Enseigne avec votre logo','Importez votre logo et créez une enseigne unique.','Enseigne','Importez votre logo pour votre enseigne.'],
+['color-neon-default-title-enseigne-neon-savage-36454285869289.webp?v=1780045419','Configurez votre enseigne','Personnalisez votre enseigne en ligne, en quelques clics.','Configurateur','Personnalisez votre enseigne en ligne.']];
+const D={'Texte en néon personnalisé':['Néon personnalisé','Votre texte en néon'],'Logo en néon personnalisé':['Néon logo','Votre logo en néon'],'Enseigne avec votre logo':['Enseigne','Votre logo en enseigne'],'Configurez votre enseigne':['Configurateur','Créez votre enseigne en ligne']};
+const ARR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const O=[['NOW','Now (your picture)','Title 21 px 600, subtext 15 px on 2 lines. Text block about 70 px high on desktop; on phone the subtext takes 3 to 4 lines and fills half the card.'],
+['A','One-line subtext','Same title; the subtext stays on ONE line and ends with "…" at the arrow. Text block about 48 px (saves about 22 px). Clean, but the cut sentence is a half message.'],
+['B','Bolder title','Title 24 px weight 700, tight spacing; subtext one line, 15 px. Text block about 52 px. Stronger, more "poster" look, title reads from far.'],
+['C','Capital title','Title in CAPITALS 15 px 600 with wide spacing, subtext one line 14 px. Text block about 44 px. Elegant and calm, like a fashion label; less shouty than big type.'],
+['D','Small label and big line','A small capital label (the category) above a bigger 22 px line; no subtext. Text block about 46 px. Clear hierarchy: what it is, then the promise. Short texts written as a proposal only, to approve.'],
+['E','Title only, subtext on hover','Only the title, 22 px 700. Subtext appears on hover (second desktop row). Text block about 50 px (saves about 20 px). Most minimal, photo shows best; phone shows titles only.'],
+['F','Espace Pro style','Small grey capital kicker (12 px), bold title 24 px, grey subtext on 2 lines max, underlined link with an arrow instead of the round button. Text block about 120 px (NOW about 70). Rich and editorial, but heavy on a 250 px card and crowded on phone. Kickers come from the card words (Texte, Logo, Enseigne, Configurateur); the link text Découvrir is a proposal. Tags and the pink badge from the Espace Pro card are left out: they suit one feature card, not four.'],
+['G','F without the label, one line each','From F: no capital label; title and subtext each on ONE full line, never cut. To fit without cutting: title 18 px bold, subtext 13 px on desktop (18 / 14 px on phone), with the short subtexts now on the home page, desktop cards at their real 1280 px width (280 px). On phone the cards go one per row (wider), because two per row cannot hold one-line texts at 12 px or more.']];
+const card=(c,k,hov)=>{const d=D[c[1]];let t=c[1],kk='';if(k==='D'){kk=`<p class="k">${d[0]}</p>`;t=d[1]}if(k==='G'){return `<div class="card"><img src="https://cdn.shopify.com/s/files/1/0638/6008/0873/files/${c[0]}" alt=""><div class="cap"><h3 class="t">${c[1]}</h3><p class="s">${c[4]}</p><span class="lk">Découvrir →</span></div></div>`}if(k==='F'){kk=`<p class="k">${c[3]}</p>`}return `<div class="card${hov?' hov':''}"><img src="https://cdn.shopify.com/s/files/1/0638/6008/0873/files/${c[0]}" alt=""><div class="cap">${kk}<h3 class="t">${t}</h3><p class="s">${c[2]}</p>${k==='F'?'<span class="lk">Découvrir →</span>':''}<span class="arr">${ARR}</span></div></div>`};
+document.getElementById('b').innerHTML=O.map(([k,n,why])=>`<section class="opt"><h2><b>${k==='NOW'?'NOW':k}</b>${n}</h2><p class="why">${why}</p><div class="row"><div><p class="lab">desktop 1280</p><div class="desk ${k}">${C.map(c=>card(c,k)).join('')}</div>${k==='E'?`<p class="lab" style="margin-top:12px">desktop, hover</p><div class="desk ${k}">${C.map(c=>card(c,k,1)).join('')}</div>`:''}</div><div><p class="lab">phone 390</p><div class="phone ${k}">${C.map(c=>card(c,k)).join('')}</div></div></div></section>`).join('');
+</script></body></html>

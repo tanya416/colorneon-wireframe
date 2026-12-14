@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Color Neon - bar colours and hero capitals (review only, 10 Dec 2026)</title>
+<style>
+  /* Review page only. The home page is not changed: the frame loads index.html and adds one option inside the frame.
+     Use ?opt=A1 (A1-A4 bar colours, B1-B3 capitals). Without ?opt the first option shows. */
+  html,body{margin:0;background:#000}
+  iframe{border:0;display:block;width:1536px;height:864px}
+</style>
+</head>
+<body>
+<iframe id="f" src="index.html" title="Home page with one option"></iframe>
+<script>
+(() => {
+  const OPTIONS = {
+    A1: {bar: ['#0A0A0A', '#FFFFFF']},                 // black, current
+    A2: {bar: ['#1D1D1F', '#FFFFFF']},                 // dark grey
+    A3: {bar: ['#F6F1FC', '#0A0A0A']},                 // warm purple tint
+    A4: {bar: ['#FAF9F6', '#0A0A0A'], line: '#D2D2D7'}, // warm white with a thin line
+    B1: {css: '.cn-hero .fr-c{text-transform:uppercase!important;letter-spacing:.04em!important}'},
+    B2: {caps: 'para'},
+    B3: {css: '.cn-hero h1 em{text-transform:uppercase!important}'}
+  };
+  const key = new URLSearchParams(location.search).get('opt') || 'A1';
+  const o = OPTIONS[key];
+  const f = document.getElementById('f');
+  f.addEventListener('load', () => {
+    const doc = f.contentDocument;
+    const v = doc.querySelector('#cn-live-hero-video'); if (v) v.pause();
+    const wa = doc.querySelector('.cn-whatsapp-float'); if (wa) wa.remove();
+    if (o.bar) {
+      const b = doc.querySelector('.cn-sticky-dock > .cn-offer');
+      b.style.setProperty('background', o.bar[0], 'important');
+      [b, ...b.querySelectorAll('*')].forEach(e => e.style.setProperty('color', o.bar[1], 'important'));
+      if (o.line) b.style.setProperty('box-shadow', 'inset 0 -1px 0 ' + o.line, 'important');
+    }
+    if (o.css) { const st = doc.createElement('style'); st.textContent = o.css; doc.head.append(st); }
+    if (o.caps === 'para') {
+      doc.querySelectorAll('.cn-hero .cn-hero-copy > p span').forEach(s => s.style.setProperty('text-transform', 'uppercase', 'important'));
+    }
+  });
+})();
+</script>
+</body>
+</html>

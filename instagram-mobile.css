@@ -1,7 +1,7 @@
 .ig-mobile-profile{display:none}
 @media(max-width:45rem){#instagram .ig-profile{display:none!important}#instagram .ig-mobile-profile{display:block}}
 .canvas.mobile #instagram .ig-profile{display:none!important}.canvas.mobile #instagram .ig-mobile-profile{display:block}
-.ig-mobile-profile{padding:.25rem .625rem 1.125rem;color:#262626;font-family:'DM Sans',Arial,sans-serif}
+.ig-mobile-profile{padding:.25rem .625rem 1.125rem;color:#262626;font-family:var(--cn-font)}
 .ig-mobile-username{text-align:center;font-weight:700;font-size:1rem;margin-bottom:1.125rem}
 .ig-mobile-overview{display:grid;grid-template-columns:5rem 1fr 1fr;align-items:center;gap:.75rem}
 .ig-mobile-avatar{width:4.75rem;height:4.75rem;border-radius:50%;padding:.1875rem;background:linear-gradient(30deg,#ffb63d,#e82c85,#8629ce);display:block}

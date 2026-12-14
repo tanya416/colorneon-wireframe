@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Color Neon - breadcrumb options (11-12-2026)</title>
+<style>
+body{margin:0;padding:28px 32px 60px;background:#EDEBF0;font-family:"Instrument Sans",system-ui,sans-serif;color:#0A0A0A}
+h1{font-size:26px;margin:0 0 4px}
+.intro{font-size:14px;color:#55555A;margin:0 0 24px;max-width:1300px}
+.opt{background:#fff;border-radius:14px;padding:18px 20px 20px;margin:0 0 22px}
+.head{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.letter{font-size:40px;font-weight:700;color:#8105DC;line-height:1;min-width:44px}
+.name{font-size:20px;font-weight:600}
+.info{font-size:14px;color:#3A3A3F;margin-left:auto;text-align:right}
+.row{display:flex;gap:22px;align-items:flex-start}
+.frame{border:1px solid #DDD;border-radius:8px;overflow:hidden;position:relative;background:#FAF9F6}
+.frame .lbl{position:absolute;right:6px;bottom:6px;font-size:11px;background:#0A0A0Acc;color:#fff;padding:2px 6px;border-radius:4px;z-index:3}
+.desk{width:960px;height:262px}
+.desk iframe{width:1280px;height:350px;transform:scale(.75);transform-origin:0 0;border:0}
+.phone{width:390px;height:330px}
+.phone iframe{width:390px;height:330px;border:0}
+</style>
+</head>
+<body>
+<p class="intro"><a href="centred.html">Centred pages (options F to J): open centred.html</a></p><h1>Breadcrumb options</h1>
+<p class="intro">Real page "Mariages et anniversaires" (collection, 4 levels), real header and title. Desktop shown at 1280 px (scaled to 75 %), phone at 390 px (real size). Space = from the bottom of the header to the top of the page title, measured in each frame. Nothing on the site was changed: the options are drawn on top of the page in this board only.</p>
+<div id="opts"></div>
+<script>
+const OPTS=[
+ ['NOW','Current breadcrumb (home icon, chevrons, 14 px)'],
+ ['A','Slim line'],
+ ['B','Home icon and chevrons'],
+ ['C','Back link only'],
+ ['D','Attached to the title'],
+ ['E','Lilac pill']];
+const root=document.getElementById('opts');
+OPTS.forEach(([k,n])=>{const d=document.createElement('section');d.className='opt';d.id='o'+k;
+ d.innerHTML=`<div class="head"><span class="letter">${k}</span><span class="name">${n}</span><span class="info" id="i${k}">measuring…</span></div><div class="row"><div class="frame desk"><iframe id="d${k}" src="../collection-mariages-anniversaires.html?bc=${k}" scrolling="no"></iframe><span class="lbl">desktop 1280</span></div><div class="frame phone"><iframe id="p${k}" src="../collection-mariages-anniversaires.html?bc=${k}" scrolling="no"></iframe><span class="lbl">phone 390</span></div></div>`;
+ root.appendChild(d)});
+
+const ICON={
+ house:'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path vector-effect="non-scaling-stroke" d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path vector-effect="non-scaling-stroke" d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>',
+ right:'<svg aria-hidden="true" class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path vector-effect="non-scaling-stroke" d="m9 18 6-6-6-6"/></svg>',
+ left:'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path vector-effect="non-scaling-stroke" d="m15 18-6-6 6-6"/></svg>'};
+
+const CSS=`
+.bcx{font-family:"Instrument Sans",system-ui,sans-serif;margin:0 0 8px;padding:0 24px 0 48px;position:relative;z-index:2;display:block;box-sizing:border-box;max-width:100%}
+.bcx ol{list-style:none;margin:0;padding:0;display:flex;align-items:center;white-space:nowrap;overflow:hidden;font-size:12px;font-weight:500;line-height:18px;color:#6E6E73;max-width:100%;box-sizing:border-box}
+.bcx li{display:flex;align-items:center;flex:none;min-width:0}
+.bcx li.cur{flex:0 1 auto;min-width:0;overflow:hidden}
+.bcx [aria-current]{color:#8105DC;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.bcx a{color:inherit;text-decoration:none;position:relative;display:inline-flex;align-items:center}
+.bcx a::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
+.bcx a:hover{color:#8105DC}
+.bcx .sep{color:#D2D2D7;margin:0 8px}
+.bcx .chev{width:12px;height:12px;color:#A1A1A6;margin:0 6px;flex:none}
+.bcx .home svg{width:14px;height:14px;display:block}
+.bcx li.mid{display:none}
+.bcx-C{font-size:13px;line-height:20px}.bcx-C a.back{font-size:13px;font-weight:500;line-height:20px;color:#0A0A0A;gap:4px}
+.bcx-C a.back svg{width:14px;height:14px}
+.bcx-C a.back:hover{color:#8105DC}
+.bcx-E ol{display:inline-flex;height:28px;background:#F6F1FC;border-radius:999px;padding:0 12px}
+.bcx-D{padding:0;margin:0 0 8px}
+@media (max-width:600px){.bcx{padding-left:30px;padding-right:20px}.bcx li.lvl{display:none}.bcx li.mid{display:flex}.bcx-D{padding:0}}`;
+
+function trail(k,hrefs){const sep=k==='A'||k==='D'?'<span class="sep" aria-hidden="true">/</span>':ICON.right;
+ const home=(k==='B'||k==='E')?`<a class="home" href="${hrefs[0]}" aria-label="Accueil">${ICON.house}</a>`:`<a href="${hrefs[0]}">Accueil</a>`;
+ return `<ol><li>${home}</li><li class="lvl">${sep}<a href="${hrefs[1]}">Nos collections</a></li><li class="lvl">${sep}<a href="${hrefs[2]}">Par occasion et univers</a></li><li class="mid">${sep}<a href="${hrefs[2]}" aria-label="Nos collections, Par occasion et univers">…</a></li><li class="cur">${sep}<span aria-current="page">Mariages et anniversaires</span></li></ol>`}
+
+function all(doc){const a=[];const w=r=>r.querySelectorAll('*').forEach(e=>{a.push(e);if(e.shadowRoot)w(e.shadowRoot)});w(doc);return a}
+const lum=h=>{const c=[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]};
+const cr=(a,b)=>{const x=lum(a),y=lum(b);return ((Math.max(x,y)+.05)/(Math.min(x,y)+.05)).toFixed(2)};
+
+function apply(f,k,phone){const doc=f.contentDocument;if(!doc)return null;const a=all(doc);
+ const old=a.find(e=>e.classList&&e.classList.contains('cn-breadcrumbs'));const hdr=a.find(e=>e.classList&&e.classList.contains('cn-mast'));
+ const h1=a.find(e=>e.tagName==='H1');if(!hdr||!h1)return null;
+ const target=phone?8:12;let nav;
+ if(f.__nav)nav=f.__nav;
+ else if(k!=='NOW'){
+  if(!old)return null;
+  const rootN=old.getRootNode();if(!rootN.querySelector('style.bcx-style')){const s=doc.createElement('style');s.className='bcx-style';s.textContent=CSS;(rootN.head||rootN).appendChild(s)}
+  const hrefs=[...old.querySelectorAll('a')].map(x=>x.getAttribute('href'));const oldLeft=phone?30:48;
+  nav=doc.createElement('nav');nav.setAttribute('aria-label','Fil d’Ariane');nav.className='bcx bcx-'+k;
+  if(k==='C')nav.innerHTML=`<a class="back" href="${hrefs[2]}">${ICON.left}<span>Par occasion et univers</span></a>`;else nav.innerHTML=trail(k,hrefs);
+  if(k==='D'){h1.parentNode.insertBefore(nav,h1);old.style.setProperty('display','none','important');
+   const sec=h1.closest('section')||h1.parentNode;sec.style.setProperty('margin-top','0px','important');const gap=nav.getBoundingClientRect().top-hdr.getBoundingClientRect().bottom;sec.style.setProperty('margin-top',(target-gap)+'px','important')}
+  else{old.parentNode.insertBefore(nav,old);old.style.setProperty('display','none','important');nav.style.marginTop='0px';
+   const gap=nav.getBoundingClientRect().top-hdr.getBoundingClientRect().bottom;nav.style.setProperty('margin-top',(target-gap)+'px','important');
+   // content directly below: pull the section up so title sits 8 px under the trail
+   const first=nav.querySelector('ol,a');const pl=parseFloat(getComputedStyle(nav).paddingLeft);nav.style.setProperty('padding-left',(pl+oldLeft-first.getBoundingClientRect().left)+'px','important');
+   const below=h1.getBoundingClientRect().top-nav.getBoundingClientRect().bottom;const sec=h1.closest('section')||h1.parentNode;const cur=parseFloat(getComputedStyle(sec).marginTop)||0;sec.style.setProperty('margin-top',(cur-(below-8))+'px','important')}
+ } else nav=old;
+ f.__nav=nav;
+ const hb=hdr.getBoundingClientRect().bottom,nr=nav.getBoundingClientRect(),ht=h1.getBoundingClientRect().top;
+ const ol=nav.querySelector('ol')||nav;const olr=ol.getBoundingClientRect();
+ const cur=nav.querySelector('[aria-current]');const cut=cur?cur.scrollWidth>cur.clientWidth+1:false;
+ const vw=doc.documentElement.clientWidth;const overflow=olr.right>vw+0.5||(ol.scrollWidth>ol.clientWidth+1);
+ return {space:Math.round(ht-hb),gapTop:Math.round(nr.top-hb),rowH:Math.round(olr.height),lines:olr.height<30?1:2,cut,overflow,left:Math.round((nav.querySelector('ol,a')||nav).getBoundingClientRect().left)}}
+
+const NOW={};const RES={};
+function run(){OPTS.forEach(([k])=>{RES[k]={d:apply(document.getElementById('d'+k),k,false),p:apply(document.getElementById('p'+k),k,true)}});
+ OPTS.forEach(([k])=>{const r=RES[k],n=RES.NOW;const el=document.getElementById('i'+k);if(!r.d||!r.p){el.textContent='could not measure';return}
+  const sd=n.d.space-r.d.space,sp=n.p.space-r.p.space;
+  el.innerHTML=k==='NOW'?`Takes ${r.d.space} px on desktop, ${r.p.space} px on phone. Phone trail ${r.p.overflow?'runs off the screen':'fits'}.`
+   :`Takes ${r.d.space} px desktop (saves ${sd} px), ${r.p.space} px phone (saves ${sp} px). ${r.d.lines===1&&r.p.lines===1?'One line':'Wraps'}${r.d.cut||r.d.overflow?', desktop cut':''}${r.p.cut?', phone title cut with …':''}.`});
+ window.__RES=RES}
+setTimeout(()=>document.querySelectorAll('iframe').forEach(i=>{try{i.contentWindow.dispatchEvent(new Event('resize'))}catch(e){}}),3500);setTimeout(run,5500);setTimeout(run,8000);
+window.__contrast={grey_on_page:cr('#6E6E73','#FAF9F6'),purple_on_page:cr('#8105DC','#FAF9F6'),grey_on_tint:cr('#6E6E73','#F6F1FC'),purple_on_tint:cr('#8105DC','#F6F1FC'),black_on_page:cr('#0A0A0A','#FAF9F6')};
+</script>
+</body>
+</html>

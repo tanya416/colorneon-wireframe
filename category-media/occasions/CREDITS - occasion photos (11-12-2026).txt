@@ -1,0 +1,22 @@
+Color Neon - occasion photos credits (11-12-2026)
+Used on collections-par-occasion.html, the 4 category cards. Saved in category-media\occasions\.
+
+1. occasion-mariages-anniversaires.jpg (700 x 875, original size)
+   Image supplied by Léa (Color Neon) on 11-12-2026, "crazy in love" sign above a wedding table. Origin not stated.
+   Replaces the Pexels "Better together" photo (kept as occasion-mariages-anniversaires-better-together-old.jpg, Pexels 35542016, photo by the Amritdev).
+
+2. occasion-decoration-interieure.jpg (667 x 1000, original size)
+   Color Neon photo, published on colorneon.com, page Néon personnalisé (https://colorneon.com/products/neon-personnalise).
+   Source file: https://cdn.shopify.com/s/files/1/0638/6008/0873/files/neon-led-enseigne-murale.webp
+
+3. occasion-evenements-soirees.jpg (724 x 1000, original size)
+   Color Neon customer photo, published on colorneon.com, page Avis clients (https://colorneon.com/pages/avis-client) and home page.
+   Source file: https://cdn.shopify.com/s/files/1/0638/6008/0873/files/avis-client-enseigne-neon-personnalisee.webp
+
+4. occasion-gaming-streaming.jpg (800 x 800, original size)
+   Image supplied by Léa (Color Neon) on 11-12-2026, "ON AIR" sign in a streaming room. Origin not stated.
+   Replaces the "Gaming zone" image, also supplied by Léa (kept as occasion-gaming-streaming-gaming-zone-old.jpg).
+
+5. occasion-editorial-mariage-mr-mrs.webp (2048 x 2048, original file, not recompressed)
+   Section "Un message pour vos moments partagés". Image supplied by Léa (Color Neon) on 11-12-2026, her file name color-neon-girl-laughing-with-neon-decor.webp. Origin not stated.
+   Replaces rgb-media/product-4.webp (still in rgb-media).
