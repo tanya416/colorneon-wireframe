@@ -18,7 +18,7 @@
   --cn-purple-light: #A33BF0;  /* main button on dark sections only. Never text, never on white */
   --cn-lime: #DDF7A0;          /* second brand colour, not restricted. Text on lime is always black. Never text on white */
   --cn-tint: #F6F1FC;          /* soft background */
-  --cn-grey: #6E6E73;          /* second text. Nothing paler is used for text */
+  --cn-grey: #3A3550;          /* second text (was #6E6E73, changed 14 Dec 2026 by Lea). Nothing paler is used for text */
   --cn-line: #D2D2D7;          /* lines and card borders */
   --cn-field: #86868B;         /* border of a field and of a secondary button (a colour, not a text style) */
   --cn-green: #15803D;         /* success */
